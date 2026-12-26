@@ -1,0 +1,30 @@
+{
+  "name": "qianziwen-studio",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "verify": "node scripts/verify-text.mjs",
+    "data:gen": "node scripts/generate-data.mjs && node scripts/verify-text.mjs",
+    "typecheck": "tsc -b --noEmit",
+    "build": "node scripts/verify-text.mjs && tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "oxlint": "^1.98.0",
+    "pinyin-pro": "^3.29.5",
+    "typescript": "~7.1.2",
+    "vite": "^8.4.5"
+  }
+}

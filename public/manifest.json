@@ -1,0 +1,16 @@
+{
+  "name": "千字文·千机星图",
+  "short_name": "千机星图",
+  "description": "从初识、熟悉到熟练化用的全链路《千字文》多媒体交互学习应用",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f1e6",
+  "theme_color": "#b83b2a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

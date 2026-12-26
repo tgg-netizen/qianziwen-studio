@@ -1,0 +1,6613 @@
+[
+  {
+    "id": 1,
+    "text": "天地玄黄",
+    "trad": "天地玄黃",
+    "pinyin": [
+      "tiān",
+      "dì",
+      "xuán",
+      "huáng"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 1,
+    "section": "一 · 宇宙自然",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "黄",
+    "tags": [
+      "山水风物",
+      "山水"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": null,
+    "variant": "宋徽宗瘦金体等本作「天地元黄」（避讳「玄」字）",
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 2,
+    "text": "宇宙洪荒",
+    "trad": "宇宙洪荒",
+    "pinyin": [
+      "yǔ",
+      "zhòu",
+      "hóng",
+      "huāng"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 1,
+    "section": "一 · 宇宙自然",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "荒",
+    "tags": [
+      "山水"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 3,
+    "text": "日月盈昃",
+    "trad": "日月盈昃",
+    "pinyin": [
+      "rì",
+      "yuè",
+      "yíng",
+      "zè"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 1,
+    "section": "一 · 宇宙自然",
+    "rhymeGroup": "乜斜",
+    "rhymeChar": "昃",
+    "tags": [
+      "天文历法",
+      "处世"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 4,
+    "text": "辰宿列张",
+    "trad": "辰宿列張",
+    "pinyin": [
+      "chén",
+      "xiù",
+      "liè",
+      "zhāng"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 1,
+    "section": "一 · 宇宙自然",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "张",
+    "tags": [
+      "天文历法"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": "宿：此处读 xiù（星宿）",
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 5,
+    "text": "寒来暑往",
+    "trad": "寒來暑往",
+    "pinyin": [
+      "hán",
+      "lái",
+      "shǔ",
+      "wǎng"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 1,
+    "section": "一 · 宇宙自然",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "往",
+    "tags": [
+      "天文历法",
+      "惜时"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 6,
+    "text": "秋收冬藏",
+    "trad": "秋收冬藏",
+    "pinyin": [
+      "qiū",
+      "shōu",
+      "dōng",
+      "cáng"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 1,
+    "section": "一 · 宇宙自然",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "藏",
+    "tags": [
+      "宇宙洪荒"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 7,
+    "text": "闰余成岁",
+    "trad": "閏餘成歲",
+    "pinyin": [
+      "rùn",
+      "yú",
+      "chéng",
+      "suì"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 1,
+    "section": "一 · 宇宙自然",
+    "rhymeGroup": "灰堆",
+    "rhymeChar": "岁",
+    "tags": [
+      "天文历法"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 8,
+    "text": "律吕调阳",
+    "trad": "律呂調陽",
+    "pinyin": [
+      "lǜ",
+      "lǚ",
+      "tiáo",
+      "yáng"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 1,
+    "section": "一 · 宇宙自然",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "阳",
+    "tags": [
+      "天文历法"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": "调：此处读 tiáo（协调）",
+    "variant": "古本作「律召调阳」，通行本作「律吕调阳」",
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 9,
+    "text": "云腾致雨",
+    "trad": "雲騰致雨",
+    "pinyin": [
+      "yún",
+      "téng",
+      "zhì",
+      "yǔ"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 1,
+    "section": "一 · 宇宙自然",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "雨",
+    "tags": [
+      "天文历法"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": [
+      {
+        "pos": 0,
+        "simp": "云",
+        "trad": "雲",
+        "partnerVerseId": 156,
+        "partnerTrad": "云"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "text": "露结为霜",
+    "trad": "露結為霜",
+    "pinyin": [
+      "lù",
+      "jié",
+      "wéi",
+      "shuāng"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 1,
+    "section": "一 · 宇宙自然",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "霜",
+    "tags": [
+      "天文历法"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 11,
+    "text": "金生丽水",
+    "trad": "金生麗水",
+    "pinyin": [
+      "jīn",
+      "shēng",
+      "lì",
+      "shuǐ"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 1,
+    "section": "一 · 宇宙自然",
+    "rhymeGroup": "灰堆",
+    "rhymeChar": "水",
+    "tags": [
+      "山水"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": "丽：此处读 lì（丽水）",
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 12,
+    "text": "玉出昆冈",
+    "trad": "玉出崑岡",
+    "pinyin": [
+      "yù",
+      "chū",
+      "kūn",
+      "gāng"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 1,
+    "section": "一 · 宇宙自然",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "冈",
+    "tags": [
+      "宇宙洪荒"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": null,
+    "variant": "古字或作「玉出崐冈」",
+    "hasAllusion": false,
+    "mergedNotes": [
+      {
+        "pos": 2,
+        "simp": "昆",
+        "trad": "崑",
+        "partnerVerseId": 159,
+        "partnerTrad": "昆"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "text": "剑号巨阙",
+    "trad": "劍號巨闕",
+    "pinyin": [
+      "jiàn",
+      "hào",
+      "jù",
+      "què"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 1,
+    "section": "一 · 宇宙自然",
+    "rhymeGroup": "乜斜",
+    "rhymeChar": "阙",
+    "tags": [
+      "宇宙洪荒"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 14,
+    "text": "珠称夜光",
+    "trad": "珠稱夜光",
+    "pinyin": [
+      "zhū",
+      "chēng",
+      "yè",
+      "guāng"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 1,
+    "section": "一 · 宇宙自然",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "光",
+    "tags": [
+      "宇宙洪荒"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 15,
+    "text": "果珍李柰",
+    "trad": "果珍李柰",
+    "pinyin": [
+      "guǒ",
+      "zhēn",
+      "lǐ",
+      "nài"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 1,
+    "section": "一 · 宇宙自然",
+    "rhymeGroup": "怀来",
+    "rhymeChar": "柰",
+    "tags": [
+      "宇宙洪荒"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 16,
+    "text": "菜重芥姜",
+    "trad": "菜重芥薑",
+    "pinyin": [
+      "cài",
+      "zhòng",
+      "jiè",
+      "jiāng"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 1,
+    "section": "一 · 宇宙自然",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "姜",
+    "tags": [
+      "处世"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": "重：此处读 zhòng（看重）",
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 17,
+    "text": "海咸河淡",
+    "trad": "海鹹河淡",
+    "pinyin": [
+      "hǎi",
+      "xián",
+      "hé",
+      "dàn"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 1,
+    "section": "一 · 宇宙自然",
+    "rhymeGroup": "言前",
+    "rhymeChar": "淡",
+    "tags": [
+      "山水风物"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 18,
+    "text": "鳞潜羽翔",
+    "trad": "鱗潛羽翔",
+    "pinyin": [
+      "lín",
+      "qián",
+      "yǔ",
+      "xiáng"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 1,
+    "section": "一 · 宇宙自然",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "翔",
+    "tags": [
+      "山水风物"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 19,
+    "text": "龙师火帝",
+    "trad": "龍師火帝",
+    "pinyin": [
+      "lóng",
+      "shī",
+      "huǒ",
+      "dì"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 2,
+    "section": "二 · 上古治世",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "帝",
+    "tags": [
+      "历史典故"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 20,
+    "text": "鸟官人皇",
+    "trad": "鳥官人皇",
+    "pinyin": [
+      "niǎo",
+      "guān",
+      "rén",
+      "huáng"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 2,
+    "section": "二 · 上古治世",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "皇",
+    "tags": [
+      "历史典故"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 21,
+    "text": "始制文字",
+    "trad": "始制文字",
+    "pinyin": [
+      "shǐ",
+      "zhì",
+      "wén",
+      "zì"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 2,
+    "section": "二 · 上古治世",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "字",
+    "tags": [
+      "宇宙洪荒"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 22,
+    "text": "乃服衣裳",
+    "trad": "乃服衣裳",
+    "pinyin": [
+      "nǎi",
+      "fú",
+      "yī",
+      "shang"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 2,
+    "section": "二 · 上古治世",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "裳",
+    "tags": [
+      "生活雅趣"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 23,
+    "text": "推位让国",
+    "trad": "推位讓國",
+    "pinyin": [
+      "tuī",
+      "wèi",
+      "ràng",
+      "guó"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 2,
+    "section": "二 · 上古治世",
+    "rhymeGroup": "梭波",
+    "rhymeChar": "国",
+    "tags": [
+      "职场"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 24,
+    "text": "有虞陶唐",
+    "trad": "有虞陶唐",
+    "pinyin": [
+      "yǒu",
+      "yú",
+      "táo",
+      "táng"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 2,
+    "section": "二 · 上古治世",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "唐",
+    "tags": [
+      "历史典故"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 25,
+    "text": "吊民伐罪",
+    "trad": "弔民伐罪",
+    "pinyin": [
+      "diào",
+      "mín",
+      "fá",
+      "zuì"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 2,
+    "section": "二 · 上古治世",
+    "rhymeGroup": "灰堆",
+    "rhymeChar": "罪",
+    "tags": [
+      "宇宙洪荒"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": "吊：此处读 diào（慰问）",
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 26,
+    "text": "周发殷汤",
+    "trad": "周發殷湯",
+    "pinyin": [
+      "zhōu",
+      "fā",
+      "yīn",
+      "tāng"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 2,
+    "section": "二 · 上古治世",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "汤",
+    "tags": [
+      "历史典故"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": null,
+    "variant": "宋以前部分本作「周发商汤」",
+    "hasAllusion": false,
+    "mergedNotes": [
+      {
+        "pos": 1,
+        "simp": "发",
+        "trad": "發",
+        "partnerVerseId": 37,
+        "partnerTrad": "髮"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "text": "坐朝问道",
+    "trad": "坐朝問道",
+    "pinyin": [
+      "zuò",
+      "cháo",
+      "wèn",
+      "dào"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 2,
+    "section": "二 · 上古治世",
+    "rhymeGroup": "遥条",
+    "rhymeChar": "道",
+    "tags": [
+      "宇宙洪荒"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": "朝：此处读 cháo（朝廷）",
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 28,
+    "text": "垂拱平章",
+    "trad": "垂拱平章",
+    "pinyin": [
+      "chuí",
+      "gǒng",
+      "píng",
+      "zhāng"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 2,
+    "section": "二 · 上古治世",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "章",
+    "tags": [
+      "宇宙洪荒"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 29,
+    "text": "爱育黎首",
+    "trad": "愛育黎首",
+    "pinyin": [
+      "ài",
+      "yù",
+      "lí",
+      "shǒu"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 2,
+    "section": "二 · 上古治世",
+    "rhymeGroup": "由求",
+    "rhymeChar": "首",
+    "tags": [
+      "宇宙洪荒"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 30,
+    "text": "臣伏戎羌",
+    "trad": "臣伏戎羌",
+    "pinyin": [
+      "chén",
+      "fú",
+      "róng",
+      "qiāng"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 2,
+    "section": "二 · 上古治世",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "羌",
+    "tags": [
+      "宇宙洪荒"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 31,
+    "text": "遐迩一体",
+    "trad": "遐邇壹體",
+    "pinyin": [
+      "xiá",
+      "ěr",
+      "yì",
+      "tǐ"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 2,
+    "section": "二 · 上古治世",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "体",
+    "tags": [
+      "职场"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 32,
+    "text": "率宾归王",
+    "trad": "率賓歸王",
+    "pinyin": [
+      "shuài",
+      "bīn",
+      "guī",
+      "wáng"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 2,
+    "section": "二 · 上古治世",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "王",
+    "tags": [
+      "人伦交友"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": "率：此处读 shuài（带领、纷纷）",
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 33,
+    "text": "鸣凤在竹",
+    "trad": "鳴鳳在竹",
+    "pinyin": [
+      "míng",
+      "fèng",
+      "zài",
+      "zhú"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 2,
+    "section": "二 · 上古治世",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "竹",
+    "tags": [
+      "宇宙洪荒"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": null,
+    "variant": "古本作「鸣凤在树」，通行本作「鸣凤在竹」",
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 34,
+    "text": "白驹食场",
+    "trad": "白駒食場",
+    "pinyin": [
+      "bái",
+      "jū",
+      "shí",
+      "chǎng"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 2,
+    "section": "二 · 上古治世",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "场",
+    "tags": [
+      "宇宙洪荒"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 35,
+    "text": "化被草木",
+    "trad": "化被草木",
+    "pinyin": [
+      "huà",
+      "bèi",
+      "cǎo",
+      "mù"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 2,
+    "section": "二 · 上古治世",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "木",
+    "tags": [
+      "山水风物"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": "被：此处读 bèi（覆盖、泽被）",
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 36,
+    "text": "赖及万方",
+    "trad": "賴及萬方",
+    "pinyin": [
+      "lài",
+      "jí",
+      "wàn",
+      "fāng"
+    ],
+    "chapterId": 1,
+    "chapter": "宇宙洪荒篇",
+    "chapterKey": "cosmos",
+    "sectionId": 2,
+    "section": "二 · 上古治世",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "方",
+    "tags": [
+      "宇宙洪荒"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 37,
+    "text": "盖此身发",
+    "trad": "蓋此身髮",
+    "pinyin": [
+      "gài",
+      "cǐ",
+      "shēn",
+      "fà"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 3,
+    "section": "三 · 立身修德",
+    "rhymeGroup": "发花",
+    "rhymeChar": "发",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "发：此处读 fà（毛发，繁体「髮」）",
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": [
+      {
+        "pos": 3,
+        "simp": "发",
+        "trad": "髮",
+        "partnerVerseId": 26,
+        "partnerTrad": "發"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "text": "四大五常",
+    "trad": "四大五常",
+    "pinyin": [
+      "sì",
+      "dà",
+      "wǔ",
+      "cháng"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 3,
+    "section": "三 · 立身修德",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "常",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 39,
+    "text": "恭惟鞠养",
+    "trad": "恭惟鞠養",
+    "pinyin": [
+      "gōng",
+      "wéi",
+      "jū",
+      "yǎng"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 3,
+    "section": "三 · 立身修德",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "养",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 40,
+    "text": "岂敢毁伤",
+    "trad": "豈敢毀傷",
+    "pinyin": [
+      "qǐ",
+      "gǎn",
+      "huǐ",
+      "shāng"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 3,
+    "section": "三 · 立身修德",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "伤",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 41,
+    "text": "女慕贞洁",
+    "trad": "女慕貞絜",
+    "pinyin": [
+      "nǚ",
+      "mù",
+      "zhēn",
+      "jié"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 3,
+    "section": "三 · 立身修德",
+    "rhymeGroup": "乜斜",
+    "rhymeChar": "洁",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": "繁体正字作「女慕貞絜」，与后文「紈扇圓潔」不重",
+    "hasAllusion": false,
+    "mergedNotes": [
+      {
+        "pos": 3,
+        "simp": "洁",
+        "trad": "絜",
+        "partnerVerseId": 209,
+        "partnerTrad": "潔"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "text": "男效才良",
+    "trad": "男效才良",
+    "pinyin": [
+      "nán",
+      "xiào",
+      "cái",
+      "liáng"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 3,
+    "section": "三 · 立身修德",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "良",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 43,
+    "text": "知过必改",
+    "trad": "知過必改",
+    "pinyin": [
+      "zhī",
+      "guò",
+      "bì",
+      "gǎi"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 3,
+    "section": "三 · 立身修德",
+    "rhymeGroup": "怀来",
+    "rhymeChar": "改",
+    "tags": [
+      "修身德行",
+      "修身"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 44,
+    "text": "得能莫忘",
+    "trad": "得能莫忘",
+    "pinyin": [
+      "dé",
+      "néng",
+      "mò",
+      "wàng"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 3,
+    "section": "三 · 立身修德",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "忘",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 45,
+    "text": "罔谈彼短",
+    "trad": "罔談彼短",
+    "pinyin": [
+      "wǎng",
+      "tán",
+      "bǐ",
+      "duǎn"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 3,
+    "section": "三 · 立身修德",
+    "rhymeGroup": "言前",
+    "rhymeChar": "短",
+    "tags": [
+      "职场"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 46,
+    "text": "靡恃己长",
+    "trad": "靡恃己長",
+    "pinyin": [
+      "mí",
+      "shì",
+      "jǐ",
+      "cháng"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 3,
+    "section": "三 · 立身修德",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "长",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 47,
+    "text": "信使可覆",
+    "trad": "信使可覆",
+    "pinyin": [
+      "xìn",
+      "shǐ",
+      "kě",
+      "fù"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 3,
+    "section": "三 · 立身修德",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "覆",
+    "tags": [
+      "修身德行",
+      "职场"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 48,
+    "text": "器欲难量",
+    "trad": "器欲難量",
+    "pinyin": [
+      "qì",
+      "yù",
+      "nán",
+      "liáng"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 3,
+    "section": "三 · 立身修德",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "量",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "量：此处读 liáng（衡量、估量）",
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 49,
+    "text": "墨悲丝染",
+    "trad": "墨悲絲染",
+    "pinyin": [
+      "mò",
+      "bēi",
+      "sī",
+      "rǎn"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 3,
+    "section": "三 · 立身修德",
+    "rhymeGroup": "言前",
+    "rhymeChar": "染",
+    "tags": [
+      "友情"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": "敦煌残卷或作「墨悲丝淬」，通行本作「墨悲丝染」",
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 50,
+    "text": "诗赞羔羊",
+    "trad": "詩讚羔羊",
+    "pinyin": [
+      "shī",
+      "zàn",
+      "gāo",
+      "yáng"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 3,
+    "section": "三 · 立身修德",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "羊",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 51,
+    "text": "景行维贤",
+    "trad": "景行維賢",
+    "pinyin": [
+      "jǐng",
+      "xíng",
+      "wéi",
+      "xián"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 3,
+    "section": "三 · 立身修德",
+    "rhymeGroup": "言前",
+    "rhymeChar": "贤",
+    "tags": [
+      "祝贺"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "行：此处读 xíng（德行）",
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 52,
+    "text": "克念作圣",
+    "trad": "克念作聖",
+    "pinyin": [
+      "kè",
+      "niàn",
+      "zuò",
+      "shèng"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 3,
+    "section": "三 · 立身修德",
+    "rhymeGroup": "中东",
+    "rhymeChar": "圣",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 53,
+    "text": "德建名立",
+    "trad": "德建名立",
+    "pinyin": [
+      "dé",
+      "jiàn",
+      "míng",
+      "lì"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 3,
+    "section": "三 · 立身修德",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "立",
+    "tags": [
+      "修身德行"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 54,
+    "text": "形端表正",
+    "trad": "形端表正",
+    "pinyin": [
+      "xíng",
+      "duān",
+      "biǎo",
+      "zhèng"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 3,
+    "section": "三 · 立身修德",
+    "rhymeGroup": "中东",
+    "rhymeChar": "正",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 55,
+    "text": "空谷传声",
+    "trad": "空谷傳聲",
+    "pinyin": [
+      "kōng",
+      "gǔ",
+      "chuán",
+      "shēng"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 3,
+    "section": "三 · 立身修德",
+    "rhymeGroup": "中东",
+    "rhymeChar": "声",
+    "tags": [
+      "修身"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "传：此处读 chuán（传递）",
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 56,
+    "text": "虚堂习听",
+    "trad": "虛堂習聽",
+    "pinyin": [
+      "xū",
+      "táng",
+      "xí",
+      "tīng"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 3,
+    "section": "三 · 立身修德",
+    "rhymeGroup": "中东",
+    "rhymeChar": "听",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 57,
+    "text": "祸因恶积",
+    "trad": "禍因惡積",
+    "pinyin": [
+      "huò",
+      "yīn",
+      "è",
+      "jī"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 3,
+    "section": "三 · 立身修德",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "积",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "恶：此处读 è（恶事）",
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 58,
+    "text": "福缘善庆",
+    "trad": "福緣善慶",
+    "pinyin": [
+      "fú",
+      "yuán",
+      "shàn",
+      "qìng"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 3,
+    "section": "三 · 立身修德",
+    "rhymeGroup": "中东",
+    "rhymeChar": "庆",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 59,
+    "text": "尺璧非宝",
+    "trad": "尺璧非寶",
+    "pinyin": [
+      "chǐ",
+      "bì",
+      "fēi",
+      "bǎo"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 3,
+    "section": "三 · 立身修德",
+    "rhymeGroup": "遥条",
+    "rhymeChar": "宝",
+    "tags": [
+      "惜时"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 60,
+    "text": "寸阴是竞",
+    "trad": "寸陰是競",
+    "pinyin": [
+      "cùn",
+      "yīn",
+      "shì",
+      "jìng"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 3,
+    "section": "三 · 立身修德",
+    "rhymeGroup": "中东",
+    "rhymeChar": "竞",
+    "tags": [
+      "治学惜时"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 61,
+    "text": "资父事君",
+    "trad": "資父事君",
+    "pinyin": [
+      "zī",
+      "fù",
+      "shì",
+      "jūn"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "人辰",
+    "rhymeChar": "君",
+    "tags": [
+      "人伦交友"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 62,
+    "text": "曰严与敬",
+    "trad": "曰嚴與敬",
+    "pinyin": [
+      "yuē",
+      "yán",
+      "yǔ",
+      "jìng"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "中东",
+    "rhymeChar": "敬",
+    "tags": [
+      "修身德行"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 63,
+    "text": "孝当竭力",
+    "trad": "孝當竭力",
+    "pinyin": [
+      "xiào",
+      "dāng",
+      "jié",
+      "lì"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "力",
+    "tags": [
+      "修身德行"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 64,
+    "text": "忠则尽命",
+    "trad": "忠則盡命",
+    "pinyin": [
+      "zhōng",
+      "zé",
+      "jìn",
+      "mìng"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "中东",
+    "rhymeChar": "命",
+    "tags": [
+      "修身德行"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 65,
+    "text": "临深履薄",
+    "trad": "臨深履薄",
+    "pinyin": [
+      "lín",
+      "shēn",
+      "lǚ",
+      "bó"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "梭波",
+    "rhymeChar": "薄",
+    "tags": [
+      "职场"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 66,
+    "text": "夙兴温凊",
+    "trad": "夙興溫凊",
+    "pinyin": [
+      "sù",
+      "xīng",
+      "wēn",
+      "qìng"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "中东",
+    "rhymeChar": "凊",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "凊：读 qìng（清凉）",
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 67,
+    "text": "似兰斯馨",
+    "trad": "似蘭斯馨",
+    "pinyin": [
+      "sì",
+      "lán",
+      "sī",
+      "xīn"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "人辰",
+    "rhymeChar": "馨",
+    "tags": [
+      "祝贺"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 68,
+    "text": "如松之盛",
+    "trad": "如松之盛",
+    "pinyin": [
+      "rú",
+      "sōng",
+      "zhī",
+      "shèng"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "中东",
+    "rhymeChar": "盛",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "盛：此处读 shèng（繁茂）",
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 69,
+    "text": "川流不息",
+    "trad": "川流不息",
+    "pinyin": [
+      "chuān",
+      "liú",
+      "bù",
+      "xī"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "息",
+    "tags": [
+      "勉励"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 70,
+    "text": "渊澄取映",
+    "trad": "淵澄取映",
+    "pinyin": [
+      "yuān",
+      "chéng",
+      "qǔ",
+      "yìng"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "中东",
+    "rhymeChar": "映",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 71,
+    "text": "容止若思",
+    "trad": "容止若思",
+    "pinyin": [
+      "róng",
+      "zhǐ",
+      "ruò",
+      "sī"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "思",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 72,
+    "text": "言辞安定",
+    "trad": "言辭安定",
+    "pinyin": [
+      "yán",
+      "cí",
+      "ān",
+      "dìng"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "中东",
+    "rhymeChar": "定",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 73,
+    "text": "笃初诚美",
+    "trad": "篤初誠美",
+    "pinyin": [
+      "dǔ",
+      "chū",
+      "chéng",
+      "měi"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "灰堆",
+    "rhymeChar": "美",
+    "tags": [
+      "修身德行",
+      "职场"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 74,
+    "text": "慎终宜令",
+    "trad": "慎終宜令",
+    "pinyin": [
+      "shèn",
+      "zhōng",
+      "yí",
+      "lìng"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "中东",
+    "rhymeChar": "令",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 75,
+    "text": "荣业所基",
+    "trad": "榮業所基",
+    "pinyin": [
+      "róng",
+      "yè",
+      "suǒ",
+      "jī"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "基",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 76,
+    "text": "籍甚无竟",
+    "trad": "籍甚無竟",
+    "pinyin": [
+      "jí",
+      "shèn",
+      "wú",
+      "jìng"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "中东",
+    "rhymeChar": "竟",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 77,
+    "text": "学优登仕",
+    "trad": "學優登仕",
+    "pinyin": [
+      "xué",
+      "yōu",
+      "dēng",
+      "shì"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "仕",
+    "tags": [
+      "治学惜时",
+      "治学"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 78,
+    "text": "摄职从政",
+    "trad": "攝職從政",
+    "pinyin": [
+      "shè",
+      "zhí",
+      "cóng",
+      "zhèng"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "中东",
+    "rhymeChar": "政",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 79,
+    "text": "存以甘棠",
+    "trad": "存以甘棠",
+    "pinyin": [
+      "cún",
+      "yǐ",
+      "gān",
+      "táng"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "棠",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 80,
+    "text": "去而益咏",
+    "trad": "去而益詠",
+    "pinyin": [
+      "qù",
+      "ér",
+      "yì",
+      "yǒng"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "中东",
+    "rhymeChar": "咏",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 81,
+    "text": "乐殊贵贱",
+    "trad": "樂殊貴賤",
+    "pinyin": [
+      "yuè",
+      "shū",
+      "guì",
+      "jiàn"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "言前",
+    "rhymeChar": "贱",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "乐：此处读 yuè（礼乐）",
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 82,
+    "text": "礼别尊卑",
+    "trad": "禮別尊卑",
+    "pinyin": [
+      "lǐ",
+      "bié",
+      "zūn",
+      "bēi"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "灰堆",
+    "rhymeChar": "卑",
+    "tags": [
+      "修身德行"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 83,
+    "text": "上和下睦",
+    "trad": "上和下睦",
+    "pinyin": [
+      "shàng",
+      "hé",
+      "xià",
+      "mù"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "睦",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 84,
+    "text": "夫唱妇随",
+    "trad": "夫唱婦隨",
+    "pinyin": [
+      "fū",
+      "chàng",
+      "fù",
+      "suí"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "灰堆",
+    "rhymeChar": "随",
+    "tags": [
+      "人伦交友"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 85,
+    "text": "外受傅训",
+    "trad": "外受傅訓",
+    "pinyin": [
+      "wài",
+      "shòu",
+      "fù",
+      "xùn"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "人辰",
+    "rhymeChar": "训",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 86,
+    "text": "入奉母仪",
+    "trad": "入奉母儀",
+    "pinyin": [
+      "rù",
+      "fèng",
+      "mǔ",
+      "yí"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "仪",
+    "tags": [
+      "人伦交友"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 87,
+    "text": "诸姑伯叔",
+    "trad": "諸姑伯叔",
+    "pinyin": [
+      "zhū",
+      "gū",
+      "bó",
+      "shū"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "叔",
+    "tags": [
+      "人伦交友"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 88,
+    "text": "犹子比儿",
+    "trad": "猶子比兒",
+    "pinyin": [
+      "yóu",
+      "zǐ",
+      "bǐ",
+      "ér"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "儿辙",
+    "rhymeChar": "儿",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 89,
+    "text": "孔怀兄弟",
+    "trad": "孔懷兄弟",
+    "pinyin": [
+      "kǒng",
+      "huái",
+      "xiōng",
+      "dì"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "弟",
+    "tags": [
+      "人伦交友",
+      "友情"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 90,
+    "text": "同气连枝",
+    "trad": "同氣連枝",
+    "pinyin": [
+      "tóng",
+      "qì",
+      "lián",
+      "zhī"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "枝",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 91,
+    "text": "交友投分",
+    "trad": "交友投分",
+    "pinyin": [
+      "jiāo",
+      "yǒu",
+      "tóu",
+      "fèn"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "人辰",
+    "rhymeChar": "分",
+    "tags": [
+      "人伦交友",
+      "友情"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "分：此处读 fèn（情分）",
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 92,
+    "text": "切磨箴规",
+    "trad": "切磨箴規",
+    "pinyin": [
+      "qiē",
+      "mó",
+      "zhēn",
+      "guī"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "灰堆",
+    "rhymeChar": "规",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 93,
+    "text": "仁慈隐恻",
+    "trad": "仁慈隱惻",
+    "pinyin": [
+      "rén",
+      "cí",
+      "yǐn",
+      "cè"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "乜斜",
+    "rhymeChar": "恻",
+    "tags": [
+      "修身德行"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 94,
+    "text": "造次弗离",
+    "trad": "造次弗離",
+    "pinyin": [
+      "zào",
+      "cì",
+      "fú",
+      "lí"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "离",
+    "tags": [
+      "修身"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 95,
+    "text": "节义廉退",
+    "trad": "節義廉退",
+    "pinyin": [
+      "jié",
+      "yì",
+      "lián",
+      "tuì"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "灰堆",
+    "rhymeChar": "退",
+    "tags": [
+      "修身德行"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 96,
+    "text": "颠沛匪亏",
+    "trad": "顛沛匪虧",
+    "pinyin": [
+      "diān",
+      "pèi",
+      "fěi",
+      "kuī"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "灰堆",
+    "rhymeChar": "亏",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 97,
+    "text": "性静情逸",
+    "trad": "性靜情逸",
+    "pinyin": [
+      "xìng",
+      "jìng",
+      "qíng",
+      "yì"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "逸",
+    "tags": [
+      "修身德行",
+      "处世"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 98,
+    "text": "心动神疲",
+    "trad": "心動神疲",
+    "pinyin": [
+      "xīn",
+      "dòng",
+      "shén",
+      "pí"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "疲",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 99,
+    "text": "守真志满",
+    "trad": "守真志滿",
+    "pinyin": [
+      "shǒu",
+      "zhēn",
+      "zhì",
+      "mǎn"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "言前",
+    "rhymeChar": "满",
+    "tags": [
+      "修身德行"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 100,
+    "text": "逐物意移",
+    "trad": "逐物意移",
+    "pinyin": [
+      "zhú",
+      "wù",
+      "yì",
+      "yí"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "移",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 101,
+    "text": "坚持雅操",
+    "trad": "堅持雅操",
+    "pinyin": [
+      "jiān",
+      "chí",
+      "yǎ",
+      "cāo"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "遥条",
+    "rhymeChar": "操",
+    "tags": [
+      "勉励"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 102,
+    "text": "好爵自縻",
+    "trad": "好爵自縻",
+    "pinyin": [
+      "hǎo",
+      "jué",
+      "zì",
+      "mí"
+    ],
+    "chapterId": 2,
+    "chapter": "纲常伦理篇",
+    "chapterKey": "ethics",
+    "sectionId": 4,
+    "section": "四 · 齐家礼乐",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "縻",
+    "tags": [
+      "纲常伦理"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "好：此处读 hǎo（美好）",
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 103,
+    "text": "都邑华夏",
+    "trad": "都邑華夏",
+    "pinyin": [
+      "dū",
+      "yì",
+      "huá",
+      "xià"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 5,
+    "section": "五 · 都邑宫阙",
+    "rhymeGroup": "发花",
+    "rhymeChar": "夏",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "都：此处读 dū（都城）",
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 104,
+    "text": "东西二京",
+    "trad": "東西二京",
+    "pinyin": [
+      "dōng",
+      "xī",
+      "èr",
+      "jīng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 5,
+    "section": "五 · 都邑宫阙",
+    "rhymeGroup": "中东",
+    "rhymeChar": "京",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 105,
+    "text": "背邙面洛",
+    "trad": "背邙面洛",
+    "pinyin": [
+      "bèi",
+      "máng",
+      "miàn",
+      "luò"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 5,
+    "section": "五 · 都邑宫阙",
+    "rhymeGroup": "梭波",
+    "rhymeChar": "洛",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "背：此处读 bèi（背靠）",
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 106,
+    "text": "浮渭据泾",
+    "trad": "浮渭據涇",
+    "pinyin": [
+      "fú",
+      "wèi",
+      "jù",
+      "jīng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 5,
+    "section": "五 · 都邑宫阙",
+    "rhymeGroup": "中东",
+    "rhymeChar": "泾",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 107,
+    "text": "宫殿盘郁",
+    "trad": "宮殿盤鬱",
+    "pinyin": [
+      "gōng",
+      "diàn",
+      "pán",
+      "yù"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 5,
+    "section": "五 · 都邑宫阙",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "郁",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 108,
+    "text": "楼观飞惊",
+    "trad": "樓觀飛驚",
+    "pinyin": [
+      "lóu",
+      "guàn",
+      "fēi",
+      "jīng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 5,
+    "section": "五 · 都邑宫阙",
+    "rhymeGroup": "中东",
+    "rhymeChar": "惊",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 109,
+    "text": "图写禽兽",
+    "trad": "圖寫禽獸",
+    "pinyin": [
+      "tú",
+      "xiě",
+      "qín",
+      "shòu"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 5,
+    "section": "五 · 都邑宫阙",
+    "rhymeGroup": "由求",
+    "rhymeChar": "兽",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 110,
+    "text": "画彩仙灵",
+    "trad": "畫彩仙靈",
+    "pinyin": [
+      "huà",
+      "cǎi",
+      "xiān",
+      "líng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 5,
+    "section": "五 · 都邑宫阙",
+    "rhymeGroup": "中东",
+    "rhymeChar": "灵",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 111,
+    "text": "丙舍傍启",
+    "trad": "丙舍傍啟",
+    "pinyin": [
+      "bǐng",
+      "shè",
+      "bàng",
+      "qǐ"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 5,
+    "section": "五 · 都邑宫阙",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "启",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 112,
+    "text": "甲帐对楹",
+    "trad": "甲帳對楹",
+    "pinyin": [
+      "jiǎ",
+      "zhàng",
+      "duì",
+      "yíng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 5,
+    "section": "五 · 都邑宫阙",
+    "rhymeGroup": "中东",
+    "rhymeChar": "楹",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 113,
+    "text": "肆筵设席",
+    "trad": "肆筵設席",
+    "pinyin": [
+      "sì",
+      "yán",
+      "shè",
+      "xí"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 5,
+    "section": "五 · 都邑宫阙",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "席",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 114,
+    "text": "鼓瑟吹笙",
+    "trad": "鼓瑟吹笙",
+    "pinyin": [
+      "gǔ",
+      "sè",
+      "chuī",
+      "shēng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 5,
+    "section": "五 · 都邑宫阙",
+    "rhymeGroup": "中东",
+    "rhymeChar": "笙",
+    "tags": [
+      "生活雅趣"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 115,
+    "text": "升阶纳陛",
+    "trad": "升階納陛",
+    "pinyin": [
+      "shēng",
+      "jiē",
+      "nà",
+      "bì"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 5,
+    "section": "五 · 都邑宫阙",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "陛",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 116,
+    "text": "弁转疑星",
+    "trad": "弁轉疑星",
+    "pinyin": [
+      "biàn",
+      "zhuǎn",
+      "yí",
+      "xīng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 5,
+    "section": "五 · 都邑宫阙",
+    "rhymeGroup": "中东",
+    "rhymeChar": "星",
+    "tags": [
+      "天文历法"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 117,
+    "text": "右通广内",
+    "trad": "右通廣內",
+    "pinyin": [
+      "yòu",
+      "tōng",
+      "guǎng",
+      "nèi"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 5,
+    "section": "五 · 都邑宫阙",
+    "rhymeGroup": "灰堆",
+    "rhymeChar": "内",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 118,
+    "text": "左达承明",
+    "trad": "左達承明",
+    "pinyin": [
+      "zuǒ",
+      "dá",
+      "chéng",
+      "míng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 5,
+    "section": "五 · 都邑宫阙",
+    "rhymeGroup": "中东",
+    "rhymeChar": "明",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 119,
+    "text": "既集坟典",
+    "trad": "既集墳典",
+    "pinyin": [
+      "jì",
+      "jí",
+      "fén",
+      "diǎn"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 5,
+    "section": "五 · 都邑宫阙",
+    "rhymeGroup": "言前",
+    "rhymeChar": "典",
+    "tags": [
+      "治学惜时"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 120,
+    "text": "亦聚群英",
+    "trad": "亦聚群英",
+    "pinyin": [
+      "yì",
+      "jù",
+      "qún",
+      "yīng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 5,
+    "section": "五 · 都邑宫阙",
+    "rhymeGroup": "中东",
+    "rhymeChar": "英",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 121,
+    "text": "杜稿钟隶",
+    "trad": "杜稿鍾隸",
+    "pinyin": [
+      "dù",
+      "gǎo",
+      "zhōng",
+      "lì"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 5,
+    "section": "五 · 都邑宫阙",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "隶",
+    "tags": [
+      "治学惜时"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 122,
+    "text": "漆书壁经",
+    "trad": "漆書壁經",
+    "pinyin": [
+      "qī",
+      "shū",
+      "bì",
+      "jīng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 5,
+    "section": "五 · 都邑宫阙",
+    "rhymeGroup": "中东",
+    "rhymeChar": "经",
+    "tags": [
+      "治学惜时"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 123,
+    "text": "府罗将相",
+    "trad": "府羅將相",
+    "pinyin": [
+      "fǔ",
+      "luó",
+      "jiàng",
+      "xiàng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 5,
+    "section": "五 · 都邑宫阙",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "相",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 124,
+    "text": "路侠槐卿",
+    "trad": "路俠槐卿",
+    "pinyin": [
+      "lù",
+      "xiá",
+      "huái",
+      "qīng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 5,
+    "section": "五 · 都邑宫阙",
+    "rhymeGroup": "中东",
+    "rhymeChar": "卿",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "侠：通「夹」，读 xiá",
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 125,
+    "text": "户封八县",
+    "trad": "戶封八縣",
+    "pinyin": [
+      "hù",
+      "fēng",
+      "bā",
+      "xiàn"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 5,
+    "section": "五 · 都邑宫阙",
+    "rhymeGroup": "言前",
+    "rhymeChar": "县",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 126,
+    "text": "家给千兵",
+    "trad": "家給千兵",
+    "pinyin": [
+      "jiā",
+      "jǐ",
+      "qiān",
+      "bīng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 5,
+    "section": "五 · 都邑宫阙",
+    "rhymeGroup": "中东",
+    "rhymeChar": "兵",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "给：此处读 jǐ（供给）",
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 127,
+    "text": "高冠陪辇",
+    "trad": "高冠陪輦",
+    "pinyin": [
+      "gāo",
+      "guān",
+      "péi",
+      "niǎn"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 5,
+    "section": "五 · 都邑宫阙",
+    "rhymeGroup": "言前",
+    "rhymeChar": "辇",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 128,
+    "text": "驱毂振缨",
+    "trad": "驅轂振纓",
+    "pinyin": [
+      "qū",
+      "gū",
+      "zhèn",
+      "yīng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 5,
+    "section": "五 · 都邑宫阙",
+    "rhymeGroup": "中东",
+    "rhymeChar": "缨",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 129,
+    "text": "世禄侈富",
+    "trad": "世祿侈富",
+    "pinyin": [
+      "shì",
+      "lù",
+      "chǐ",
+      "fù"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 5,
+    "section": "五 · 都邑宫阙",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "富",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 130,
+    "text": "车驾肥轻",
+    "trad": "車駕肥輕",
+    "pinyin": [
+      "chē",
+      "jià",
+      "féi",
+      "qīng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 5,
+    "section": "五 · 都邑宫阙",
+    "rhymeGroup": "中东",
+    "rhymeChar": "轻",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 131,
+    "text": "策功茂实",
+    "trad": "策功茂實",
+    "pinyin": [
+      "cè",
+      "gōng",
+      "mào",
+      "shí"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 5,
+    "section": "五 · 都邑宫阙",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "实",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 132,
+    "text": "勒碑刻铭",
+    "trad": "勒碑刻銘",
+    "pinyin": [
+      "lè",
+      "bēi",
+      "kè",
+      "míng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 5,
+    "section": "五 · 都邑宫阙",
+    "rhymeGroup": "中东",
+    "rhymeChar": "铭",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 133,
+    "text": "磻溪伊尹",
+    "trad": "磻溪伊尹",
+    "pinyin": [
+      "pán",
+      "xī",
+      "yī",
+      "yǐn"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "人辰",
+    "rhymeChar": "尹",
+    "tags": [
+      "历史典故"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 134,
+    "text": "佐时阿衡",
+    "trad": "佐時阿衡",
+    "pinyin": [
+      "zuǒ",
+      "shí",
+      "ā",
+      "héng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "中东",
+    "rhymeChar": "衡",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "阿：此处读 ā（阿衡）",
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 135,
+    "text": "奄宅曲阜",
+    "trad": "奄宅曲阜",
+    "pinyin": [
+      "yǎn",
+      "zhái",
+      "qū",
+      "fù"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "阜",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 136,
+    "text": "微旦孰营",
+    "trad": "微旦孰營",
+    "pinyin": [
+      "wēi",
+      "dàn",
+      "shú",
+      "yíng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "中东",
+    "rhymeChar": "营",
+    "tags": [
+      "历史典故"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 137,
+    "text": "桓公匡合",
+    "trad": "桓公匡合",
+    "pinyin": [
+      "huán",
+      "gōng",
+      "kuāng",
+      "hé"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "乜斜",
+    "rhymeChar": "合",
+    "tags": [
+      "历史典故"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 138,
+    "text": "济弱扶倾",
+    "trad": "濟弱扶傾",
+    "pinyin": [
+      "jì",
+      "ruò",
+      "fú",
+      "qīng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "中东",
+    "rhymeChar": "倾",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 139,
+    "text": "绮回汉惠",
+    "trad": "綺回漢惠",
+    "pinyin": [
+      "qǐ",
+      "huí",
+      "hàn",
+      "huì"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "灰堆",
+    "rhymeChar": "惠",
+    "tags": [
+      "天文历法",
+      "历史典故"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 140,
+    "text": "说感武丁",
+    "trad": "說感武丁",
+    "pinyin": [
+      "yuè",
+      "gǎn",
+      "wǔ",
+      "dīng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "中东",
+    "rhymeChar": "丁",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "说：此处读 yuè（傅说）",
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 141,
+    "text": "俊乂密勿",
+    "trad": "俊乂密勿",
+    "pinyin": [
+      "jùn",
+      "yì",
+      "mì",
+      "wù"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "勿",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 142,
+    "text": "多士寔宁",
+    "trad": "多士寔寧",
+    "pinyin": [
+      "duō",
+      "shì",
+      "shí",
+      "níng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "中东",
+    "rhymeChar": "宁",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 143,
+    "text": "晋楚更霸",
+    "trad": "晉楚更霸",
+    "pinyin": [
+      "jìn",
+      "chǔ",
+      "gēng",
+      "bà"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "发花",
+    "rhymeChar": "霸",
+    "tags": [
+      "历史典故",
+      "职场"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "更：此处读 gēng（轮流）",
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 144,
+    "text": "赵魏困横",
+    "trad": "趙魏困橫",
+    "pinyin": [
+      "zhào",
+      "wèi",
+      "kùn",
+      "héng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "中东",
+    "rhymeChar": "横",
+    "tags": [
+      "历史典故"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "横：此处读 héng（连横）",
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 145,
+    "text": "假途灭虢",
+    "trad": "假途滅虢",
+    "pinyin": [
+      "jiǎ",
+      "tú",
+      "miè",
+      "guó"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "梭波",
+    "rhymeChar": "虢",
+    "tags": [
+      "处世"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 146,
+    "text": "践土会盟",
+    "trad": "踐土會盟",
+    "pinyin": [
+      "jiàn",
+      "tǔ",
+      "huì",
+      "méng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "中东",
+    "rhymeChar": "盟",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 147,
+    "text": "何遵约法",
+    "trad": "何遵約法",
+    "pinyin": [
+      "hé",
+      "zūn",
+      "yuē",
+      "fǎ"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "发花",
+    "rhymeChar": "法",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 148,
+    "text": "韩弊烦刑",
+    "trad": "韓弊煩刑",
+    "pinyin": [
+      "hán",
+      "bì",
+      "fán",
+      "xíng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "中东",
+    "rhymeChar": "刑",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 149,
+    "text": "起翦颇牧",
+    "trad": "起翦頗牧",
+    "pinyin": [
+      "qǐ",
+      "jiǎn",
+      "pō",
+      "mù"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "牧",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "颇：此处读 pō（廉颇）",
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 150,
+    "text": "用军最精",
+    "trad": "用軍最精",
+    "pinyin": [
+      "yòng",
+      "jūn",
+      "zuì",
+      "jīng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "中东",
+    "rhymeChar": "精",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 151,
+    "text": "宣威沙漠",
+    "trad": "宣威沙漠",
+    "pinyin": [
+      "xuān",
+      "wēi",
+      "shā",
+      "mò"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "梭波",
+    "rhymeChar": "漠",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 152,
+    "text": "驰誉丹青",
+    "trad": "馳譽丹青",
+    "pinyin": [
+      "chí",
+      "yù",
+      "dān",
+      "qīng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "中东",
+    "rhymeChar": "青",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 153,
+    "text": "九州禹迹",
+    "trad": "九州禹跡",
+    "pinyin": [
+      "jiǔ",
+      "zhōu",
+      "yǔ",
+      "jì"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "迹",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 154,
+    "text": "百郡秦并",
+    "trad": "百郡秦并",
+    "pinyin": [
+      "bǎi",
+      "jùn",
+      "qín",
+      "bìng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "中东",
+    "rhymeChar": "并",
+    "tags": [
+      "历史典故"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "并：此处读 bìng（兼并）",
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": [
+      {
+        "pos": 3,
+        "simp": "并",
+        "trad": "并",
+        "partnerVerseId": 234,
+        "partnerTrad": "並"
+      }
+    ]
+  },
+  {
+    "id": 155,
+    "text": "岳宗泰岱",
+    "trad": "嶽宗泰岱",
+    "pinyin": [
+      "yuè",
+      "zōng",
+      "tài",
+      "dài"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "怀来",
+    "rhymeChar": "岱",
+    "tags": [
+      "山水风物"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": "唐前古本作「岳宗恒岱」，唐后通行本作「岳宗泰岱」",
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 156,
+    "text": "禅主云亭",
+    "trad": "禪主云亭",
+    "pinyin": [
+      "shàn",
+      "zhǔ",
+      "yún",
+      "tíng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "中东",
+    "rhymeChar": "亭",
+    "tags": [
+      "天文历法"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "禅：此处读 shàn（封禅）",
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": [
+      {
+        "pos": 2,
+        "simp": "云",
+        "trad": "云",
+        "partnerVerseId": 9,
+        "partnerTrad": "雲"
+      }
+    ]
+  },
+  {
+    "id": 157,
+    "text": "雁门紫塞",
+    "trad": "雁門紫塞",
+    "pinyin": [
+      "yàn",
+      "mén",
+      "zǐ",
+      "sāi"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "怀来",
+    "rhymeChar": "塞",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 158,
+    "text": "鸡田赤城",
+    "trad": "雞田赤城",
+    "pinyin": [
+      "jī",
+      "tián",
+      "chì",
+      "chéng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "中东",
+    "rhymeChar": "城",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 159,
+    "text": "昆池碣石",
+    "trad": "昆池碣石",
+    "pinyin": [
+      "kūn",
+      "chí",
+      "jié",
+      "shí"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "石",
+    "tags": [
+      "山水风物"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": [
+      {
+        "pos": 0,
+        "simp": "昆",
+        "trad": "昆",
+        "partnerVerseId": 12,
+        "partnerTrad": "崑"
+      }
+    ]
+  },
+  {
+    "id": 160,
+    "text": "钜野洞庭",
+    "trad": "鉅野洞庭",
+    "pinyin": [
+      "jù",
+      "yě",
+      "dòng",
+      "tíng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "中东",
+    "rhymeChar": "庭",
+    "tags": [
+      "山水风物"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 161,
+    "text": "旷远绵邈",
+    "trad": "曠遠綿邈",
+    "pinyin": [
+      "kuàng",
+      "yuǎn",
+      "mián",
+      "miǎo"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "遥条",
+    "rhymeChar": "邈",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 162,
+    "text": "岩岫杳冥",
+    "trad": "巖岫杳冥",
+    "pinyin": [
+      "yán",
+      "xiù",
+      "yǎo",
+      "míng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "中东",
+    "rhymeChar": "冥",
+    "tags": [
+      "山水风物"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 163,
+    "text": "治本于农",
+    "trad": "治本於農",
+    "pinyin": [
+      "zhì",
+      "běn",
+      "yú",
+      "nóng"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "中东",
+    "rhymeChar": "农",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 164,
+    "text": "务兹稼穑",
+    "trad": "務茲稼穡",
+    "pinyin": [
+      "wù",
+      "zī",
+      "jià",
+      "sè"
+    ],
+    "chapterId": 3,
+    "chapter": "山河社稷篇",
+    "chapterKey": "realm",
+    "sectionId": 6,
+    "section": "六 · 经略山河",
+    "rhymeGroup": "乜斜",
+    "rhymeChar": "穑",
+    "tags": [
+      "山河社稷"
+    ],
+    "difficulty": 3,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 165,
+    "text": "俶载南亩",
+    "trad": "俶載南畝",
+    "pinyin": [
+      "chù",
+      "zǎi",
+      "nán",
+      "mǔ"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "亩",
+    "tags": [
+      "职场"
+    ],
+    "difficulty": 3,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 166,
+    "text": "我艺黍稷",
+    "trad": "我藝黍稷",
+    "pinyin": [
+      "wǒ",
+      "yì",
+      "shǔ",
+      "jì"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "稷",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 167,
+    "text": "税熟贡新",
+    "trad": "稅熟貢新",
+    "pinyin": [
+      "chù",
+      "zǎi",
+      "nán",
+      "mǔ"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "新",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "载：此处读 zǎi（开始）",
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 168,
+    "text": "劝赏黜陟",
+    "trad": "勸賞黜陟",
+    "pinyin": [
+      "quàn",
+      "shǎng",
+      "chù",
+      "zhì"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "陟",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 3,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 169,
+    "text": "孟轲敦素",
+    "trad": "孟軻敦素",
+    "pinyin": [
+      "mèng",
+      "kē",
+      "dūn",
+      "sù"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "素",
+    "tags": [
+      "历史典故"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 170,
+    "text": "史鱼秉直",
+    "trad": "史魚秉直",
+    "pinyin": [
+      "shǐ",
+      "yú",
+      "bǐng",
+      "zhí"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "直",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 171,
+    "text": "庶几中庸",
+    "trad": "庶幾中庸",
+    "pinyin": [
+      "shù",
+      "jī",
+      "zhōng",
+      "yōng"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "中东",
+    "rhymeChar": "庸",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 172,
+    "text": "劳谦谨敕",
+    "trad": "勞謙謹敕",
+    "pinyin": [
+      "láo",
+      "qiān",
+      "jǐn",
+      "chì"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "敕",
+    "tags": [
+      "修身德行"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 173,
+    "text": "聆音察理",
+    "trad": "聆音察理",
+    "pinyin": [
+      "shù",
+      "jī",
+      "zhōng",
+      "yōng"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "中东",
+    "rhymeChar": "理",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "几：此处读 jī（接近）",
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 174,
+    "text": "鉴貌辨色",
+    "trad": "鑑貌辨色",
+    "pinyin": [
+      "jiàn",
+      "mào",
+      "biàn",
+      "sè"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "乜斜",
+    "rhymeChar": "色",
+    "tags": [
+      "职场"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 175,
+    "text": "贻厥嘉猷",
+    "trad": "貽厥嘉猷",
+    "pinyin": [
+      "yí",
+      "jué",
+      "jiā",
+      "yóu"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "由求",
+    "rhymeChar": "猷",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 176,
+    "text": "勉其祗植",
+    "trad": "勉其祗植",
+    "pinyin": [
+      "miǎn",
+      "qí",
+      "zhī",
+      "zhí"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "植",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 3,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 177,
+    "text": "省躬讥诫",
+    "trad": "省躬譏誡",
+    "pinyin": [
+      "shěng",
+      "gōng",
+      "jī",
+      "jiè"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "乜斜",
+    "rhymeChar": "诫",
+    "tags": [
+      "修身德行"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 178,
+    "text": "宠增抗极",
+    "trad": "寵增抗極",
+    "pinyin": [
+      "chǒng",
+      "zēng",
+      "kàng",
+      "jí"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "极",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 179,
+    "text": "殆辱近耻",
+    "trad": "殆辱近恥",
+    "pinyin": [
+      "xǐng",
+      "gōng",
+      "jī",
+      "jiè"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "乜斜",
+    "rhymeChar": "耻",
+    "tags": [
+      "修身"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "省：此处读 xǐng（反省）",
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 180,
+    "text": "林皋幸即",
+    "trad": "林皋幸即",
+    "pinyin": [
+      "lín",
+      "gāo",
+      "xìng",
+      "jí"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "即",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 181,
+    "text": "两疏见机",
+    "trad": "兩疏見機",
+    "pinyin": [
+      "liǎng",
+      "shū",
+      "jiàn",
+      "jī"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "机",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 182,
+    "text": "解组谁逼",
+    "trad": "解組誰逼",
+    "pinyin": [
+      "jiě",
+      "zǔ",
+      "shuí",
+      "bī"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "逼",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 183,
+    "text": "索居闲处",
+    "trad": "索居閒處",
+    "pinyin": [
+      "suǒ",
+      "jū",
+      "xián",
+      "chù"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "处",
+    "tags": [
+      "处世"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 184,
+    "text": "沉默寂寥",
+    "trad": "沉默寂寥",
+    "pinyin": [
+      "chén",
+      "mò",
+      "jì",
+      "liáo"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "遥条",
+    "rhymeChar": "寥",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 185,
+    "text": "求古寻论",
+    "trad": "求古尋論",
+    "pinyin": [
+      "suǒ",
+      "jū",
+      "xián",
+      "chǔ"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "论",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "处：此处读 chǔ（居住）",
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 186,
+    "text": "散虑逍遥",
+    "trad": "散慮逍遙",
+    "pinyin": [
+      "sàn",
+      "lǜ",
+      "xiāo",
+      "yáo"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "遥条",
+    "rhymeChar": "遥",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 187,
+    "text": "欣奏累遣",
+    "trad": "欣奏累遣",
+    "pinyin": [
+      "qiú",
+      "gǔ",
+      "xún",
+      "lùn"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "人辰",
+    "rhymeChar": "遣",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 188,
+    "text": "戚谢欢招",
+    "trad": "慼謝歡招",
+    "pinyin": [
+      "qī",
+      "xiè",
+      "huān",
+      "zhāo"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "遥条",
+    "rhymeChar": "招",
+    "tags": [
+      "人伦交友"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": [
+      {
+        "pos": 0,
+        "simp": "戚",
+        "trad": "慼",
+        "partnerVerseId": 205,
+        "partnerTrad": "戚"
+      }
+    ]
+  },
+  {
+    "id": 189,
+    "text": "渠荷的历",
+    "trad": "渠荷的歷",
+    "pinyin": [
+      "xīn",
+      "zòu",
+      "lěi",
+      "qiǎn"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "言前",
+    "rhymeChar": "历",
+    "tags": [
+      "山水风物",
+      "友情"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "累：此处读 lěi（忧累）",
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 190,
+    "text": "园莽抽条",
+    "trad": "園莽抽條",
+    "pinyin": [
+      "yuán",
+      "mǎng",
+      "chōu",
+      "tiáo"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "遥条",
+    "rhymeChar": "条",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 191,
+    "text": "枇杷晚翠",
+    "trad": "枇杷晚翠",
+    "pinyin": [
+      "qú",
+      "hé",
+      "dì",
+      "lì"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "翠",
+    "tags": [
+      "山水风物"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "的：此处读 dì（鲜明）",
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 192,
+    "text": "梧桐早凋",
+    "trad": "梧桐早凋",
+    "pinyin": [
+      "wú",
+      "tóng",
+      "zǎo",
+      "diāo"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "遥条",
+    "rhymeChar": "凋",
+    "tags": [
+      "山水风物"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 193,
+    "text": "陈根委翳",
+    "trad": "陳根委翳",
+    "pinyin": [
+      "chén",
+      "gēn",
+      "wěi",
+      "yì"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "翳",
+    "tags": [
+      "勉励"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 194,
+    "text": "落叶飘摇",
+    "trad": "落葉飄颻",
+    "pinyin": [
+      "luò",
+      "yè",
+      "piāo",
+      "yáo"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "遥条",
+    "rhymeChar": "摇",
+    "tags": [
+      "山水风物"
+    ],
+    "difficulty": 3,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 195,
+    "text": "游鹍独运",
+    "trad": "遊鵾獨運",
+    "pinyin": [
+      "yóu",
+      "kūn",
+      "dú",
+      "yùn"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "人辰",
+    "rhymeChar": "运",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 3,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 196,
+    "text": "凌摩绛霄",
+    "trad": "凌摩絳霄",
+    "pinyin": [
+      "líng",
+      "mó",
+      "jiàng",
+      "xiāo"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "遥条",
+    "rhymeChar": "霄",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 197,
+    "text": "耽读玩市",
+    "trad": "耽讀玩市",
+    "pinyin": [
+      "yóu",
+      "kūn",
+      "dú",
+      "yùn"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "人辰",
+    "rhymeChar": "市",
+    "tags": [
+      "治学惜时",
+      "勉励"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 198,
+    "text": "寓目囊箱",
+    "trad": "寓目囊箱",
+    "pinyin": [
+      "yù",
+      "mù",
+      "náng",
+      "xiāng"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 7,
+    "section": "七 · 农政林泉",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "箱",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": "「游鹍」正字为「遊鵾」，亦常通「鲲鹏」之典",
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 199,
+    "text": "易輶攸畏",
+    "trad": "易輶攸畏",
+    "pinyin": [
+      "yì",
+      "yóu",
+      "yōu",
+      "wèi"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "灰堆",
+    "rhymeChar": "畏",
+    "tags": [
+      "治学"
+    ],
+    "difficulty": 3,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 200,
+    "text": "属耳垣墙",
+    "trad": "屬耳垣牆",
+    "pinyin": [
+      "shǔ",
+      "ěr",
+      "yuán",
+      "qiáng"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "墙",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 3,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 201,
+    "text": "具膳餐饭",
+    "trad": "具膳餐飯",
+    "pinyin": [
+      "yì",
+      "yóu",
+      "yōu",
+      "wèi"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "灰堆",
+    "rhymeChar": "饭",
+    "tags": [
+      "生活雅趣"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 202,
+    "text": "适口充肠",
+    "trad": "適口充腸",
+    "pinyin": [
+      "zhǔ",
+      "ěr",
+      "yuán",
+      "qiáng"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "肠",
+    "tags": [
+      "处世"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "属：此处读 zhǔ（连接、附着）",
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 203,
+    "text": "饱饫烹宰",
+    "trad": "飽飫烹宰",
+    "pinyin": [
+      "bǎo",
+      "yù",
+      "pēng",
+      "zǎi"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "怀来",
+    "rhymeChar": "宰",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 3,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 204,
+    "text": "饥厌糟糠",
+    "trad": "饑厭糟糠",
+    "pinyin": [
+      "jī",
+      "yàn",
+      "zāo",
+      "kāng"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "糠",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 205,
+    "text": "亲戚故旧",
+    "trad": "親戚故舊",
+    "pinyin": [
+      "qīn",
+      "qi",
+      "gù",
+      "jiù"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "由求",
+    "rhymeChar": "旧",
+    "tags": [
+      "人伦交友"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": [
+      {
+        "pos": 1,
+        "simp": "戚",
+        "trad": "戚",
+        "partnerVerseId": 188,
+        "partnerTrad": "慼"
+      }
+    ]
+  },
+  {
+    "id": 206,
+    "text": "老少异粮",
+    "trad": "老少異糧",
+    "pinyin": [
+      "lǎo",
+      "shào",
+      "yì",
+      "liáng"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "粮",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "少：此处读 shào（年少）",
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 207,
+    "text": "妾御绩纺",
+    "trad": "妾御績紡",
+    "pinyin": [
+      "qiè",
+      "yù",
+      "jì",
+      "fǎng"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "纺",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 208,
+    "text": "侍巾帷房",
+    "trad": "侍巾帷房",
+    "pinyin": [
+      "shì",
+      "jīn",
+      "wéi",
+      "fáng"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "房",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 209,
+    "text": "纨扇圆洁",
+    "trad": "紈扇圓潔",
+    "pinyin": [
+      "wán",
+      "shàn",
+      "yuán",
+      "jié"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "乜斜",
+    "rhymeChar": "洁",
+    "tags": [
+      "生活雅趣"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": [
+      {
+        "pos": 3,
+        "simp": "洁",
+        "trad": "潔",
+        "partnerVerseId": 41,
+        "partnerTrad": "絜"
+      }
+    ]
+  },
+  {
+    "id": 210,
+    "text": "银烛炜煌",
+    "trad": "銀燭煒煌",
+    "pinyin": [
+      "yín",
+      "zhú",
+      "wěi",
+      "huáng"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "煌",
+    "tags": [
+      "生活雅趣"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 211,
+    "text": "昼眠夕寐",
+    "trad": "晝眠夕寐",
+    "pinyin": [
+      "zhòu",
+      "mián",
+      "xī",
+      "mèi"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "灰堆",
+    "rhymeChar": "寐",
+    "tags": [
+      "生活雅趣"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 212,
+    "text": "蓝笋象床",
+    "trad": "籃筍象牀",
+    "pinyin": [
+      "lán",
+      "sǔn",
+      "xiàng",
+      "chuáng"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "床",
+    "tags": [
+      "生活雅趣"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 213,
+    "text": "弦歌酒宴",
+    "trad": "絃歌酒讌",
+    "pinyin": [
+      "xián",
+      "gē",
+      "jiǔ",
+      "yàn"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "言前",
+    "rhymeChar": "宴",
+    "tags": [
+      "生活雅趣"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 214,
+    "text": "接杯举觞",
+    "trad": "接杯舉觴",
+    "pinyin": [
+      "jiē",
+      "bēi",
+      "jǔ",
+      "shāng"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "觞",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 215,
+    "text": "矫手顿足",
+    "trad": "矯手頓足",
+    "pinyin": [
+      "jiǎo",
+      "shǒu",
+      "dùn",
+      "zú"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "足",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 216,
+    "text": "悦豫且康",
+    "trad": "悅豫且康",
+    "pinyin": [
+      "yuè",
+      "yù",
+      "qiě",
+      "kāng"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "康",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 217,
+    "text": "嫡后嗣续",
+    "trad": "嫡後嗣續",
+    "pinyin": [
+      "dí",
+      "hòu",
+      "sì",
+      "xù"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "续",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 218,
+    "text": "祭祀蒸尝",
+    "trad": "祭祀烝嘗",
+    "pinyin": [
+      "jì",
+      "sì",
+      "zhēng",
+      "cháng"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "尝",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 219,
+    "text": "稽颡再拜",
+    "trad": "稽顙再拜",
+    "pinyin": [
+      "jī",
+      "sǎng",
+      "zài",
+      "bài"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "怀来",
+    "rhymeChar": "拜",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 3,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 220,
+    "text": "悚惧恐惶",
+    "trad": "悚懼恐惶",
+    "pinyin": [
+      "sǒng",
+      "jù",
+      "kǒng",
+      "huáng"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "惶",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 221,
+    "text": "笺牒简要",
+    "trad": "箋牒簡要",
+    "pinyin": [
+      "qǐ",
+      "sǎng",
+      "zài",
+      "bài"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "怀来",
+    "rhymeChar": "要",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "稽：此处读 qǐ（稽颡，额头触地）",
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 222,
+    "text": "顾答审详",
+    "trad": "顧答審詳",
+    "pinyin": [
+      "gù",
+      "dá",
+      "shěn",
+      "xiáng"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "详",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 223,
+    "text": "骸垢想浴",
+    "trad": "骸垢想浴",
+    "pinyin": [
+      "hái",
+      "gòu",
+      "xiǎng",
+      "yù"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "浴",
+    "tags": [
+      "职场"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 224,
+    "text": "执热愿凉",
+    "trad": "執熱願涼",
+    "pinyin": [
+      "jiān",
+      "dié",
+      "jiǎn",
+      "yào"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "遥条",
+    "rhymeChar": "凉",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 225,
+    "text": "驴骡犊特",
+    "trad": "驢騾犢特",
+    "pinyin": [
+      "lǘ",
+      "luó",
+      "dú",
+      "tè"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "乜斜",
+    "rhymeChar": "特",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 226,
+    "text": "骇跃超骧",
+    "trad": "駭躍超驤",
+    "pinyin": [
+      "hài",
+      "yuè",
+      "chāo",
+      "xiāng"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "骧",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 227,
+    "text": "诛斩贼盗",
+    "trad": "誅斬賊盜",
+    "pinyin": [
+      "zhū",
+      "zhǎn",
+      "zéi",
+      "dào"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "遥条",
+    "rhymeChar": "盗",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 228,
+    "text": "捕获叛亡",
+    "trad": "捕獲叛亡",
+    "pinyin": [
+      "bǔ",
+      "huò",
+      "pàn",
+      "wáng"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "亡",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 229,
+    "text": "布射辽丸",
+    "trad": "布射遼丸",
+    "pinyin": [
+      "bù",
+      "shè",
+      "liáo",
+      "wán"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "言前",
+    "rhymeChar": "丸",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 230,
+    "text": "嵇琴阮啸",
+    "trad": "嵇琴阮嘯",
+    "pinyin": [
+      "jī",
+      "qín",
+      "ruǎn",
+      "xiào"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "遥条",
+    "rhymeChar": "啸",
+    "tags": [
+      "生活雅趣"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 231,
+    "text": "恬笔伦纸",
+    "trad": "恬筆倫紙",
+    "pinyin": [
+      "tián",
+      "bǐ",
+      "lún",
+      "zhǐ"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "纸",
+    "tags": [
+      "治学惜时"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 232,
+    "text": "钧巧任钓",
+    "trad": "鈞巧任釣",
+    "pinyin": [
+      "jūn",
+      "qiǎo",
+      "rèn",
+      "diào"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "遥条",
+    "rhymeChar": "钓",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 233,
+    "text": "释纷利俗",
+    "trad": "釋紛利俗",
+    "pinyin": [
+      "shì",
+      "fēn",
+      "lì",
+      "sú"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "俗",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 234,
+    "text": "并皆佳妙",
+    "trad": "並皆佳妙",
+    "pinyin": [
+      "bìng",
+      "jiē",
+      "jiā",
+      "miào"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "遥条",
+    "rhymeChar": "妙",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": [
+      {
+        "pos": 0,
+        "simp": "并",
+        "trad": "並",
+        "partnerVerseId": 154,
+        "partnerTrad": "并"
+      }
+    ]
+  },
+  {
+    "id": 235,
+    "text": "毛施淑姿",
+    "trad": "毛施淑姿",
+    "pinyin": [
+      "máo",
+      "shī",
+      "shū",
+      "zī"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "衣期",
+    "rhymeChar": "姿",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 236,
+    "text": "工颦妍笑",
+    "trad": "工顰妍笑",
+    "pinyin": [
+      "gōng",
+      "pín",
+      "yán",
+      "xiào"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "遥条",
+    "rhymeChar": "笑",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 3,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 237,
+    "text": "年矢每催",
+    "trad": "年矢每催",
+    "pinyin": [
+      "nián",
+      "shǐ",
+      "měi",
+      "cuī"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "灰堆",
+    "rhymeChar": "催",
+    "tags": [
+      "治学惜时"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 238,
+    "text": "羲晖朗曜",
+    "trad": "羲暉朗曜",
+    "pinyin": [
+      "xī",
+      "huī",
+      "lǎng",
+      "yào"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "遥条",
+    "rhymeChar": "曜",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 239,
+    "text": "璇玑悬斡",
+    "trad": "璇璣懸斡",
+    "pinyin": [
+      "xuán",
+      "jī",
+      "xuán",
+      "wò"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "梭波",
+    "rhymeChar": "斡",
+    "tags": [
+      "天文历法",
+      "惜时"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 240,
+    "text": "晦魄环照",
+    "trad": "晦魄環照",
+    "pinyin": [
+      "huì",
+      "pò",
+      "huán",
+      "zhào"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "遥条",
+    "rhymeChar": "照",
+    "tags": [
+      "天文历法"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 241,
+    "text": "指薪修祜",
+    "trad": "指薪修祜",
+    "pinyin": [
+      "xuán",
+      "jī",
+      "xuán",
+      "wò"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "梭波",
+    "rhymeChar": "祜",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": "斡：读 wò（运转）",
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 242,
+    "text": "永绥吉劭",
+    "trad": "永綏吉劭",
+    "pinyin": [
+      "yǒng",
+      "suí",
+      "jí",
+      "shào"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "遥条",
+    "rhymeChar": "劭",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 243,
+    "text": "矩步引领",
+    "trad": "矩步引領",
+    "pinyin": [
+      "jǔ",
+      "bù",
+      "yǐn",
+      "lǐng"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "中东",
+    "rhymeChar": "领",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 244,
+    "text": "俯仰廊庙",
+    "trad": "俯仰廊廟",
+    "pinyin": [
+      "fǔ",
+      "yǎng",
+      "láng",
+      "miào"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "遥条",
+    "rhymeChar": "庙",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 245,
+    "text": "束带矜庄",
+    "trad": "束帶矜莊",
+    "pinyin": [
+      "jǔ",
+      "bù",
+      "yǐn",
+      "lǐng"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "中东",
+    "rhymeChar": "庄",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 246,
+    "text": "徘徊瞻眺",
+    "trad": "徘徊瞻眺",
+    "pinyin": [
+      "pái",
+      "huái",
+      "zhān",
+      "tiào"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "遥条",
+    "rhymeChar": "眺",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 247,
+    "text": "孤陋寡闻",
+    "trad": "孤陋寡聞",
+    "pinyin": [
+      "shù",
+      "dài",
+      "jīn",
+      "zhuāng"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "江阳",
+    "rhymeChar": "闻",
+    "tags": [
+      "治学惜时"
+    ],
+    "difficulty": 2,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 248,
+    "text": "愚蒙等诮",
+    "trad": "愚蒙等誚",
+    "pinyin": [
+      "yú",
+      "méng",
+      "děng",
+      "qiào"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "遥条",
+    "rhymeChar": "诮",
+    "tags": [
+      "治学惜时"
+    ],
+    "difficulty": 3,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  },
+  {
+    "id": 249,
+    "text": "谓语助者",
+    "trad": "謂語助者",
+    "pinyin": [
+      "wèi",
+      "yǔ",
+      "zhù",
+      "zhě"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "乜斜",
+    "rhymeChar": "者",
+    "tags": [
+      "治学"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": true,
+    "mergedNotes": []
+  },
+  {
+    "id": 250,
+    "text": "焉哉乎也",
+    "trad": "焉哉乎也",
+    "pinyin": [
+      "yān",
+      "zāi",
+      "hū",
+      "yě"
+    ],
+    "chapterId": 4,
+    "chapter": "隐逸人生篇",
+    "chapterKey": "life",
+    "sectionId": 8,
+    "section": "八 · 日常哲思",
+    "rhymeGroup": "乜斜",
+    "rhymeChar": "也",
+    "tags": [
+      "隐逸人生"
+    ],
+    "difficulty": 1,
+    "polyphoneNote": null,
+    "variant": null,
+    "hasAllusion": false,
+    "mergedNotes": []
+  }
+]
