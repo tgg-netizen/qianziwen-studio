@@ -1,5 +1,7 @@
 {
+  "schemaVersion": 2,
   "id": "qianziwen",
+  "releaseVersion": "1.0.0",
   "title": {
     "simp": "千字文·千机星图",
     "trad": "千字文·千機星圖"
@@ -18,11 +20,13 @@
     "trad": "南朝梁"
   },
   "genre": "four-char-rhyme",
+  "contentLoading": "eager",
   "hierarchyLabels": {
     "group": { "simp": "篇章", "trad": "篇章" },
     "section": { "simp": "节段", "trad": "節段" },
     "unit": { "simp": "句", "trad": "句" }
   },
+  "defaultNavTabs": ["starmap", "study", "brush", "practice", "apply"],
   "features": {
     "starmapMatrix": true,
     "brushBoard": true,
@@ -32,19 +36,24 @@
     "speakerTimeline": false,
     "episodeSummary": false,
     "openingVerse": false,
-    "comparisonView": true
+    "comparisonView": true,
+    "byokTtsEnabled": true,
+    "pronunciationFlagging": true
   },
   "audioDefaults": {
+    "audioMode": "single-track",
     "defaultRate": 0.9,
     "beatPattern": "2-2",
     "defaultFocusLayout": "scroll",
     "followReadPauseMs": 1500,
-    "voiceLabel": {
-      "simp": "云扬（沉稳播音男声 · Neural TTS）",
-      "trad": "雲揚（沉穩播音男聲 · Neural TTS）"
-    },
-    "audioUrl": "/audio/qianziwen-full.mp3",
-    "cuesUrl": "/audio/recitation.cues.json"
+    "defaultVoiceId": "yunyang",
+    "voicesManifestUrl": "/audio/voices.json?v=2",
+    "pronunciationOverridesPath": "scripts/pronunciation-overrides.json"
+  },
+  "ambienceDefaults": {
+    "enabled": true,
+    "defaultId": "off",
+    "defaultVolume": 0.22
   },
   "themeDefaults": {
     "defaultTheme": "paper",

@@ -1,4 +1,4 @@
-# 《千字文·千机星图》
+# 《千字文·千机星图》 v1.0.0 定版
 
 一款从 **不熟悉 → 熟悉 → 熟练化用** 的全链路《千字文》多媒体交互学习应用，采用 **宣纸墨韵 × 千机星图** 双主题设计，纯前端零后端部署在 GitHub Pages。
 
@@ -7,44 +7,50 @@
 - 主站（`tgg-netizen/qianziwen-studio`）：https://1000w.ccwu.cc
 - 镜像（`tgg-netizen/qianziwen-mirror`）：https://8848.devs.li
 
-## 核心特性
+## 核心特性（v1.0.0 定版）
 
-1. **学术级文本校验**：
+1. **学术级文本校验与简繁双轨**：
    - 通行繁体本 **250 句 / 1,000 字零重复**（由 `scripts/verify-text.mjs` 在每次构建时严格校验）。
-   - 默认简体展示，并明确标注因简化字合并产生的 **6 组重字**（`云/雲`、`发/髮/發`、`昆/崑`、`洁/絜/潔`、`并/並`、`戚/慼`），一键切换简/繁。
-   - 收录多音字注音勘正与历史版本异文参考。
-2. **千字收集星图**：按 4 大篇章 / 星阶（灰星 → 青玉 → 泥金 → 朱印）/ 韵辙 / 简繁归并字 / 关键词实时筛选。
-3. **动态水墨意境画卷**：四大篇章专属交互式 SVG 场景（星轨月相滑块、青松涟漪、云岚视差、四季色盘）。
-4. **声律吟诵与田字格临摹**：
-   - Web Audio API 实时合成**木鱼 / 古琴泛音 / 磬音**四言「二二拍」节拍器。
-   - Web Speech API 逐句朗读（`0.7x–1.5x` 变速、循环跟读与优雅降级）。
-   - Canvas 笔锋模拟田字格 / 米字格描红临摹板。
-5. **三阶学习闭环**：
-   - L1 初识：逐句精读、典故 3 步剧场、临摹记数。
-   - L2 熟悉：10 句快速自测、SM-2 间隔重复闪卡（`Space` / `1-4` 快捷键）、渐进式遮罩背诵、听音辨句、古韵飞花令。
-   - L3 化用：情境化造句盖「朱印」、现代写作转化器、高分辨率朱印 PNG 海报导出、Markdown 摘抄本导出。
-6. **PWA 离线与备份**：内置轻量 Service Worker 离线缓存 + `localStorage` JSON 导出/导入（按时间戳 LWW 合并）。
+   - 全语境 **简 / 繁** 一键切换：UI、详注、标签、`<html lang>` 同步切换；简体默认汉语拼音，繁体自动切换台湾**注音符号（ㄅㄆㄇㄈ）**。
+   - 明确标注因简化字合并产生的 **6 组重字**（`云/雲`、`发/髮/發`、`昆/崑`、`洁/絜/潔`、`并/並`、`戚/慼`），并附多音字勘正与版本异文出处。
+2. **四套神经语音音色 + 自定义 TTS 接口**：
+   - 内置 **4 套** 按句/按字时间轴对齐的 MP3 朗诵包（`云扬 · 播音男声`、`晓晓 · 温润女声`、`云希 · 朗诵男声`、`云哲 · 国语男声`），基于 **45 条 text-keyed 古音校音表**重新生成。
+   - 默认语速 **`0.9x`**、支持 **跨天单设备断点续读**、**跟读停顿模式**、以及精读页 **`标错读音` → `勘误` 一键导出**闭环。
+   - 提供可插拔离线 CLI 生成脚本 `scripts/generate-voice.py`（支持 `edge-tts` 与 `openai-compat`）及页面内 **BYOK `/v1/audio/speech` 单句试听**。
+3. **10 种零流量 Web Audio 背景音景与睡眠定时**：
+   - **助记专注（5 种）**：细雨书窗、松风竹韵、溪流潺潺、古琴禅韵、α波专注（10 Hz 双耳节拍）。
+   - **睡前助眠（5 种）**：深沉褐噪、温和粉噪、深夜海浪、炭炉微火、远山磬钟。
+   - 独立双音量滑块（朗诵音量 / 背景音量），暂停朗诵仍可单独播放助眠音；**睡眠定时**（10/20/30/45/60 分钟、读完本句/本篇、指定时刻）到点前 **8 秒双轨同步渐隐**并落盘断点。
+4. **全屏专注模式**：
+   - 桌面与手机（`100dvh`）一键隐去所有次要 UI，默认 **`卷轴连读`** 并自动居中当前句，支持切换 `单句聚焦`、译文开关及防熄屏 Wake Lock。
+5. **五字体书法临摹与三阶掌握闭环**：
+   - 默认 SIL OFL-1.1 霞鹜文楷子集（覆盖全部 1,354 简繁用字），支持 **楷书 / 颜体 / 隶书 / 宋体 / 黑体** 切换及本地 `.ttf/.otf/.woff2` 即时导入；**描红 / 临写 / 背写** 三档模式。
+   - L0 灰星 → L1 青玉 → L2 泥金（SM-2 间隔闪卡、遮罩背诵、听音辨句、飞花令）→ L3 朱印（情境造句、现代写作转化、朱印 PNG 海报与 Markdown 导出）。
+6. **PWA 离线与备份**：Service Worker（`qzw-star-v5`）离线缓存外壳与音色清单，`localStorage v4` JSON 导出/导入（按时间戳 LWW 合并）。
 
-## 本地开发与校验
+## 本地开发与自定义音色生成
 
 ```bash
 npm install
-npm run verify     # 校验 250 句、1000 繁体不重字、6 组简体归并、拼音及体积预算
+npm run verify     # 校验 250 句、1000 繁体不重字、6 组简体归并、拼音/注音及体积预算
 npm run dev        # 启动开发服务器
 npm run build      # 校验 + TypeScript 检查 + Vite 生产构建
+
+# 生成新的自定义音色包（示例：edge-tts 或 OpenAI 兼容 TTS 接口）
+python3 scripts/generate-voice.py --voice zh-CN-YunjianNeural --id yunjian --name "云健 · 评书男声"
+TTS_API_KEY=... python3 scripts/generate-voice.py --provider openai-compat --base-url https://api.openai.com/v1 --model gpt-4o-mini-tts --voice onyx --id custom-onyx --name "Onyx 定制"
 ```
+
+## 通用引擎与下一部经典
+
+本项目已完成架构沉淀，可复用为任意中国古典经典的交互学习引擎（下一部筹备中：《警世通言》独立仓库 `tgg-netizen/jingshitongyan-studio`）：
+
+- 完整软件需求说明书（**v2.0**）：[docs/SRS.md](docs/SRS.md)
+- 《千字文》参考配置包：[classics/qianziwen.manifest.json](classics/qianziwen.manifest.json)
+- 新增经典与分卷话本指南：[classics/README.md](classics/README.md)
+- 版本演进记录：[CHANGELOG.md](CHANGELOG.md)
 
 ## DNS 配置说明
 
-- `ccwu.cc`（dnshe 控制台）：添加 `CNAME` 记录 `1000w` → `tgg-netizen.github.io`
-- `devs.li`（DigitalOcean DNS）：将 `8848` 的 `CNAME` 记录由占位符 `username.github.io` 修改为 `tgg-netizen.github.io`
-
-> 若希望每次推送 `main` 时自动同步推送 `qianziwen-mirror` 仓库，可在 `qianziwen-studio` 仓库 Secrets 中添加具备 `qianziwen-mirror` 写入权限的 Fine-grained PAT：`MIRROR_DEPLOY_TOKEN`。
-
-## 通用复用与软件需求说明书
-
-本项目已完成架构抽象，可复用为任意中国古典经典的交互学习引擎（《三字经》《诗经》《论语》《警世通言》／《醒世恒言》等）：
-
-- 完整软件需求说明书：[docs/SRS.md](docs/SRS.md)
-- 《千字文》参考配置包：[classics/qianziwen.manifest.json](classics/qianziwen.manifest.json)
-- 新增经典 5 步手册：[classics/README.md](classics/README.md)
+- `ccwu.cc`：`CNAME` `1000w` → `tgg-netizen.github.io`
+- `devs.li`：`CNAME` `8848` → `tgg-netizen.github.io`

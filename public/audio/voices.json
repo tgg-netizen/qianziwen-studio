@@ -61,6 +61,26 @@
       "durationMs": 398361,
       "provider": "edge-tts",
       "voiceCode": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "yunjhe",
+      "label": {
+        "simp": "云哲 · 国语男声",
+        "trad": "雲哲 · 國語男聲"
+      },
+      "tag": {
+        "simp": "国语",
+        "trad": "國語"
+      },
+      "desc": {
+        "simp": "温润国语男声，适合繁体与注音语境",
+        "trad": "溫潤國語男聲，適合繁體與注音語境"
+      },
+      "audioUrl": "/audio/qianziwen-yunjhe.mp3?v=2",
+      "cuesUrl": "/audio/qianziwen-yunjhe.cues.json?v=2",
+      "durationMs": 430548,
+      "provider": "edge-tts",
+      "voiceCode": "zh-TW-YunJheNeural"
     }
   ]
 }

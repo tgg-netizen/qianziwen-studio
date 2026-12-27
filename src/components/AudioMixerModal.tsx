@@ -192,14 +192,19 @@ export const AudioMixerModal: React.FC<AudioMixerModalProps> = ({
         {/* 2. Background Ambience (10 procedural Web Audio sounds) */}
         {tab === 'ambience' && (
           <div>
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.6rem' }}>
-              <span className="muted" style={{ fontSize: '0.8rem' }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.75rem', marginBottom: '0.6rem' }}>
+              <span className="muted" style={{ fontSize: '0.8rem', flex: 1 }}>
                 {isTrad
                   ? '純 Web Audio 即時合成 · 零流量離線可用 · 暫停朗誦時仍可單獨播放助眠'
                   : '纯 Web Audio 实时合成 · 零流量离线可用 · 暂停朗诵时仍可单独播放助眠'}
               </span>
               {ambienceId !== 'off' && (
-                <button type="button" className="btn btn-sm btn-ghost" onClick={() => onSelectAmbience('off')}>
+                <button
+                  type="button"
+                  className="btn btn-sm btn-ghost"
+                  style={{ flexShrink: 0, whiteSpace: 'nowrap' }}
+                  onClick={() => onSelectAmbience('off')}
+                >
                   {isTrad ? '關閉背景音' : '关闭背景音'}
                 </button>
               )}
