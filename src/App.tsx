@@ -28,12 +28,14 @@ import type {
 import { applySm2Review, createEmptyProgress, type ReviewGrade } from './lib/sm2';
 import {
   defaultState,
+  isFirstVisit,
   loadState,
   mergeImportedState,
   saveState,
   todayStr,
   touchStreak,
 } from './lib/storage';
+import { createDualSleepTimer } from './lib/sleepTimer';
 import {
   findCueByTime,
   formatTimeMs,
@@ -67,17 +69,25 @@ function getInitialVerseId(fallback: number): number {
 const FADE_OUT_MS = 8000;
 
 export function App() {
+  const [firstVisitFlag] = useState<boolean>(() => isFirstVisit());
   const [state, setState] = useState<AppState>(() => touchStreak(loadState()));
   const [tab, setTab] = useState<TabKey>('map');
   const [verseId, setVerseId] = useState<number>(() => getInitialVerseId(loadState().lastVerseId || 1));
   const [charPos, setCharPos] = useState(0);
   const [practiceMode, setPracticeMode] = useState<PracticeMode>('flash');
   const [showBackup, setShowBackup] = useState(false);
-  const [focusOpen, setFocusOpen] = useState(false);
+  const [focusOpen, setFocusOpen] = useState<boolean>(() => firstVisitFlag);
+  const [focusAutoOpened, setFocusAutoOpened] = useState<boolean>(() => firstVisitFlag);
   const [showSleepModal, setShowSleepModal] = useState(false);
   const [showAudioMixer, setShowAudioMixer] = useState(false);
-  const [sleepTimer, setSleepTimer] = useState<SleepTimerMode>({ kind: 'off' });
-  const [sleepRemainingLabel, setSleepRemainingLabel] = useState<string | null>(null);
+  const [sleepTimer, setSleepTimer] = useState<SleepTimerMode>(() =>
+    firstVisitFlag ? createDualSleepTimer(30, '23:30') : { kind: 'off' }
+  );
+  const [sleepRemainingLabel, setSleepRemainingLabel] = useState<string | null>(() => {
+    if (!firstVisitFlag) return null;
+    const t0 = createDualSleepTimer(30, '23:30');
+    return formatTimeMs(t0.endAt - Date.now());
+  });
   const [sleepToast, setSleepToast] = useState<string | null>(null);
   const [richMapSimp, setRichMapSimp] = useState<Record<string, VerseRich>>({});
   const [richMapTrad, setRichMapTrad] = useState<Record<string, VerseRich>>({});
@@ -383,6 +393,22 @@ export function App() {
   // Cleanup ambience on unmount
   useEffect(() => () => ambienceEngine.stop(), []);
 
+  // Unlock default background ambience (e.g., guqin) on the first user gesture
+  useEffect(() => {
+    if (state.ambienceId === 'off') return;
+    const wake = () => {
+      ambienceEngine.start(state.ambienceId, state.ambienceVolume);
+      window.removeEventListener('pointerdown', wake);
+      window.removeEventListener('keydown', wake);
+    };
+    window.addEventListener('pointerdown', wake, { passive: true });
+    window.addEventListener('keydown', wake);
+    return () => {
+      window.removeEventListener('pointerdown', wake);
+      window.removeEventListener('keydown', wake);
+    };
+  }, [state.ambienceId, state.ambienceVolume]);
+
   const activeVerse = useMemo(() => VERSES[verseId - 1] || VERSES[0], [verseId]);
   const activeRich: VerseRich = richMap[String(activeVerse.id)] || {
     translation: isTrad ? '正在載入詳註…' : '正在加载详注…',
@@ -593,7 +619,7 @@ export function App() {
       setSleepRemainingLabel(null);
       if (audioRef.current) audioRef.current.volume = voiceVolRef.current;
       ambienceEngine.setFadeMultiplier(1);
-    } else if (next.kind === 'countdown' || next.kind === 'time') {
+    } else if (next.kind === 'countdown' || next.kind === 'time' || next.kind === 'dual') {
       setSleepRemainingLabel(formatTimeMs(next.endAt - Date.now()));
     } else if (next.kind === 'verse') {
       setSleepRemainingLabel('本句末');
@@ -837,6 +863,8 @@ export function App() {
           fontKey={state.fontKey}
           hasCustomFont={Boolean(state.customFontName)}
           layout={state.focusLayout}
+          showTrans={Boolean(state.focusShowTrans)}
+          autoOpened={focusAutoOpened}
           activeVerseId={recVerseId}
           activeCharPos={recCharPos}
           isPlaying={recPlaying}
@@ -847,14 +875,23 @@ export function App() {
           sleepRemainingLabel={sleepRemainingLabel}
           sleepActive={sleepActive}
           ambienceActive={state.ambienceId !== 'off'}
+          ambienceLabel={ambienceLabel}
           onToggleLayout={(next: FocusLayout) => setState((prev) => ({ ...prev, focusLayout: next }))}
-          onPlayPause={handleRecitationPlayPause}
+          onToggleTrans={() => setState((prev) => ({ ...prev, focusShowTrans: !prev.focusShowTrans }))}
+          onPlayPause={() => {
+            if (state.ambienceId !== 'off') ambienceEngine.start(state.ambienceId, state.ambienceVolume);
+            handleRecitationPlayPause();
+          }}
           onJumpVerse={(id) => jumpToRecitationVerse(id)}
           onChangeRate={handleChangeRate}
           onOpenSleepTimer={() => setShowSleepModal(true)}
           onOpenAudioMixer={() => setShowAudioMixer(true)}
           onToggleScript={() => setState((prev) => ({ ...prev, scriptMode: prev.scriptMode === 'simp' ? 'trad' : 'simp' }))}
-          onClose={() => setFocusOpen(false)}
+          onClose={() => {
+            setFocusOpen(false);
+            setFocusAutoOpened(false);
+            setState((prev) => ({ ...prev, autoFocusOnFirstVisit: false }));
+          }}
         />
       )}
 

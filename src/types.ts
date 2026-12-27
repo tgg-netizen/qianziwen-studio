@@ -57,6 +57,14 @@ export type SleepTimerMode =
   | { kind: 'off' }
   | { kind: 'countdown'; endAt: number; label: string }
   | { kind: 'time'; endAt: number; label: string; isTomorrow: boolean }
+  | {
+      kind: 'dual';
+      endAt: number;
+      countdownMinutes: number;
+      clockTime: string;
+      winner: 'countdown' | 'clock';
+      isTomorrow: boolean;
+    }
   | { kind: 'verse'; targetVerseId: number }
   | { kind: 'chapter'; targetChapterId: number };
 
@@ -170,6 +178,8 @@ export interface AppState {
   fontKey: CalligraphyFontKey;
   customFontName?: string;
   focusLayout: FocusLayout;
+  focusShowTrans?: boolean;
+  autoFocusOnFirstVisit?: boolean;
   voiceId: string;
   voiceVolume: number;
   ambienceId: AmbienceId;

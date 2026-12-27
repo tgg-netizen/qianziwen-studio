@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef } from 'react';
 import {
   Play,
   Pause,
@@ -30,6 +30,8 @@ interface FocusOverlayProps {
   fontKey: CalligraphyFontKey;
   hasCustomFont: boolean;
   layout: FocusLayout;
+  showTrans: boolean;
+  autoOpened?: boolean;
   activeVerseId: number;
   activeCharPos: number;
   isPlaying: boolean;
@@ -40,7 +42,9 @@ interface FocusOverlayProps {
   sleepRemainingLabel: string | null;
   sleepActive: boolean;
   ambienceActive: boolean;
+  ambienceLabel?: string | null;
   onToggleLayout: (next: FocusLayout) => void;
+  onToggleTrans: () => void;
   onPlayPause: () => void;
   onJumpVerse: (id: number) => void;
   onChangeRate: (rate: number) => void;
@@ -58,6 +62,8 @@ export const FocusOverlay: React.FC<FocusOverlayProps> = ({
   fontKey,
   hasCustomFont,
   layout,
+  showTrans,
+  autoOpened = false,
   activeVerseId,
   activeCharPos,
   isPlaying,
@@ -68,7 +74,9 @@ export const FocusOverlay: React.FC<FocusOverlayProps> = ({
   sleepRemainingLabel,
   sleepActive,
   ambienceActive,
+  ambienceLabel,
   onToggleLayout,
+  onToggleTrans,
   onPlayPause,
   onJumpVerse,
   onChangeRate,
@@ -78,17 +86,16 @@ export const FocusOverlay: React.FC<FocusOverlayProps> = ({
   onClose,
 }) => {
   const t = UI[scriptMode];
-  const [showTrans, setShowTrans] = useState(false);
   const scrollStageRef = useRef<HTMLDivElement | null>(null);
   const activeLineRef = useRef<HTMLButtonElement | null>(null);
   const hasMountedScrollRef = useRef(false);
   const fontFamily = resolveFontFamily(fontKey, hasCustomFont);
 
-  // Attempt native fullscreen (gracefully falls back to CSS 100dvh fixed overlay on iOS Safari/WeChat)
-  // and acquire Screen Wake Lock while Focus Mode is open.
+  // Attempt native fullscreen only on explicit user click (skip on first-visit auto-open so browsers never throw).
+  // Acquire Screen Wake Lock while Focus Mode is open.
   useEffect(() => {
     const docEl = document.documentElement;
-    if (docEl.requestFullscreen && !document.fullscreenElement) {
+    if (!autoOpened && docEl.requestFullscreen && !document.fullscreenElement) {
       docEl.requestFullscreen().catch(() => {});
     }
 
@@ -341,7 +348,7 @@ export const FocusOverlay: React.FC<FocusOverlayProps> = ({
           onClick={onOpenAudioMixer}
           aria-label={scriptMode === 'trad' ? '音色與背景音' : '音色与背景音'}
         >
-          <span>{scriptMode === 'trad' ? '音景' : '音景'}</span>
+          <span>{ambienceLabel || (scriptMode === 'trad' ? '音景' : '音景')}</span>
         </button>
 
         <button
@@ -357,7 +364,7 @@ export const FocusOverlay: React.FC<FocusOverlayProps> = ({
         <button
           type="button"
           className={`focus-chip-btn ${showTrans ? 'active' : ''}`}
-          onClick={() => setShowTrans((s) => !s)}
+          onClick={onToggleTrans}
           aria-label={t.transToggle}
         >
           <span>{t.transToggle}</span>

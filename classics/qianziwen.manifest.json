@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "id": "qianziwen",
-  "releaseVersion": "1.0.0",
+  "releaseVersion": "1.0.1",
   "title": {
     "simp": "千字文·千机星图",
     "trad": "千字文·千機星圖"
@@ -42,18 +42,21 @@
   },
   "audioDefaults": {
     "audioMode": "single-track",
-    "defaultRate": 0.9,
+    "defaultRate": 0.75,
     "beatPattern": "2-2",
     "defaultFocusLayout": "scroll",
+    "defaultFocusShowTrans": true,
+    "defaultAutoFocusOnFirstVisit": true,
     "followReadPauseMs": 1500,
-    "defaultVoiceId": "yunyang",
+    "defaultVoiceId": "xiaoxiao",
+    "defaultVoiceVolume": 0.9,
     "voicesManifestUrl": "/audio/voices.json?v=2",
     "pronunciationOverridesPath": "scripts/pronunciation-overrides.json"
   },
   "ambienceDefaults": {
     "enabled": true,
-    "defaultId": "off",
-    "defaultVolume": 0.22
+    "defaultId": "guqin",
+    "defaultVolume": 0.75
   },
   "themeDefaults": {
     "defaultTheme": "paper",

@@ -181,6 +181,9 @@ class AmbienceEngine {
       return;
     }
     if (this.activeId === id && this.cleanupFns.length > 0) {
+      if (this.ctx && this.ctx.state === 'suspended') {
+        this.ctx.resume().catch(() => {});
+      }
       this.fadeMultiplier = 1;
       this.applyGain();
       return;

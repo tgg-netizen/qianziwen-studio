@@ -11,6 +11,14 @@ export function todayStr(): string {
   return `${y}-${m}-${day}`;
 }
 
+export function isFirstVisit(): boolean {
+  try {
+    return !localStorage.getItem(STORAGE_KEY);
+  } catch {
+    return false;
+  }
+}
+
 export function defaultState(): AppState {
   const today = todayStr();
   return {
@@ -20,10 +28,12 @@ export function defaultState(): AppState {
     phoneticMode: 'auto',
     fontKey: 'kai',
     focusLayout: 'scroll',
-    voiceId: 'yunyang',
-    voiceVolume: 1.0,
-    ambienceId: 'off',
-    ambienceVolume: 0.22,
+    focusShowTrans: true,
+    autoFocusOnFirstVisit: true,
+    voiceId: 'xiaoxiao',
+    voiceVolume: 0.9,
+    ambienceId: 'guqin',
+    ambienceVolume: 0.75,
     pronunciationIssues: [],
     progress: {},
     notebook: [],
@@ -40,7 +50,7 @@ export function defaultState(): AppState {
     todayReviewedCount: 0,
     placementDone: false,
     recitationPref: 'ask',
-    recitationRate: 0.9,
+    recitationRate: 0.75,
     recitationRateCustomized: false,
     followReadPause: false,
   };
@@ -79,6 +89,8 @@ export function loadState(): AppState {
       fontKey: parsed.fontKey === 'custom' ? 'kai' : parsed.fontKey || 'kai',
       phoneticMode: parsed.phoneticMode || 'auto',
       focusLayout: parsed.focusLayout === 'single' ? 'single' : 'scroll',
+      focusShowTrans: typeof parsed.focusShowTrans === 'boolean' ? parsed.focusShowTrans : false,
+      autoFocusOnFirstVisit: typeof parsed.autoFocusOnFirstVisit === 'boolean' ? parsed.autoFocusOnFirstVisit : false,
       voiceId: parsed.voiceId || 'yunyang',
       voiceVolume: typeof parsed.voiceVolume === 'number' ? Math.max(0, Math.min(1, parsed.voiceVolume)) : 1.0,
       ambienceId: parsed.ambienceId || 'off',

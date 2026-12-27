@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Moon, X } from 'lucide-react';
 import type { ScriptMode, SleepTimerMode } from '../types';
+import { createDualSleepTimer } from '../lib/sleepTimer';
 
 interface SleepTimerPopoverProps {
   scriptMode: ScriptMode;
@@ -32,6 +33,11 @@ export const SleepTimerPopover: React.FC<SleepTimerPopoverProps> = ({
       endAt: Date.now() + min * 60 * 1000,
       label: isTrad ? `${min} 分鐘` : `${min} 分钟`,
     });
+    onClose();
+  };
+
+  const setDual = () => {
+    onSetTimer(createDualSleepTimer(30, timeVal || '23:30'));
     onClose();
   };
 
@@ -87,10 +93,18 @@ export const SleepTimerPopover: React.FC<SleepTimerPopoverProps> = ({
               {isTrad ? '目前定時：' : '当前定时：'}
               <strong>{remainingLabel || (timer.kind === 'verse' ? (isTrad ? '讀完本句' : '读完本句') : (isTrad ? '讀完本篇' : '读完本篇'))}</strong>
               {timer.kind === 'time' && timer.isTomorrow && (isTrad ? '（明日）' : '（明日）')}
+              {timer.kind === 'dual' && (
+                <span className="muted" style={{ fontSize: '0.74rem', display: 'block' }}>
+                  {isTrad
+                    ? `雙保險：${timer.countdownMinutes} 分鐘 / ${timer.isTomorrow ? '明日 ' : ''}${timer.clockTime}（${timer.winner === 'clock' ? '時刻先到' : '倒數先到'}）`
+                    : `双保险：${timer.countdownMinutes} 分钟 / ${timer.isTomorrow ? '明日 ' : ''}${timer.clockTime}（${timer.winner === 'clock' ? '时刻先到' : '倒计时先到'}）`}
+                </span>
+              )}
             </span>
             <button
               type="button"
               className="btn btn-sm btn-ghost"
+              style={{ flexShrink: 0, whiteSpace: 'nowrap' }}
               onClick={() => {
                 onSetTimer({ kind: 'off' });
                 onClose();
@@ -100,6 +114,15 @@ export const SleepTimerPopover: React.FC<SleepTimerPopoverProps> = ({
             </button>
           </div>
         )}
+
+        <button
+          type="button"
+          className="btn btn-sm btn-primary"
+          style={{ width: '100%', marginBottom: '0.8rem' }}
+          onClick={setDual}
+        >
+          {isTrad ? `雙保險：30 分鐘 / ${timeVal || '23:30'} 先到停止` : `双保险：30 分钟 / ${timeVal || '23:30'} 先到停止`}
+        </button>
 
         <div className="muted" style={{ fontSize: '0.78rem', marginBottom: '0.4rem' }}>
           {isTrad ? '倒數分鐘' : '倒计时分钟'}
