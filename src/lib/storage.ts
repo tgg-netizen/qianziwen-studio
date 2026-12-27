@@ -14,12 +14,17 @@ export function todayStr(): string {
 export function defaultState(): AppState {
   const today = todayStr();
   return {
-    version: 3,
+    version: 4,
     theme: 'paper',
     scriptMode: 'simp',
     phoneticMode: 'auto',
     fontKey: 'kai',
-    focusLayout: 'scroll', // Default per user choice: 卷轴连读
+    focusLayout: 'scroll',
+    voiceId: 'yunyang',
+    voiceVolume: 1.0,
+    ambienceId: 'off',
+    ambienceVolume: 0.22,
+    pronunciationIssues: [],
     progress: {},
     notebook: [],
     bookmarks: [],
@@ -35,7 +40,7 @@ export function defaultState(): AppState {
     todayReviewedCount: 0,
     placementDone: false,
     recitationPref: 'ask',
-    recitationRate: 0.9, // Default speed 0.9x per user request
+    recitationRate: 0.9,
     recitationRateCustomized: false,
     followReadPause: false,
   };
@@ -49,7 +54,6 @@ export function loadState(): AppState {
     const def = defaultState();
     const today = todayStr();
     const prevVersion = parsed.version || 1;
-    // Upgrade legacy 1.0 default to new 0.9x default unless user explicitly customized
     const rate =
       prevVersion < 3 && !parsed.recitationRateCustomized && (parsed.recitationRate === 1 || parsed.recitationRate === undefined)
         ? 0.9
@@ -71,10 +75,15 @@ export function loadState(): AppState {
     return {
       ...def,
       ...parsed,
-      version: 3,
+      version: 4,
       fontKey: parsed.fontKey === 'custom' ? 'kai' : parsed.fontKey || 'kai',
       phoneticMode: parsed.phoneticMode || 'auto',
       focusLayout: parsed.focusLayout === 'single' ? 'single' : 'scroll',
+      voiceId: parsed.voiceId || 'yunyang',
+      voiceVolume: typeof parsed.voiceVolume === 'number' ? Math.max(0, Math.min(1, parsed.voiceVolume)) : 1.0,
+      ambienceId: parsed.ambienceId || 'off',
+      ambienceVolume: typeof parsed.ambienceVolume === 'number' ? Math.max(0, Math.min(1, parsed.ambienceVolume)) : 0.22,
+      pronunciationIssues: Array.isArray(parsed.pronunciationIssues) ? parsed.pronunciationIssues : [],
       progress: parsed.progress && typeof parsed.progress === 'object' ? parsed.progress : {},
       notebook: Array.isArray(parsed.notebook) ? parsed.notebook : [],
       bookmarks: Array.isArray(parsed.bookmarks) ? parsed.bookmarks : [],

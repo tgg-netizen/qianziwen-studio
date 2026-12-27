@@ -15,6 +15,7 @@ import {
   ChevronUp,
   Maximize2,
   Moon,
+  Flag,
 } from 'lucide-react';
 import type { PhoneticMode, ScriptMode, ThemeMode, VerseCore, VerseProgress, VerseRich } from '../types';
 import { calcTier } from '../lib/sm2';
@@ -52,10 +53,13 @@ interface StudyViewProps {
   followReadPause: boolean;
   sleepActive: boolean;
   sleepRemainingLabel: string | null;
+  ambienceActive: boolean;
   onToggleRecitationForVerse: (id: number) => void;
   onChangeRecitationRate: (r: number) => void;
   onToggleFollowPause: () => void;
   onOpenSleepTimer: () => void;
+  onOpenAudioMixer: () => void;
+  onFlagPronunciation: (verse: VerseCore) => void;
   onEnterFocus: () => void;
   onChangeVerse: (id: number) => void;
   onToggleBookmark: (id: number) => void;
@@ -80,10 +84,13 @@ export const StudyView: React.FC<StudyViewProps> = ({
   followReadPause,
   sleepActive,
   sleepRemainingLabel,
+  ambienceActive,
   onToggleRecitationForVerse,
   onChangeRecitationRate,
   onToggleFollowPause,
   onOpenSleepTimer,
+  onOpenAudioMixer,
+  onFlagPronunciation,
   onEnterFocus,
   onChangeVerse,
   onToggleBookmark,
@@ -344,6 +351,16 @@ export const StudyView: React.FC<StudyViewProps> = ({
 
             <button
               type="button"
+              className={`btn btn-sm ${ambienceActive ? 'btn-jade' : 'btn-ghost'}`}
+              onClick={onOpenAudioMixer}
+              style={{ flexShrink: 0 }}
+            >
+              <Volume2 size={13} />
+              {isTrad ? '音景' : '音景'}
+            </button>
+
+            <button
+              type="button"
               className={`btn btn-sm ${sleepActive ? 'btn-primary' : 'btn-ghost'}`}
               onClick={onOpenSleepTimer}
               style={{ flexShrink: 0 }}
@@ -443,6 +460,16 @@ export const StudyView: React.FC<StudyViewProps> = ({
               <Download size={14} />
               {isTrad ? '印卡片' : '印卡片'}
             </button>
+            <button
+              type="button"
+              className="btn btn-sm btn-ghost"
+              onClick={() => onFlagPronunciation(verse)}
+              title={isTrad ? '標記本句讀音或字幕不匹配，收集後一鍵複製' : '标记本句读音或字幕不匹配，收集后一键复制'}
+            >
+              <Flag size={13} />
+              {isTrad ? '標錯讀音' : '标错读音'}
+            </button>
+
             <button
               type="button"
               className="btn btn-sm btn-jade"

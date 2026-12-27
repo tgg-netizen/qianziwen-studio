@@ -7,6 +7,52 @@ export type RecitationAutoPref = 'ask' | 'always' | 'session' | 'off';
 export type PhoneticMode = 'auto' | 'pinyin' | 'zhuyin' | 'off';
 export type FocusLayout = 'scroll' | 'single';
 
+export type AmbienceId =
+  | 'off'
+  | 'rain'
+  | 'wind'
+  | 'brook'
+  | 'guqin'
+  | 'alpha'
+  | 'brown'
+  | 'pink'
+  | 'ocean'
+  | 'hearth'
+  | 'bell';
+
+export interface VoicePackEntry {
+  id: string;
+  label: { simp: string; trad: string };
+  tag: { simp: string; trad: string };
+  desc: { simp: string; trad: string };
+  audioUrl: string;
+  cuesUrl: string;
+  durationMs: number;
+  provider: string;
+  voiceCode?: string;
+}
+
+export interface VoicesManifest {
+  defaultVoiceId: string;
+  version: string;
+  voices: VoicePackEntry[];
+}
+
+export interface ByokTtsConfig {
+  baseUrl: string;
+  model: string;
+  voice: string;
+  apiKey: string;
+}
+
+export interface PronunciationIssue {
+  verseId: number;
+  text: string;
+  note: string;
+  voiceId: string;
+  createdAt: number;
+}
+
 export type SleepTimerMode =
   | { kind: 'off' }
   | { kind: 'countdown'; endAt: number; label: string }
@@ -124,6 +170,12 @@ export interface AppState {
   fontKey: CalligraphyFontKey;
   customFontName?: string;
   focusLayout: FocusLayout;
+  voiceId: string;
+  voiceVolume: number;
+  ambienceId: AmbienceId;
+  ambienceVolume: number;
+  byokTts?: ByokTtsConfig;
+  pronunciationIssues: PronunciationIssue[];
   progress: Record<number, VerseProgress>;
   notebook: NotebookEntry[];
   bookmarks: number[];

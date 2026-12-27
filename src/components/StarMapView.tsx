@@ -52,6 +52,7 @@ interface StarMapViewProps {
   completedCycleCount: number;
   sleepActive: boolean;
   sleepRemainingLabel: string | null;
+  ambienceLabel: string | null;
   onRecitationPlayPause: () => void;
   onRecitationJumpVerse: (id: number) => void;
   onRecitationResetToStart: () => void;
@@ -61,6 +62,7 @@ interface StarMapViewProps {
   onRecitationSetPref: (pref: RecitationAutoPref) => void;
   onEnterFocus: () => void;
   onOpenSleepTimer: () => void;
+  onOpenAudioMixer: () => void;
   onSelectVerse: (id: number) => void;
   onGoPractice: (mode?: 'flash' | 'placement') => void;
 }
@@ -247,6 +249,7 @@ export const StarMapView: React.FC<StarMapViewProps> = (props) => {
         completedCycleCount={props.completedCycleCount}
         sleepActive={props.sleepActive}
         sleepRemainingLabel={props.sleepRemainingLabel}
+        ambienceLabel={props.ambienceLabel}
         onPlayPause={props.onRecitationPlayPause}
         onJumpVerse={props.onRecitationJumpVerse}
         onResetToStart={props.onRecitationResetToStart}
@@ -257,6 +260,7 @@ export const StarMapView: React.FC<StarMapViewProps> = (props) => {
         onOpenStudy={onSelectVerse}
         onEnterFocus={props.onEnterFocus}
         onOpenSleepTimer={props.onOpenSleepTimer}
+        onOpenAudioMixer={props.onOpenAudioMixer}
       />
 
       <div className="quick-strip">

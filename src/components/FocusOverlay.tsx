@@ -39,11 +39,13 @@ interface FocusOverlayProps {
   rate: number;
   sleepRemainingLabel: string | null;
   sleepActive: boolean;
+  ambienceActive: boolean;
   onToggleLayout: (next: FocusLayout) => void;
   onPlayPause: () => void;
   onJumpVerse: (id: number) => void;
   onChangeRate: (rate: number) => void;
   onOpenSleepTimer: () => void;
+  onOpenAudioMixer: () => void;
   onToggleScript: () => void;
   onClose: () => void;
 }
@@ -65,11 +67,13 @@ export const FocusOverlay: React.FC<FocusOverlayProps> = ({
   rate,
   sleepRemainingLabel,
   sleepActive,
+  ambienceActive,
   onToggleLayout,
   onPlayPause,
   onJumpVerse,
   onChangeRate,
   onOpenSleepTimer,
+  onOpenAudioMixer,
   onToggleScript,
   onClose,
 }) => {
@@ -330,6 +334,15 @@ export const FocusOverlay: React.FC<FocusOverlayProps> = ({
           <option value={1.15}>1.15x</option>
           <option value={1.3}>1.3x</option>
         </select>
+
+        <button
+          type="button"
+          className={`focus-chip-btn ${ambienceActive ? 'active' : ''}`}
+          onClick={onOpenAudioMixer}
+          aria-label={scriptMode === 'trad' ? '音色與背景音' : '音色与背景音'}
+        >
+          <span>{scriptMode === 'trad' ? '音景' : '音景'}</span>
+        </button>
 
         <button
           type="button"

@@ -1,0 +1,66 @@
+{
+  "defaultVoiceId": "yunyang",
+  "version": "2",
+  "voices": [
+    {
+      "id": "yunyang",
+      "label": {
+        "simp": "云扬 · 播音男声",
+        "trad": "雲揚 · 播音男聲"
+      },
+      "tag": {
+        "simp": "正音",
+        "trad": "正音"
+      },
+      "desc": {
+        "simp": "沉稳庄重，适合晨读正音",
+        "trad": "沉穩莊重，適合晨讀正音"
+      },
+      "audioUrl": "/audio/qianziwen-yunyang.mp3?v=2",
+      "cuesUrl": "/audio/qianziwen-yunyang.cues.json?v=2",
+      "durationMs": 351356,
+      "provider": "edge-tts",
+      "voiceCode": "zh-CN-YunyangNeural"
+    },
+    {
+      "id": "xiaoxiao",
+      "label": {
+        "simp": "晓晓 · 温润女声",
+        "trad": "曉曉 · 溫潤女聲"
+      },
+      "tag": {
+        "simp": "助眠",
+        "trad": "助眠"
+      },
+      "desc": {
+        "simp": "柔和温暖，适合睡前伴读",
+        "trad": "柔和溫暖，適合睡前伴讀"
+      },
+      "audioUrl": "/audio/qianziwen-xiaoxiao.mp3?v=2",
+      "cuesUrl": "/audio/qianziwen-xiaoxiao.cues.json?v=2",
+      "durationMs": 389484,
+      "provider": "edge-tts",
+      "voiceCode": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "yunxi",
+      "label": {
+        "simp": "云希 · 朗诵男声",
+        "trad": "雲希 · 朗誦男聲"
+      },
+      "tag": {
+        "simp": "沉浸",
+        "trad": "沉浸"
+      },
+      "desc": {
+        "simp": "清朗舒展，适合卷轴连读",
+        "trad": "清朗舒展，適合卷軸連讀"
+      },
+      "audioUrl": "/audio/qianziwen-yunxi.mp3?v=2",
+      "cuesUrl": "/audio/qianziwen-yunxi.cues.json?v=2",
+      "durationMs": 398361,
+      "provider": "edge-tts",
+      "voiceCode": "zh-CN-YunxiNeural"
+    }
+  ]
+}

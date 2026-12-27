@@ -22,6 +22,7 @@ interface CompanionPlayerProps {
   completedCycleCount: number;
   sleepActive: boolean;
   sleepRemainingLabel: string | null;
+  ambienceLabel: string | null;
   onPlayPause: () => void;
   onJumpVerse: (id: number) => void;
   onResetToStart: () => void;
@@ -32,6 +33,7 @@ interface CompanionPlayerProps {
   onOpenStudy: (id: number) => void;
   onEnterFocus: () => void;
   onOpenSleepTimer: () => void;
+  onOpenAudioMixer: () => void;
 }
 
 export const CompanionPlayer: React.FC<CompanionPlayerProps> = ({
@@ -52,6 +54,7 @@ export const CompanionPlayer: React.FC<CompanionPlayerProps> = ({
   completedCycleCount,
   sleepActive,
   sleepRemainingLabel,
+  ambienceLabel: propsAmbienceLabel,
   onPlayPause,
   onJumpVerse,
   onResetToStart,
@@ -62,6 +65,7 @@ export const CompanionPlayer: React.FC<CompanionPlayerProps> = ({
   onOpenStudy,
   onEnterFocus,
   onOpenSleepTimer,
+  onOpenAudioMixer,
 }) => {
   const t = UI[scriptMode];
   const isTrad = scriptMode === 'trad';
@@ -206,6 +210,16 @@ export const CompanionPlayer: React.FC<CompanionPlayerProps> = ({
           onClick={onToggleFollowPause}
         >
           {t.followRead}{followReadPause ? (isTrad ? '：開' : '：开') : ''}
+        </button>
+
+        <button
+          type="button"
+          className={`btn btn-sm ${propsAmbienceLabel ? 'btn-jade' : 'btn-ghost'}`}
+          onClick={onOpenAudioMixer}
+          title={isTrad ? '切換朗誦音色與背景聲音' : '切换朗诵音色与背景声音'}
+        >
+          <Volume2 size={13} />
+          {propsAmbienceLabel || (isTrad ? '音色/背景' : '音色/背景')}
         </button>
 
         <button

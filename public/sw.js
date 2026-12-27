@@ -1,4 +1,4 @@
-const CACHE = 'qzw-star-v3';
+const CACHE = 'qzw-star-v4';
 const SHELL = [
   '/',
   '/index.html',
@@ -6,7 +6,7 @@ const SHELL = [
   '/manifest.json',
   '/og-cover.jpg',
   '/fonts/lxgw-wenkai-qzw.woff2',
-  '/audio/recitation.cues.json',
+  '/audio/voices.json?v=2',
 ];
 
 self.addEventListener('install', (event) => {
@@ -32,7 +32,6 @@ self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
-  // Let MP3 range requests go straight to network/browser cache cleanly
   if (url.pathname.endsWith('.mp3')) return;
   event.respondWith(
     caches.match(event.request).then(
