@@ -24,7 +24,22 @@
     "polyphoneNote": null,
     "variant": "宋徽宗瘦金体等本作「天地元黄」（避讳「玄」字）",
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄊㄧㄢ",
+      "ㄉㄧˋ",
+      "ㄒㄩㄢˊ",
+      "ㄏㄨㄤˊ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "一 · 宇宙自然",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "山水風物",
+      "山水"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": "宋徽宗瘦金體等本作「天地元黃」（避諱「玄」字）"
   },
   {
     "id": 2,
@@ -50,7 +65,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄩˇ",
+      "ㄓㄡˋ",
+      "ㄏㄨㄥˊ",
+      "ㄏㄨㄤ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "一 · 宇宙自然",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "山水"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 3,
@@ -77,7 +106,22 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄖˋ",
+      "ㄩㄝˋ",
+      "ㄧㄥˊ",
+      "ㄗㄜˋ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "一 · 宇宙自然",
+    "rhymeGroupTrad": "乜斜",
+    "tagsTrad": [
+      "天文曆法",
+      "處世"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 4,
@@ -103,7 +147,21 @@
     "polyphoneNote": "宿：此处读 xiù（星宿）",
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄔㄣˊ",
+      "ㄒㄧㄡˋ",
+      "ㄌㄧㄝˋ",
+      "ㄓㄤ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "一 · 宇宙自然",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "天文曆法"
+    ],
+    "polyphoneNoteTrad": "宿：此處讀 xiù（星宿）",
+    "variantTrad": null
   },
   {
     "id": 5,
@@ -130,7 +188,22 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄏㄢˊ",
+      "ㄌㄞˊ",
+      "ㄕㄨˇ",
+      "ㄨㄤˇ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "一 · 宇宙自然",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "天文曆法",
+      "惜時"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 6,
@@ -156,7 +229,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄑㄧㄡ",
+      "ㄕㄡ",
+      "ㄉㄨㄥ",
+      "ㄘㄤˊ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "一 · 宇宙自然",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "宇宙洪荒"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 7,
@@ -182,7 +269,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄖㄨㄣˋ",
+      "ㄩˊ",
+      "ㄔㄥˊ",
+      "ㄙㄨㄟˋ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "一 · 宇宙自然",
+    "rhymeGroupTrad": "灰堆",
+    "tagsTrad": [
+      "天文曆法"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 8,
@@ -208,7 +309,21 @@
     "polyphoneNote": "调：此处读 tiáo（协调）",
     "variant": "古本作「律召调阳」，通行本作「律吕调阳」",
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄌㄩˋ",
+      "ㄌㄩˇ",
+      "ㄊㄧㄠˊ",
+      "ㄧㄤˊ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "一 · 宇宙自然",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "天文曆法"
+    ],
+    "polyphoneNoteTrad": "調：此處讀 tiáo（協調）",
+    "variantTrad": "古本作「律召調陽」，通行本作「律呂調陽」"
   },
   {
     "id": 9,
@@ -242,7 +357,21 @@
         "partnerVerseId": 156,
         "partnerTrad": "云"
       }
-    ]
+    ],
+    "zhuyin": [
+      "ㄩㄣˊ",
+      "ㄊㄥˊ",
+      "ㄓˋ",
+      "ㄩˇ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "一 · 宇宙自然",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "天文曆法"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 10,
@@ -268,7 +397,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄌㄨˋ",
+      "ㄐㄧㄝˊ",
+      "ㄨㄟˊ",
+      "ㄕㄨㄤ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "一 · 宇宙自然",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "天文曆法"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 11,
@@ -294,7 +437,21 @@
     "polyphoneNote": "丽：此处读 lì（丽水）",
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄐㄧㄣ",
+      "ㄕㄥ",
+      "ㄌㄧˋ",
+      "ㄕㄨㄟˇ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "一 · 宇宙自然",
+    "rhymeGroupTrad": "灰堆",
+    "tagsTrad": [
+      "山水"
+    ],
+    "polyphoneNoteTrad": "麗：此處讀 lì（麗水）",
+    "variantTrad": null
   },
   {
     "id": 12,
@@ -328,7 +485,21 @@
         "partnerVerseId": 159,
         "partnerTrad": "昆"
       }
-    ]
+    ],
+    "zhuyin": [
+      "ㄩˋ",
+      "ㄔㄨ",
+      "ㄎㄨㄣ",
+      "ㄍㄤ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "一 · 宇宙自然",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "宇宙洪荒"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": "古字或作「玉出崐岡」"
   },
   {
     "id": 13,
@@ -354,7 +525,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄐㄧㄢˋ",
+      "ㄏㄠˋ",
+      "ㄐㄩˋ",
+      "ㄑㄩㄝˋ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "一 · 宇宙自然",
+    "rhymeGroupTrad": "乜斜",
+    "tagsTrad": [
+      "宇宙洪荒"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 14,
@@ -380,7 +565,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄓㄨ",
+      "ㄔㄥ",
+      "ㄧㄝˋ",
+      "ㄍㄨㄤ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "一 · 宇宙自然",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "宇宙洪荒"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 15,
@@ -406,7 +605,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄍㄨㄛˇ",
+      "ㄓㄣ",
+      "ㄌㄧˇ",
+      "ㄋㄞˋ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "一 · 宇宙自然",
+    "rhymeGroupTrad": "懷來",
+    "tagsTrad": [
+      "宇宙洪荒"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 16,
@@ -432,7 +645,21 @@
     "polyphoneNote": "重：此处读 zhòng（看重）",
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄘㄞˋ",
+      "ㄓㄨㄥˋ",
+      "ㄐㄧㄝˋ",
+      "ㄐㄧㄤ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "一 · 宇宙自然",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "處世"
+    ],
+    "polyphoneNoteTrad": "重：此處讀 zhòng（看重）",
+    "variantTrad": null
   },
   {
     "id": 17,
@@ -458,7 +685,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄏㄞˇ",
+      "ㄒㄧㄢˊ",
+      "ㄏㄜˊ",
+      "ㄉㄢˋ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "一 · 宇宙自然",
+    "rhymeGroupTrad": "言前",
+    "tagsTrad": [
+      "山水風物"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 18,
@@ -484,7 +725,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄌㄧㄣˊ",
+      "ㄑㄧㄢˊ",
+      "ㄩˇ",
+      "ㄒㄧㄤˊ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "一 · 宇宙自然",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "山水風物"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 19,
@@ -510,7 +765,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄌㄨㄥˊ",
+      "ㄕ",
+      "ㄏㄨㄛˇ",
+      "ㄉㄧˋ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "二 · 上古治世",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "歷史典故"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 20,
@@ -536,7 +805,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄋㄧㄠˇ",
+      "ㄍㄨㄢ",
+      "ㄖㄣˊ",
+      "ㄏㄨㄤˊ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "二 · 上古治世",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "歷史典故"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 21,
@@ -562,7 +845,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄕˇ",
+      "ㄓˋ",
+      "ㄨㄣˊ",
+      "ㄗˋ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "二 · 上古治世",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "宇宙洪荒"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 22,
@@ -588,7 +885,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄋㄞˇ",
+      "ㄈㄨˊ",
+      "ㄧ",
+      "˙ㄕㄤ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "二 · 上古治世",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "生活雅趣"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 23,
@@ -614,7 +925,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄊㄨㄟ",
+      "ㄨㄟˋ",
+      "ㄖㄤˋ",
+      "ㄍㄨㄛˊ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "二 · 上古治世",
+    "rhymeGroupTrad": "梭波",
+    "tagsTrad": [
+      "職場"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 24,
@@ -640,7 +965,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄧㄡˇ",
+      "ㄩˊ",
+      "ㄊㄠˊ",
+      "ㄊㄤˊ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "二 · 上古治世",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "歷史典故"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 25,
@@ -666,7 +1005,21 @@
     "polyphoneNote": "吊：此处读 diào（慰问）",
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄉㄧㄠˋ",
+      "ㄇㄧㄣˊ",
+      "ㄈㄚˊ",
+      "ㄗㄨㄟˋ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "二 · 上古治世",
+    "rhymeGroupTrad": "灰堆",
+    "tagsTrad": [
+      "宇宙洪荒"
+    ],
+    "polyphoneNoteTrad": "吊：此處讀 diào（慰問）",
+    "variantTrad": null
   },
   {
     "id": 26,
@@ -700,7 +1053,21 @@
         "partnerVerseId": 37,
         "partnerTrad": "髮"
       }
-    ]
+    ],
+    "zhuyin": [
+      "ㄓㄡ",
+      "ㄈㄚ",
+      "ㄧㄣ",
+      "ㄊㄤ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "二 · 上古治世",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "歷史典故"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": "宋以前部分本作「周發商湯」"
   },
   {
     "id": 27,
@@ -726,7 +1093,21 @@
     "polyphoneNote": "朝：此处读 cháo（朝廷）",
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄗㄨㄛˋ",
+      "ㄔㄠˊ",
+      "ㄨㄣˋ",
+      "ㄉㄠˋ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "二 · 上古治世",
+    "rhymeGroupTrad": "遙條",
+    "tagsTrad": [
+      "宇宙洪荒"
+    ],
+    "polyphoneNoteTrad": "朝：此處讀 cháo（朝廷）",
+    "variantTrad": null
   },
   {
     "id": 28,
@@ -752,7 +1133,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄔㄨㄟˊ",
+      "ㄍㄨㄥˇ",
+      "ㄆㄧㄥˊ",
+      "ㄓㄤ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "二 · 上古治世",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "宇宙洪荒"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 29,
@@ -778,7 +1173,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄞˋ",
+      "ㄩˋ",
+      "ㄌㄧˊ",
+      "ㄕㄡˇ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "二 · 上古治世",
+    "rhymeGroupTrad": "由求",
+    "tagsTrad": [
+      "宇宙洪荒"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 30,
@@ -804,7 +1213,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄔㄣˊ",
+      "ㄈㄨˊ",
+      "ㄖㄨㄥˊ",
+      "ㄑㄧㄤ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "二 · 上古治世",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "宇宙洪荒"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 31,
@@ -830,7 +1253,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄒㄧㄚˊ",
+      "ㄦˇ",
+      "ㄧˋ",
+      "ㄊㄧˇ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "二 · 上古治世",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "職場"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 32,
@@ -856,7 +1293,21 @@
     "polyphoneNote": "率：此处读 shuài（带领、纷纷）",
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄕㄨㄞˋ",
+      "ㄅㄧㄣ",
+      "ㄍㄨㄟ",
+      "ㄨㄤˊ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "二 · 上古治世",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "人倫交友"
+    ],
+    "polyphoneNoteTrad": "率：此處讀 shuài（帶領、紛紛）",
+    "variantTrad": null
   },
   {
     "id": 33,
@@ -882,7 +1333,21 @@
     "polyphoneNote": null,
     "variant": "古本作「鸣凤在树」，通行本作「鸣凤在竹」",
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄇㄧㄥˊ",
+      "ㄈㄥˋ",
+      "ㄗㄞˋ",
+      "ㄓㄨˊ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "二 · 上古治世",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "宇宙洪荒"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": "古本作「鳴鳳在樹」，通行本作「鳴鳳在竹」"
   },
   {
     "id": 34,
@@ -908,7 +1373,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄅㄞˊ",
+      "ㄐㄩ",
+      "ㄕˊ",
+      "ㄔㄤˇ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "二 · 上古治世",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "宇宙洪荒"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 35,
@@ -934,7 +1413,21 @@
     "polyphoneNote": "被：此处读 bèi（覆盖、泽被）",
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄏㄨㄚˋ",
+      "ㄅㄟˋ",
+      "ㄘㄠˇ",
+      "ㄇㄨˋ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "二 · 上古治世",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "山水風物"
+    ],
+    "polyphoneNoteTrad": "被：此處讀 bèi（覆蓋、澤被）",
+    "variantTrad": null
   },
   {
     "id": 36,
@@ -960,7 +1453,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄌㄞˋ",
+      "ㄐㄧˊ",
+      "ㄨㄢˋ",
+      "ㄈㄤ"
+    ],
+    "chapterTrad": "宇宙洪荒篇",
+    "sectionTrad": "二 · 上古治世",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "宇宙洪荒"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 37,
@@ -994,7 +1501,21 @@
         "partnerVerseId": 26,
         "partnerTrad": "發"
       }
-    ]
+    ],
+    "zhuyin": [
+      "ㄍㄞˋ",
+      "ㄘˇ",
+      "ㄕㄣ",
+      "ㄈㄚˋ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "三 · 立身修德",
+    "rhymeGroupTrad": "發花",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": "發：此處讀 fà（毛髮，繁體「髮」）",
+    "variantTrad": null
   },
   {
     "id": 38,
@@ -1020,7 +1541,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄙˋ",
+      "ㄉㄚˋ",
+      "ㄨˇ",
+      "ㄔㄤˊ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "三 · 立身修德",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 39,
@@ -1046,7 +1581,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄍㄨㄥ",
+      "ㄨㄟˊ",
+      "ㄐㄩ",
+      "ㄧㄤˇ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "三 · 立身修德",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 40,
@@ -1072,7 +1621,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄑㄧˇ",
+      "ㄍㄢˇ",
+      "ㄏㄨㄟˇ",
+      "ㄕㄤ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "三 · 立身修德",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 41,
@@ -1106,7 +1669,21 @@
         "partnerVerseId": 209,
         "partnerTrad": "潔"
       }
-    ]
+    ],
+    "zhuyin": [
+      "ㄋㄩˇ",
+      "ㄇㄨˋ",
+      "ㄓㄣ",
+      "ㄐㄧㄝˊ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "三 · 立身修德",
+    "rhymeGroupTrad": "乜斜",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": "繁體正字作「女慕貞絜」，與後文「紈扇圓潔」不重"
   },
   {
     "id": 42,
@@ -1132,7 +1709,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄋㄢˊ",
+      "ㄒㄧㄠˋ",
+      "ㄘㄞˊ",
+      "ㄌㄧㄤˊ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "三 · 立身修德",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 43,
@@ -1159,7 +1750,22 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄓ",
+      "ㄍㄨㄛˋ",
+      "ㄅㄧˋ",
+      "ㄍㄞˇ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "三 · 立身修德",
+    "rhymeGroupTrad": "懷來",
+    "tagsTrad": [
+      "修身德行",
+      "修身"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 44,
@@ -1185,7 +1791,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄉㄜˊ",
+      "ㄋㄥˊ",
+      "ㄇㄛˋ",
+      "ㄨㄤˋ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "三 · 立身修德",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 45,
@@ -1211,7 +1831,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄨㄤˇ",
+      "ㄊㄢˊ",
+      "ㄅㄧˇ",
+      "ㄉㄨㄢˇ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "三 · 立身修德",
+    "rhymeGroupTrad": "言前",
+    "tagsTrad": [
+      "職場"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 46,
@@ -1237,7 +1871,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄇㄧˊ",
+      "ㄕˋ",
+      "ㄐㄧˇ",
+      "ㄔㄤˊ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "三 · 立身修德",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 47,
@@ -1264,7 +1912,22 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄒㄧㄣˋ",
+      "ㄕˇ",
+      "ㄎㄜˇ",
+      "ㄈㄨˋ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "三 · 立身修德",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "修身德行",
+      "職場"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 48,
@@ -1290,7 +1953,21 @@
     "polyphoneNote": "量：此处读 liáng（衡量、估量）",
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄑㄧˋ",
+      "ㄩˋ",
+      "ㄋㄢˊ",
+      "ㄌㄧㄤˊ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "三 · 立身修德",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": "量：此處讀 liáng（衡量、估量）",
+    "variantTrad": null
   },
   {
     "id": 49,
@@ -1316,7 +1993,21 @@
     "polyphoneNote": null,
     "variant": "敦煌残卷或作「墨悲丝淬」，通行本作「墨悲丝染」",
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄇㄛˋ",
+      "ㄅㄟ",
+      "ㄙ",
+      "ㄖㄢˇ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "三 · 立身修德",
+    "rhymeGroupTrad": "言前",
+    "tagsTrad": [
+      "友情"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": "敦煌殘卷或作「墨悲絲淬」，通行本作「墨悲絲染」"
   },
   {
     "id": 50,
@@ -1342,7 +2033,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄕ",
+      "ㄗㄢˋ",
+      "ㄍㄠ",
+      "ㄧㄤˊ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "三 · 立身修德",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 51,
@@ -1368,7 +2073,21 @@
     "polyphoneNote": "行：此处读 xíng（德行）",
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄐㄧㄥˇ",
+      "ㄒㄧㄥˊ",
+      "ㄨㄟˊ",
+      "ㄒㄧㄢˊ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "三 · 立身修德",
+    "rhymeGroupTrad": "言前",
+    "tagsTrad": [
+      "祝賀"
+    ],
+    "polyphoneNoteTrad": "行：此處讀 xíng（德行）",
+    "variantTrad": null
   },
   {
     "id": 52,
@@ -1394,7 +2113,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄎㄜˋ",
+      "ㄋㄧㄢˋ",
+      "ㄗㄨㄛˋ",
+      "ㄕㄥˋ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "三 · 立身修德",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 53,
@@ -1420,7 +2153,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄉㄜˊ",
+      "ㄐㄧㄢˋ",
+      "ㄇㄧㄥˊ",
+      "ㄌㄧˋ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "三 · 立身修德",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "修身德行"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 54,
@@ -1446,7 +2193,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄒㄧㄥˊ",
+      "ㄉㄨㄢ",
+      "ㄅㄧㄠˇ",
+      "ㄓㄥˋ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "三 · 立身修德",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 55,
@@ -1472,7 +2233,21 @@
     "polyphoneNote": "传：此处读 chuán（传递）",
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄎㄨㄥ",
+      "ㄍㄨˇ",
+      "ㄔㄨㄢˊ",
+      "ㄕㄥ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "三 · 立身修德",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "修身"
+    ],
+    "polyphoneNoteTrad": "傳：此處讀 chuán（傳遞）",
+    "variantTrad": null
   },
   {
     "id": 56,
@@ -1498,7 +2273,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄒㄩ",
+      "ㄊㄤˊ",
+      "ㄒㄧˊ",
+      "ㄊㄧㄥ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "三 · 立身修德",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 57,
@@ -1524,7 +2313,21 @@
     "polyphoneNote": "恶：此处读 è（恶事）",
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄏㄨㄛˋ",
+      "ㄧㄣ",
+      "ㄜˋ",
+      "ㄐㄧ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "三 · 立身修德",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": "惡：此處讀 è（惡事）",
+    "variantTrad": null
   },
   {
     "id": 58,
@@ -1550,7 +2353,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄈㄨˊ",
+      "ㄩㄢˊ",
+      "ㄕㄢˋ",
+      "ㄑㄧㄥˋ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "三 · 立身修德",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 59,
@@ -1576,7 +2393,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄔˇ",
+      "ㄅㄧˋ",
+      "ㄈㄟ",
+      "ㄅㄠˇ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "三 · 立身修德",
+    "rhymeGroupTrad": "遙條",
+    "tagsTrad": [
+      "惜時"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 60,
@@ -1602,7 +2433,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄘㄨㄣˋ",
+      "ㄧㄣ",
+      "ㄕˋ",
+      "ㄐㄧㄥˋ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "三 · 立身修德",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "治學惜時"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 61,
@@ -1628,7 +2473,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄗ",
+      "ㄈㄨˋ",
+      "ㄕˋ",
+      "ㄐㄩㄣ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "人辰",
+    "tagsTrad": [
+      "人倫交友"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 62,
@@ -1654,7 +2513,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄩㄝ",
+      "ㄧㄢˊ",
+      "ㄩˇ",
+      "ㄐㄧㄥˋ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "修身德行"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 63,
@@ -1680,7 +2553,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄒㄧㄠˋ",
+      "ㄉㄤ",
+      "ㄐㄧㄝˊ",
+      "ㄌㄧˋ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "修身德行"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 64,
@@ -1706,7 +2593,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄓㄨㄥ",
+      "ㄗㄜˊ",
+      "ㄐㄧㄣˋ",
+      "ㄇㄧㄥˋ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "修身德行"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 65,
@@ -1732,7 +2633,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄌㄧㄣˊ",
+      "ㄕㄣ",
+      "ㄌㄩˇ",
+      "ㄅㄛˊ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "梭波",
+    "tagsTrad": [
+      "職場"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 66,
@@ -1758,7 +2673,21 @@
     "polyphoneNote": "凊：读 qìng（清凉）",
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄙㄨˋ",
+      "ㄒㄧㄥ",
+      "ㄨㄣ",
+      "ㄑㄧㄥˋ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": "凊：讀 qìng（清涼）",
+    "variantTrad": null
   },
   {
     "id": 67,
@@ -1784,7 +2713,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄙˋ",
+      "ㄌㄢˊ",
+      "ㄙ",
+      "ㄒㄧㄣ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "人辰",
+    "tagsTrad": [
+      "祝賀"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 68,
@@ -1810,7 +2753,21 @@
     "polyphoneNote": "盛：此处读 shèng（繁茂）",
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄖㄨˊ",
+      "ㄙㄨㄥ",
+      "ㄓ",
+      "ㄕㄥˋ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": "盛：此處讀 shèng（繁茂）",
+    "variantTrad": null
   },
   {
     "id": 69,
@@ -1836,7 +2793,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄔㄨㄢ",
+      "ㄌㄧㄡˊ",
+      "ㄅㄨˋ",
+      "ㄒㄧ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "勉勵"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 70,
@@ -1862,7 +2833,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄩㄢ",
+      "ㄔㄥˊ",
+      "ㄑㄩˇ",
+      "ㄧㄥˋ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 71,
@@ -1888,7 +2873,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄖㄨㄥˊ",
+      "ㄓˇ",
+      "ㄖㄨㄛˋ",
+      "ㄙ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 72,
@@ -1914,7 +2913,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄧㄢˊ",
+      "ㄘˊ",
+      "ㄢ",
+      "ㄉㄧㄥˋ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 73,
@@ -1941,7 +2954,22 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄉㄨˇ",
+      "ㄔㄨ",
+      "ㄔㄥˊ",
+      "ㄇㄟˇ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "灰堆",
+    "tagsTrad": [
+      "修身德行",
+      "職場"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 74,
@@ -1967,7 +2995,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄕㄣˋ",
+      "ㄓㄨㄥ",
+      "ㄧˊ",
+      "ㄌㄧㄥˋ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 75,
@@ -1993,7 +3035,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄖㄨㄥˊ",
+      "ㄧㄝˋ",
+      "ㄙㄨㄛˇ",
+      "ㄐㄧ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 76,
@@ -2019,7 +3075,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄐㄧˊ",
+      "ㄕㄣˋ",
+      "ㄨˊ",
+      "ㄐㄧㄥˋ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 77,
@@ -2046,7 +3116,22 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄒㄩㄝˊ",
+      "ㄧㄡ",
+      "ㄉㄥ",
+      "ㄕˋ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "治學惜時",
+      "治學"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 78,
@@ -2072,7 +3157,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄕㄜˋ",
+      "ㄓˊ",
+      "ㄘㄨㄥˊ",
+      "ㄓㄥˋ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 79,
@@ -2098,7 +3197,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄘㄨㄣˊ",
+      "ㄧˇ",
+      "ㄍㄢ",
+      "ㄊㄤˊ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 80,
@@ -2124,7 +3237,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄑㄩˋ",
+      "ㄦˊ",
+      "ㄧˋ",
+      "ㄩㄥˇ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 81,
@@ -2150,7 +3277,21 @@
     "polyphoneNote": "乐：此处读 yuè（礼乐）",
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄩㄝˋ",
+      "ㄕㄨ",
+      "ㄍㄨㄟˋ",
+      "ㄐㄧㄢˋ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "言前",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": "樂：此處讀 yuè（禮樂）",
+    "variantTrad": null
   },
   {
     "id": 82,
@@ -2176,7 +3317,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄌㄧˇ",
+      "ㄅㄧㄝˊ",
+      "ㄗㄨㄣ",
+      "ㄅㄟ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "灰堆",
+    "tagsTrad": [
+      "修身德行"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 83,
@@ -2202,7 +3357,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄕㄤˋ",
+      "ㄏㄜˊ",
+      "ㄒㄧㄚˋ",
+      "ㄇㄨˋ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 84,
@@ -2228,7 +3397,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄈㄨ",
+      "ㄔㄤˋ",
+      "ㄈㄨˋ",
+      "ㄙㄨㄟˊ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "灰堆",
+    "tagsTrad": [
+      "人倫交友"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 85,
@@ -2254,7 +3437,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄨㄞˋ",
+      "ㄕㄡˋ",
+      "ㄈㄨˋ",
+      "ㄒㄩㄣˋ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "人辰",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 86,
@@ -2280,7 +3477,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄖㄨˋ",
+      "ㄈㄥˋ",
+      "ㄇㄨˇ",
+      "ㄧˊ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "人倫交友"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 87,
@@ -2306,7 +3517,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄓㄨ",
+      "ㄍㄨ",
+      "ㄅㄛˊ",
+      "ㄕㄨ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "人倫交友"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 88,
@@ -2332,7 +3557,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄧㄡˊ",
+      "ㄗˇ",
+      "ㄅㄧˇ",
+      "ㄦˊ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "兒轍",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 89,
@@ -2359,7 +3598,22 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄎㄨㄥˇ",
+      "ㄏㄨㄞˊ",
+      "ㄒㄩㄥ",
+      "ㄉㄧˋ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "人倫交友",
+      "友情"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 90,
@@ -2385,7 +3639,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄊㄨㄥˊ",
+      "ㄑㄧˋ",
+      "ㄌㄧㄢˊ",
+      "ㄓ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 91,
@@ -2412,7 +3680,22 @@
     "polyphoneNote": "分：此处读 fèn（情分）",
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄐㄧㄠ",
+      "ㄧㄡˇ",
+      "ㄊㄡˊ",
+      "ㄈㄣˋ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "人辰",
+    "tagsTrad": [
+      "人倫交友",
+      "友情"
+    ],
+    "polyphoneNoteTrad": "分：此處讀 fèn（情分）",
+    "variantTrad": null
   },
   {
     "id": 92,
@@ -2438,7 +3721,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄑㄧㄝ",
+      "ㄇㄛˊ",
+      "ㄓㄣ",
+      "ㄍㄨㄟ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "灰堆",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 93,
@@ -2464,7 +3761,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄖㄣˊ",
+      "ㄘˊ",
+      "ㄧㄣˇ",
+      "ㄘㄜˋ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "乜斜",
+    "tagsTrad": [
+      "修身德行"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 94,
@@ -2490,7 +3801,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄗㄠˋ",
+      "ㄘˋ",
+      "ㄈㄨˊ",
+      "ㄌㄧˊ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "修身"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 95,
@@ -2516,7 +3841,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄐㄧㄝˊ",
+      "ㄧˋ",
+      "ㄌㄧㄢˊ",
+      "ㄊㄨㄟˋ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "灰堆",
+    "tagsTrad": [
+      "修身德行"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 96,
@@ -2542,7 +3881,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄉㄧㄢ",
+      "ㄆㄟˋ",
+      "ㄈㄟˇ",
+      "ㄎㄨㄟ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "灰堆",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 97,
@@ -2569,7 +3922,22 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄒㄧㄥˋ",
+      "ㄐㄧㄥˋ",
+      "ㄑㄧㄥˊ",
+      "ㄧˋ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "修身德行",
+      "處世"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 98,
@@ -2595,7 +3963,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄒㄧㄣ",
+      "ㄉㄨㄥˋ",
+      "ㄕㄣˊ",
+      "ㄆㄧˊ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 99,
@@ -2621,7 +4003,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄕㄡˇ",
+      "ㄓㄣ",
+      "ㄓˋ",
+      "ㄇㄢˇ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "言前",
+    "tagsTrad": [
+      "修身德行"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 100,
@@ -2647,7 +4043,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄓㄨˊ",
+      "ㄨˋ",
+      "ㄧˋ",
+      "ㄧˊ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 101,
@@ -2673,7 +4083,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄐㄧㄢ",
+      "ㄔˊ",
+      "ㄧㄚˇ",
+      "ㄘㄠ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "遙條",
+    "tagsTrad": [
+      "勉勵"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 102,
@@ -2699,7 +4123,21 @@
     "polyphoneNote": "好：此处读 hǎo（美好）",
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄏㄠˇ",
+      "ㄐㄩㄝˊ",
+      "ㄗˋ",
+      "ㄇㄧˊ"
+    ],
+    "chapterTrad": "綱常倫理篇",
+    "sectionTrad": "四 · 齊家禮樂",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "綱常倫理"
+    ],
+    "polyphoneNoteTrad": "好：此處讀 hǎo（美好）",
+    "variantTrad": null
   },
   {
     "id": 103,
@@ -2725,7 +4163,21 @@
     "polyphoneNote": "都：此处读 dū（都城）",
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄉㄨ",
+      "ㄧˋ",
+      "ㄏㄨㄚˊ",
+      "ㄒㄧㄚˋ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "五 · 都邑宮闕",
+    "rhymeGroupTrad": "發花",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": "都：此處讀 dū（都城）",
+    "variantTrad": null
   },
   {
     "id": 104,
@@ -2751,7 +4203,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄉㄨㄥ",
+      "ㄒㄧ",
+      "ㄦˋ",
+      "ㄐㄧㄥ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "五 · 都邑宮闕",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 105,
@@ -2777,7 +4243,21 @@
     "polyphoneNote": "背：此处读 bèi（背靠）",
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄅㄟˋ",
+      "ㄇㄤˊ",
+      "ㄇㄧㄢˋ",
+      "ㄌㄨㄛˋ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "五 · 都邑宮闕",
+    "rhymeGroupTrad": "梭波",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": "背：此處讀 bèi（背靠）",
+    "variantTrad": null
   },
   {
     "id": 106,
@@ -2803,7 +4283,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄈㄨˊ",
+      "ㄨㄟˋ",
+      "ㄐㄩˋ",
+      "ㄐㄧㄥ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "五 · 都邑宮闕",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 107,
@@ -2829,7 +4323,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄍㄨㄥ",
+      "ㄉㄧㄢˋ",
+      "ㄆㄢˊ",
+      "ㄩˋ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "五 · 都邑宮闕",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 108,
@@ -2855,7 +4363,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄌㄡˊ",
+      "ㄍㄨㄢˋ",
+      "ㄈㄟ",
+      "ㄐㄧㄥ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "五 · 都邑宮闕",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 109,
@@ -2881,7 +4403,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄊㄨˊ",
+      "ㄒㄧㄝˇ",
+      "ㄑㄧㄣˊ",
+      "ㄕㄡˋ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "五 · 都邑宮闕",
+    "rhymeGroupTrad": "由求",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 110,
@@ -2907,7 +4443,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄏㄨㄚˋ",
+      "ㄘㄞˇ",
+      "ㄒㄧㄢ",
+      "ㄌㄧㄥˊ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "五 · 都邑宮闕",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 111,
@@ -2933,7 +4483,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄅㄧㄥˇ",
+      "ㄕㄜˋ",
+      "ㄅㄤˋ",
+      "ㄑㄧˇ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "五 · 都邑宮闕",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 112,
@@ -2959,7 +4523,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄐㄧㄚˇ",
+      "ㄓㄤˋ",
+      "ㄉㄨㄟˋ",
+      "ㄧㄥˊ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "五 · 都邑宮闕",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 113,
@@ -2985,7 +4563,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄙˋ",
+      "ㄧㄢˊ",
+      "ㄕㄜˋ",
+      "ㄒㄧˊ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "五 · 都邑宮闕",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 114,
@@ -3011,7 +4603,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄍㄨˇ",
+      "ㄙㄜˋ",
+      "ㄔㄨㄟ",
+      "ㄕㄥ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "五 · 都邑宮闕",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "生活雅趣"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 115,
@@ -3037,7 +4643,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄕㄥ",
+      "ㄐㄧㄝ",
+      "ㄋㄚˋ",
+      "ㄅㄧˋ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "五 · 都邑宮闕",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 116,
@@ -3063,7 +4683,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄅㄧㄢˋ",
+      "ㄓㄨㄢˇ",
+      "ㄧˊ",
+      "ㄒㄧㄥ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "五 · 都邑宮闕",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "天文曆法"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 117,
@@ -3089,7 +4723,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄧㄡˋ",
+      "ㄊㄨㄥ",
+      "ㄍㄨㄤˇ",
+      "ㄋㄟˋ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "五 · 都邑宮闕",
+    "rhymeGroupTrad": "灰堆",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 118,
@@ -3115,7 +4763,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄗㄨㄛˇ",
+      "ㄉㄚˊ",
+      "ㄔㄥˊ",
+      "ㄇㄧㄥˊ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "五 · 都邑宮闕",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 119,
@@ -3141,7 +4803,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄐㄧˋ",
+      "ㄐㄧˊ",
+      "ㄈㄣˊ",
+      "ㄉㄧㄢˇ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "五 · 都邑宮闕",
+    "rhymeGroupTrad": "言前",
+    "tagsTrad": [
+      "治學惜時"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 120,
@@ -3167,7 +4843,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄧˋ",
+      "ㄐㄩˋ",
+      "ㄑㄩㄣˊ",
+      "ㄧㄥ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "五 · 都邑宮闕",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 121,
@@ -3193,7 +4883,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄉㄨˋ",
+      "ㄍㄠˇ",
+      "ㄓㄨㄥ",
+      "ㄌㄧˋ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "五 · 都邑宮闕",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "治學惜時"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 122,
@@ -3219,7 +4923,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄑㄧ",
+      "ㄕㄨ",
+      "ㄅㄧˋ",
+      "ㄐㄧㄥ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "五 · 都邑宮闕",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "治學惜時"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 123,
@@ -3245,7 +4963,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄈㄨˇ",
+      "ㄌㄨㄛˊ",
+      "ㄐㄧㄤˋ",
+      "ㄒㄧㄤˋ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "五 · 都邑宮闕",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 124,
@@ -3271,7 +5003,21 @@
     "polyphoneNote": "侠：通「夹」，读 xiá",
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄌㄨˋ",
+      "ㄒㄧㄚˊ",
+      "ㄏㄨㄞˊ",
+      "ㄑㄧㄥ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "五 · 都邑宮闕",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": "俠：通「夾」，讀 xiá",
+    "variantTrad": null
   },
   {
     "id": 125,
@@ -3297,7 +5043,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄏㄨˋ",
+      "ㄈㄥ",
+      "ㄅㄚ",
+      "ㄒㄧㄢˋ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "五 · 都邑宮闕",
+    "rhymeGroupTrad": "言前",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 126,
@@ -3323,7 +5083,21 @@
     "polyphoneNote": "给：此处读 jǐ（供给）",
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄐㄧㄚ",
+      "ㄐㄧˇ",
+      "ㄑㄧㄢ",
+      "ㄅㄧㄥ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "五 · 都邑宮闕",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": "給：此處讀 jǐ（供給）",
+    "variantTrad": null
   },
   {
     "id": 127,
@@ -3349,7 +5123,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄍㄠ",
+      "ㄍㄨㄢ",
+      "ㄆㄟˊ",
+      "ㄋㄧㄢˇ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "五 · 都邑宮闕",
+    "rhymeGroupTrad": "言前",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 128,
@@ -3375,7 +5163,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄑㄩ",
+      "ㄍㄨ",
+      "ㄓㄣˋ",
+      "ㄧㄥ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "五 · 都邑宮闕",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 129,
@@ -3401,7 +5203,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄕˋ",
+      "ㄌㄨˋ",
+      "ㄔˇ",
+      "ㄈㄨˋ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "五 · 都邑宮闕",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 130,
@@ -3427,7 +5243,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄔㄜ",
+      "ㄐㄧㄚˋ",
+      "ㄈㄟˊ",
+      "ㄑㄧㄥ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "五 · 都邑宮闕",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 131,
@@ -3453,7 +5283,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄘㄜˋ",
+      "ㄍㄨㄥ",
+      "ㄇㄠˋ",
+      "ㄕˊ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "五 · 都邑宮闕",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 132,
@@ -3479,7 +5323,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄌㄜˋ",
+      "ㄅㄟ",
+      "ㄎㄜˋ",
+      "ㄇㄧㄥˊ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "五 · 都邑宮闕",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 133,
@@ -3505,7 +5363,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄆㄢˊ",
+      "ㄒㄧ",
+      "ㄧ",
+      "ㄧㄣˇ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "人辰",
+    "tagsTrad": [
+      "歷史典故"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 134,
@@ -3531,7 +5403,21 @@
     "polyphoneNote": "阿：此处读 ā（阿衡）",
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄗㄨㄛˇ",
+      "ㄕˊ",
+      "ㄚ",
+      "ㄏㄥˊ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": "阿：此處讀 ā（阿衡）",
+    "variantTrad": null
   },
   {
     "id": 135,
@@ -3557,7 +5443,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄧㄢˇ",
+      "ㄓㄞˊ",
+      "ㄑㄩ",
+      "ㄈㄨˋ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 136,
@@ -3583,7 +5483,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄨㄟ",
+      "ㄉㄢˋ",
+      "ㄕㄨˊ",
+      "ㄧㄥˊ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "歷史典故"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 137,
@@ -3609,7 +5523,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄏㄨㄢˊ",
+      "ㄍㄨㄥ",
+      "ㄎㄨㄤ",
+      "ㄏㄜˊ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "乜斜",
+    "tagsTrad": [
+      "歷史典故"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 138,
@@ -3635,7 +5563,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄐㄧˋ",
+      "ㄖㄨㄛˋ",
+      "ㄈㄨˊ",
+      "ㄑㄧㄥ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 139,
@@ -3662,7 +5604,22 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄑㄧˇ",
+      "ㄏㄨㄟˊ",
+      "ㄏㄢˋ",
+      "ㄏㄨㄟˋ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "灰堆",
+    "tagsTrad": [
+      "天文曆法",
+      "歷史典故"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 140,
@@ -3688,7 +5645,21 @@
     "polyphoneNote": "说：此处读 yuè（傅说）",
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄩㄝˋ",
+      "ㄍㄢˇ",
+      "ㄨˇ",
+      "ㄉㄧㄥ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": "說：此處讀 yuè（傅說）",
+    "variantTrad": null
   },
   {
     "id": 141,
@@ -3714,7 +5685,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄐㄩㄣˋ",
+      "ㄧˋ",
+      "ㄇㄧˋ",
+      "ㄨˋ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 142,
@@ -3740,7 +5725,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄉㄨㄛ",
+      "ㄕˋ",
+      "ㄕˊ",
+      "ㄋㄧㄥˊ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 143,
@@ -3767,7 +5766,22 @@
     "polyphoneNote": "更：此处读 gēng（轮流）",
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄐㄧㄣˋ",
+      "ㄔㄨˇ",
+      "ㄍㄥ",
+      "ㄅㄚˋ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "發花",
+    "tagsTrad": [
+      "歷史典故",
+      "職場"
+    ],
+    "polyphoneNoteTrad": "更：此處讀 gēng（輪流）",
+    "variantTrad": null
   },
   {
     "id": 144,
@@ -3793,7 +5807,21 @@
     "polyphoneNote": "横：此处读 héng（连横）",
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄓㄠˋ",
+      "ㄨㄟˋ",
+      "ㄎㄨㄣˋ",
+      "ㄏㄥˊ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "歷史典故"
+    ],
+    "polyphoneNoteTrad": "橫：此處讀 héng（連橫）",
+    "variantTrad": null
   },
   {
     "id": 145,
@@ -3819,7 +5847,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄐㄧㄚˇ",
+      "ㄊㄨˊ",
+      "ㄇㄧㄝˋ",
+      "ㄍㄨㄛˊ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "梭波",
+    "tagsTrad": [
+      "處世"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 146,
@@ -3845,7 +5887,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄐㄧㄢˋ",
+      "ㄊㄨˇ",
+      "ㄏㄨㄟˋ",
+      "ㄇㄥˊ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 147,
@@ -3871,7 +5927,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄏㄜˊ",
+      "ㄗㄨㄣ",
+      "ㄩㄝ",
+      "ㄈㄚˇ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "發花",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 148,
@@ -3897,7 +5967,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄏㄢˊ",
+      "ㄅㄧˋ",
+      "ㄈㄢˊ",
+      "ㄒㄧㄥˊ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 149,
@@ -3923,7 +6007,21 @@
     "polyphoneNote": "颇：此处读 pō（廉颇）",
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄑㄧˇ",
+      "ㄐㄧㄢˇ",
+      "ㄆㄛ",
+      "ㄇㄨˋ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": "頗：此處讀 pō（廉頗）",
+    "variantTrad": null
   },
   {
     "id": 150,
@@ -3949,7 +6047,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄩㄥˋ",
+      "ㄐㄩㄣ",
+      "ㄗㄨㄟˋ",
+      "ㄐㄧㄥ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 151,
@@ -3975,7 +6087,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄒㄩㄢ",
+      "ㄨㄟ",
+      "ㄕㄚ",
+      "ㄇㄛˋ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "梭波",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 152,
@@ -4001,7 +6127,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄔˊ",
+      "ㄩˋ",
+      "ㄉㄢ",
+      "ㄑㄧㄥ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 153,
@@ -4027,7 +6167,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄐㄧㄡˇ",
+      "ㄓㄡ",
+      "ㄩˇ",
+      "ㄐㄧˋ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 154,
@@ -4061,7 +6215,21 @@
         "partnerVerseId": 234,
         "partnerTrad": "並"
       }
-    ]
+    ],
+    "zhuyin": [
+      "ㄅㄞˇ",
+      "ㄐㄩㄣˋ",
+      "ㄑㄧㄣˊ",
+      "ㄅㄧㄥˋ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "歷史典故"
+    ],
+    "polyphoneNoteTrad": "並：此處讀 bìng（兼併）",
+    "variantTrad": null
   },
   {
     "id": 155,
@@ -4087,7 +6255,21 @@
     "polyphoneNote": null,
     "variant": "唐前古本作「岳宗恒岱」，唐后通行本作「岳宗泰岱」",
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄩㄝˋ",
+      "ㄗㄨㄥ",
+      "ㄊㄞˋ",
+      "ㄉㄞˋ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "懷來",
+    "tagsTrad": [
+      "山水風物"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": "唐前古本作「嶽宗恆岱」，唐後通行本作「嶽宗泰岱」"
   },
   {
     "id": 156,
@@ -4121,7 +6303,21 @@
         "partnerVerseId": 9,
         "partnerTrad": "雲"
       }
-    ]
+    ],
+    "zhuyin": [
+      "ㄕㄢˋ",
+      "ㄓㄨˇ",
+      "ㄩㄣˊ",
+      "ㄊㄧㄥˊ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "天文曆法"
+    ],
+    "polyphoneNoteTrad": "禪：此處讀 shàn（封禪）",
+    "variantTrad": null
   },
   {
     "id": 157,
@@ -4147,7 +6343,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄧㄢˋ",
+      "ㄇㄣˊ",
+      "ㄗˇ",
+      "ㄙㄞ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "懷來",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 158,
@@ -4173,7 +6383,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄐㄧ",
+      "ㄊㄧㄢˊ",
+      "ㄔˋ",
+      "ㄔㄥˊ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 159,
@@ -4207,7 +6431,21 @@
         "partnerVerseId": 12,
         "partnerTrad": "崑"
       }
-    ]
+    ],
+    "zhuyin": [
+      "ㄎㄨㄣ",
+      "ㄔˊ",
+      "ㄐㄧㄝˊ",
+      "ㄕˊ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "山水風物"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 160,
@@ -4233,7 +6471,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄐㄩˋ",
+      "ㄧㄝˇ",
+      "ㄉㄨㄥˋ",
+      "ㄊㄧㄥˊ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "山水風物"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 161,
@@ -4259,7 +6511,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄎㄨㄤˋ",
+      "ㄩㄢˇ",
+      "ㄇㄧㄢˊ",
+      "ㄇㄧㄠˇ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "遙條",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 162,
@@ -4285,7 +6551,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄧㄢˊ",
+      "ㄒㄧㄡˋ",
+      "ㄧㄠˇ",
+      "ㄇㄧㄥˊ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "山水風物"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 163,
@@ -4311,7 +6591,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄓˋ",
+      "ㄅㄣˇ",
+      "ㄩˊ",
+      "ㄋㄨㄥˊ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 164,
@@ -4337,7 +6631,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄨˋ",
+      "ㄗ",
+      "ㄐㄧㄚˋ",
+      "ㄙㄜˋ"
+    ],
+    "chapterTrad": "山河社稷篇",
+    "sectionTrad": "六 · 經略山河",
+    "rhymeGroupTrad": "乜斜",
+    "tagsTrad": [
+      "山河社稷"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 165,
@@ -4360,10 +6668,24 @@
       "职场"
     ],
     "difficulty": 3,
-    "polyphoneNote": null,
+    "polyphoneNote": "载：此处读 zǎi（开始）",
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄔㄨˋ",
+      "ㄗㄞˇ",
+      "ㄋㄢˊ",
+      "ㄇㄨˇ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "職場"
+    ],
+    "polyphoneNoteTrad": "載：此處讀 zǎi（開始）",
+    "variantTrad": null
   },
   {
     "id": 166,
@@ -4389,17 +6711,31 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄨㄛˇ",
+      "ㄧˋ",
+      "ㄕㄨˇ",
+      "ㄐㄧˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 167,
     "text": "税熟贡新",
     "trad": "稅熟貢新",
     "pinyin": [
-      "chù",
-      "zǎi",
-      "nán",
-      "mǔ"
+      "shuì",
+      "shú",
+      "gòng",
+      "xīn"
     ],
     "chapterId": 4,
     "chapter": "隐逸人生篇",
@@ -4412,10 +6748,24 @@
       "隐逸人生"
     ],
     "difficulty": 2,
-    "polyphoneNote": "载：此处读 zǎi（开始）",
+    "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄕㄨㄟˋ",
+      "ㄕㄨˊ",
+      "ㄍㄨㄥˋ",
+      "ㄒㄧㄣ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 168,
@@ -4441,7 +6791,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄑㄩㄢˋ",
+      "ㄕㄤˇ",
+      "ㄔㄨˋ",
+      "ㄓˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 169,
@@ -4467,7 +6831,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄇㄥˋ",
+      "ㄎㄜ",
+      "ㄉㄨㄣ",
+      "ㄙㄨˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "歷史典故"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 170,
@@ -4493,7 +6871,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄕˇ",
+      "ㄩˊ",
+      "ㄅㄧㄥˇ",
+      "ㄓˊ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 171,
@@ -4516,10 +6908,24 @@
       "隐逸人生"
     ],
     "difficulty": 2,
-    "polyphoneNote": null,
+    "polyphoneNote": "几：此处读 jī（接近）",
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄕㄨˋ",
+      "ㄐㄧ",
+      "ㄓㄨㄥ",
+      "ㄩㄥ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": "幾：此處讀 jī（接近）",
+    "variantTrad": null
   },
   {
     "id": 172,
@@ -4545,17 +6951,31 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄌㄠˊ",
+      "ㄑㄧㄢ",
+      "ㄐㄧㄣˇ",
+      "ㄔˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "修身德行"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 173,
     "text": "聆音察理",
     "trad": "聆音察理",
     "pinyin": [
-      "shù",
-      "jī",
-      "zhōng",
-      "yōng"
+      "líng",
+      "yīn",
+      "chá",
+      "lǐ"
     ],
     "chapterId": 4,
     "chapter": "隐逸人生篇",
@@ -4568,10 +6988,24 @@
       "隐逸人生"
     ],
     "difficulty": 2,
-    "polyphoneNote": "几：此处读 jī（接近）",
+    "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄌㄧㄥˊ",
+      "ㄧㄣ",
+      "ㄔㄚˊ",
+      "ㄌㄧˇ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 174,
@@ -4597,7 +7031,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄐㄧㄢˋ",
+      "ㄇㄠˋ",
+      "ㄅㄧㄢˋ",
+      "ㄙㄜˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "乜斜",
+    "tagsTrad": [
+      "職場"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 175,
@@ -4623,7 +7071,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄧˊ",
+      "ㄐㄩㄝˊ",
+      "ㄐㄧㄚ",
+      "ㄧㄡˊ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "由求",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 176,
@@ -4649,14 +7111,28 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄇㄧㄢˇ",
+      "ㄑㄧˊ",
+      "ㄓ",
+      "ㄓˊ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 177,
     "text": "省躬讥诫",
     "trad": "省躬譏誡",
     "pinyin": [
-      "shěng",
+      "xǐng",
       "gōng",
       "jī",
       "jiè"
@@ -4672,10 +7148,24 @@
       "修身德行"
     ],
     "difficulty": 2,
-    "polyphoneNote": null,
+    "polyphoneNote": "省：此处读 xǐng（反省）",
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄒㄧㄥˇ",
+      "ㄍㄨㄥ",
+      "ㄐㄧ",
+      "ㄐㄧㄝˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "乜斜",
+    "tagsTrad": [
+      "修身德行"
+    ],
+    "polyphoneNoteTrad": "省：此處讀 xǐng（反省）",
+    "variantTrad": null
   },
   {
     "id": 178,
@@ -4701,17 +7191,31 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄔㄨㄥˇ",
+      "ㄗㄥ",
+      "ㄎㄤˋ",
+      "ㄐㄧˊ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 179,
     "text": "殆辱近耻",
     "trad": "殆辱近恥",
     "pinyin": [
-      "xǐng",
-      "gōng",
-      "jī",
-      "jiè"
+      "dài",
+      "rǔ",
+      "jìn",
+      "chǐ"
     ],
     "chapterId": 4,
     "chapter": "隐逸人生篇",
@@ -4724,10 +7228,24 @@
       "修身"
     ],
     "difficulty": 2,
-    "polyphoneNote": "省：此处读 xǐng（反省）",
+    "polyphoneNote": null,
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄉㄞˋ",
+      "ㄖㄨˇ",
+      "ㄐㄧㄣˋ",
+      "ㄔˇ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "乜斜",
+    "tagsTrad": [
+      "修身"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 180,
@@ -4753,7 +7271,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄌㄧㄣˊ",
+      "ㄍㄠ",
+      "ㄒㄧㄥˋ",
+      "ㄐㄧˊ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 181,
@@ -4779,7 +7311,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄌㄧㄤˇ",
+      "ㄕㄨ",
+      "ㄐㄧㄢˋ",
+      "ㄐㄧ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 182,
@@ -4805,7 +7351,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄐㄧㄝˇ",
+      "ㄗㄨˇ",
+      "ㄕㄨㄟˊ",
+      "ㄅㄧ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 183,
@@ -4815,7 +7375,7 @@
       "suǒ",
       "jū",
       "xián",
-      "chù"
+      "chǔ"
     ],
     "chapterId": 4,
     "chapter": "隐逸人生篇",
@@ -4828,10 +7388,24 @@
       "处世"
     ],
     "difficulty": 2,
-    "polyphoneNote": null,
+    "polyphoneNote": "处：此处读 chǔ（居住）",
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄙㄨㄛˇ",
+      "ㄐㄩ",
+      "ㄒㄧㄢˊ",
+      "ㄔㄨˇ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "處世"
+    ],
+    "polyphoneNoteTrad": "處：此處讀 chǔ（居住）",
+    "variantTrad": null
   },
   {
     "id": 184,
@@ -4857,17 +7431,31 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄔㄣˊ",
+      "ㄇㄛˋ",
+      "ㄐㄧˋ",
+      "ㄌㄧㄠˊ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "遙條",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 185,
     "text": "求古寻论",
     "trad": "求古尋論",
     "pinyin": [
-      "suǒ",
-      "jū",
-      "xián",
-      "chǔ"
+      "qiú",
+      "gǔ",
+      "xún",
+      "lùn"
     ],
     "chapterId": 4,
     "chapter": "隐逸人生篇",
@@ -4880,10 +7468,24 @@
       "隐逸人生"
     ],
     "difficulty": 2,
-    "polyphoneNote": "处：此处读 chǔ（居住）",
+    "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄑㄧㄡˊ",
+      "ㄍㄨˇ",
+      "ㄒㄩㄣˊ",
+      "ㄌㄨㄣˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 186,
@@ -4909,17 +7511,31 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄙㄢˋ",
+      "ㄌㄩˋ",
+      "ㄒㄧㄠ",
+      "ㄧㄠˊ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "遙條",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 187,
     "text": "欣奏累遣",
     "trad": "欣奏累遣",
     "pinyin": [
-      "qiú",
-      "gǔ",
-      "xún",
-      "lùn"
+      "xīn",
+      "zòu",
+      "lěi",
+      "qiǎn"
     ],
     "chapterId": 4,
     "chapter": "隐逸人生篇",
@@ -4932,10 +7548,24 @@
       "隐逸人生"
     ],
     "difficulty": 2,
-    "polyphoneNote": null,
+    "polyphoneNote": "累：此处读 lěi（忧累）",
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄒㄧㄣ",
+      "ㄗㄡˋ",
+      "ㄌㄟˇ",
+      "ㄑㄧㄢˇ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "人辰",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": "累：此處讀 lěi（憂累）",
+    "variantTrad": null
   },
   {
     "id": 188,
@@ -4969,17 +7599,31 @@
         "partnerVerseId": 205,
         "partnerTrad": "戚"
       }
-    ]
+    ],
+    "zhuyin": [
+      "ㄑㄧ",
+      "ㄒㄧㄝˋ",
+      "ㄏㄨㄢ",
+      "ㄓㄠ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "遙條",
+    "tagsTrad": [
+      "人倫交友"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 189,
     "text": "渠荷的历",
     "trad": "渠荷的歷",
     "pinyin": [
-      "xīn",
-      "zòu",
-      "lěi",
-      "qiǎn"
+      "qú",
+      "hé",
+      "dì",
+      "lì"
     ],
     "chapterId": 4,
     "chapter": "隐逸人生篇",
@@ -4993,10 +7637,25 @@
       "友情"
     ],
     "difficulty": 2,
-    "polyphoneNote": "累：此处读 lěi（忧累）",
+    "polyphoneNote": "的：此处读 dì（鲜明）",
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄑㄩˊ",
+      "ㄏㄜˊ",
+      "ㄉㄧˋ",
+      "ㄌㄧˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "言前",
+    "tagsTrad": [
+      "山水風物",
+      "友情"
+    ],
+    "polyphoneNoteTrad": "的：此處讀 dì（鮮明）",
+    "variantTrad": null
   },
   {
     "id": 190,
@@ -5022,17 +7681,31 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄩㄢˊ",
+      "ㄇㄤˇ",
+      "ㄔㄡ",
+      "ㄊㄧㄠˊ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "遙條",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 191,
     "text": "枇杷晚翠",
     "trad": "枇杷晚翠",
     "pinyin": [
-      "qú",
-      "hé",
-      "dì",
-      "lì"
+      "pí",
+      "pá",
+      "wǎn",
+      "cuì"
     ],
     "chapterId": 4,
     "chapter": "隐逸人生篇",
@@ -5045,10 +7718,24 @@
       "山水风物"
     ],
     "difficulty": 2,
-    "polyphoneNote": "的：此处读 dì（鲜明）",
+    "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄆㄧˊ",
+      "ㄆㄚˊ",
+      "ㄨㄢˇ",
+      "ㄘㄨㄟˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "山水風物"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 192,
@@ -5074,7 +7761,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄨˊ",
+      "ㄊㄨㄥˊ",
+      "ㄗㄠˇ",
+      "ㄉㄧㄠ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "遙條",
+    "tagsTrad": [
+      "山水風物"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 193,
@@ -5100,7 +7801,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄔㄣˊ",
+      "ㄍㄣ",
+      "ㄨㄟˇ",
+      "ㄧˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "勉勵"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 194,
@@ -5126,7 +7841,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄌㄨㄛˋ",
+      "ㄧㄝˋ",
+      "ㄆㄧㄠ",
+      "ㄧㄠˊ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "遙條",
+    "tagsTrad": [
+      "山水風物"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 195,
@@ -5152,7 +7881,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄧㄡˊ",
+      "ㄎㄨㄣ",
+      "ㄉㄨˊ",
+      "ㄩㄣˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "人辰",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 196,
@@ -5178,17 +7921,31 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄌㄧㄥˊ",
+      "ㄇㄛˊ",
+      "ㄐㄧㄤˋ",
+      "ㄒㄧㄠ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "遙條",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 197,
     "text": "耽读玩市",
     "trad": "耽讀玩市",
     "pinyin": [
-      "yóu",
-      "kūn",
+      "dān",
       "dú",
-      "yùn"
+      "wán",
+      "shì"
     ],
     "chapterId": 4,
     "chapter": "隐逸人生篇",
@@ -5205,7 +7962,22 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄉㄢ",
+      "ㄉㄨˊ",
+      "ㄨㄢˊ",
+      "ㄕˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "人辰",
+    "tagsTrad": [
+      "治學惜時",
+      "勉勵"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 198,
@@ -5231,7 +8003,21 @@
     "polyphoneNote": null,
     "variant": "「游鹍」正字为「遊鵾」，亦常通「鲲鹏」之典",
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄩˋ",
+      "ㄇㄨˋ",
+      "ㄋㄤˊ",
+      "ㄒㄧㄤ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "七 · 農政林泉",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": "「遊鵾」正字為「遊鵾」，亦常通「鯤鵬」之典"
   },
   {
     "id": 199,
@@ -5257,14 +8043,28 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄧˋ",
+      "ㄧㄡˊ",
+      "ㄧㄡ",
+      "ㄨㄟˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "灰堆",
+    "tagsTrad": [
+      "治學"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 200,
     "text": "属耳垣墙",
     "trad": "屬耳垣牆",
     "pinyin": [
-      "shǔ",
+      "zhǔ",
       "ěr",
       "yuán",
       "qiáng"
@@ -5280,20 +8080,34 @@
       "隐逸人生"
     ],
     "difficulty": 3,
-    "polyphoneNote": null,
+    "polyphoneNote": "属：此处读 zhǔ（连接、附着）",
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄓㄨˇ",
+      "ㄦˇ",
+      "ㄩㄢˊ",
+      "ㄑㄧㄤˊ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": "屬：此處讀 zhǔ（連接、附著）",
+    "variantTrad": null
   },
   {
     "id": 201,
     "text": "具膳餐饭",
     "trad": "具膳餐飯",
     "pinyin": [
-      "yì",
-      "yóu",
-      "yōu",
-      "wèi"
+      "jù",
+      "shàn",
+      "cān",
+      "fàn"
     ],
     "chapterId": 4,
     "chapter": "隐逸人生篇",
@@ -5309,17 +8123,31 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄐㄩˋ",
+      "ㄕㄢˋ",
+      "ㄘㄢ",
+      "ㄈㄢˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "灰堆",
+    "tagsTrad": [
+      "生活雅趣"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 202,
     "text": "适口充肠",
     "trad": "適口充腸",
     "pinyin": [
-      "zhǔ",
-      "ěr",
-      "yuán",
-      "qiáng"
+      "shì",
+      "kǒu",
+      "chōng",
+      "cháng"
     ],
     "chapterId": 4,
     "chapter": "隐逸人生篇",
@@ -5332,10 +8160,24 @@
       "处世"
     ],
     "difficulty": 2,
-    "polyphoneNote": "属：此处读 zhǔ（连接、附着）",
+    "polyphoneNote": null,
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄕˋ",
+      "ㄎㄡˇ",
+      "ㄔㄨㄥ",
+      "ㄔㄤˊ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "處世"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 203,
@@ -5361,7 +8203,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄅㄠˇ",
+      "ㄩˋ",
+      "ㄆㄥ",
+      "ㄗㄞˇ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "懷來",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 204,
@@ -5387,7 +8243,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄐㄧ",
+      "ㄧㄢˋ",
+      "ㄗㄠ",
+      "ㄎㄤ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 205,
@@ -5421,7 +8291,21 @@
         "partnerVerseId": 188,
         "partnerTrad": "慼"
       }
-    ]
+    ],
+    "zhuyin": [
+      "ㄑㄧㄣ",
+      "˙ㄑㄧ",
+      "ㄍㄨˋ",
+      "ㄐㄧㄡˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "由求",
+    "tagsTrad": [
+      "人倫交友"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 206,
@@ -5447,7 +8331,21 @@
     "polyphoneNote": "少：此处读 shào（年少）",
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄌㄠˇ",
+      "ㄕㄠˋ",
+      "ㄧˋ",
+      "ㄌㄧㄤˊ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": "少：此處讀 shào（年少）",
+    "variantTrad": null
   },
   {
     "id": 207,
@@ -5473,7 +8371,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄑㄧㄝˋ",
+      "ㄩˋ",
+      "ㄐㄧˋ",
+      "ㄈㄤˇ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 208,
@@ -5499,7 +8411,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄕˋ",
+      "ㄐㄧㄣ",
+      "ㄨㄟˊ",
+      "ㄈㄤˊ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 209,
@@ -5533,7 +8459,21 @@
         "partnerVerseId": 41,
         "partnerTrad": "絜"
       }
-    ]
+    ],
+    "zhuyin": [
+      "ㄨㄢˊ",
+      "ㄕㄢˋ",
+      "ㄩㄢˊ",
+      "ㄐㄧㄝˊ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "乜斜",
+    "tagsTrad": [
+      "生活雅趣"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 210,
@@ -5559,7 +8499,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄧㄣˊ",
+      "ㄓㄨˊ",
+      "ㄨㄟˇ",
+      "ㄏㄨㄤˊ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "生活雅趣"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 211,
@@ -5585,7 +8539,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄓㄡˋ",
+      "ㄇㄧㄢˊ",
+      "ㄒㄧ",
+      "ㄇㄟˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "灰堆",
+    "tagsTrad": [
+      "生活雅趣"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 212,
@@ -5611,7 +8579,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄌㄢˊ",
+      "ㄙㄨㄣˇ",
+      "ㄒㄧㄤˋ",
+      "ㄔㄨㄤˊ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "生活雅趣"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 213,
@@ -5637,7 +8619,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄒㄧㄢˊ",
+      "ㄍㄜ",
+      "ㄐㄧㄡˇ",
+      "ㄧㄢˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "言前",
+    "tagsTrad": [
+      "生活雅趣"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 214,
@@ -5663,7 +8659,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄐㄧㄝ",
+      "ㄅㄟ",
+      "ㄐㄩˇ",
+      "ㄕㄤ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 215,
@@ -5689,7 +8699,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄐㄧㄠˇ",
+      "ㄕㄡˇ",
+      "ㄉㄨㄣˋ",
+      "ㄗㄨˊ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 216,
@@ -5715,7 +8739,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄩㄝˋ",
+      "ㄩˋ",
+      "ㄑㄧㄝˇ",
+      "ㄎㄤ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 217,
@@ -5741,7 +8779,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄉㄧˊ",
+      "ㄏㄡˋ",
+      "ㄙˋ",
+      "ㄒㄩˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 218,
@@ -5767,14 +8819,28 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄐㄧˋ",
+      "ㄙˋ",
+      "ㄓㄥ",
+      "ㄔㄤˊ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 219,
     "text": "稽颡再拜",
     "trad": "稽顙再拜",
     "pinyin": [
-      "jī",
+      "qǐ",
       "sǎng",
       "zài",
       "bài"
@@ -5790,10 +8856,24 @@
       "隐逸人生"
     ],
     "difficulty": 3,
-    "polyphoneNote": null,
+    "polyphoneNote": "稽：此处读 qǐ（稽颡，额头触地）",
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄑㄧˇ",
+      "ㄙㄤˇ",
+      "ㄗㄞˋ",
+      "ㄅㄞˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "懷來",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": "稽：此處讀 qǐ（稽顙，額頭觸地）",
+    "variantTrad": null
   },
   {
     "id": 220,
@@ -5819,17 +8899,31 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄙㄨㄥˇ",
+      "ㄐㄩˋ",
+      "ㄎㄨㄥˇ",
+      "ㄏㄨㄤˊ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 221,
     "text": "笺牒简要",
     "trad": "箋牒簡要",
     "pinyin": [
-      "qǐ",
-      "sǎng",
-      "zài",
-      "bài"
+      "jiān",
+      "dié",
+      "jiǎn",
+      "yào"
     ],
     "chapterId": 4,
     "chapter": "隐逸人生篇",
@@ -5842,10 +8936,24 @@
       "隐逸人生"
     ],
     "difficulty": 2,
-    "polyphoneNote": "稽：此处读 qǐ（稽颡，额头触地）",
+    "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄐㄧㄢ",
+      "ㄉㄧㄝˊ",
+      "ㄐㄧㄢˇ",
+      "ㄧㄠˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "懷來",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 222,
@@ -5871,7 +8979,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄍㄨˋ",
+      "ㄉㄚˊ",
+      "ㄕㄣˇ",
+      "ㄒㄧㄤˊ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 223,
@@ -5897,17 +9019,31 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄏㄞˊ",
+      "ㄍㄡˋ",
+      "ㄒㄧㄤˇ",
+      "ㄩˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "職場"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 224,
     "text": "执热愿凉",
     "trad": "執熱願涼",
     "pinyin": [
-      "jiān",
-      "dié",
-      "jiǎn",
-      "yào"
+      "zhí",
+      "rè",
+      "yuàn",
+      "liáng"
     ],
     "chapterId": 4,
     "chapter": "隐逸人生篇",
@@ -5923,7 +9059,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄓˊ",
+      "ㄖㄜˋ",
+      "ㄩㄢˋ",
+      "ㄌㄧㄤˊ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "遙條",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 225,
@@ -5949,7 +9099,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄌㄩˊ",
+      "ㄌㄨㄛˊ",
+      "ㄉㄨˊ",
+      "ㄊㄜˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "乜斜",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 226,
@@ -5975,7 +9139,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄏㄞˋ",
+      "ㄩㄝˋ",
+      "ㄔㄠ",
+      "ㄒㄧㄤ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 227,
@@ -6001,7 +9179,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄓㄨ",
+      "ㄓㄢˇ",
+      "ㄗㄟˊ",
+      "ㄉㄠˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "遙條",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 228,
@@ -6027,7 +9219,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄅㄨˇ",
+      "ㄏㄨㄛˋ",
+      "ㄆㄢˋ",
+      "ㄨㄤˊ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 229,
@@ -6053,7 +9259,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄅㄨˋ",
+      "ㄕㄜˋ",
+      "ㄌㄧㄠˊ",
+      "ㄨㄢˊ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "言前",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 230,
@@ -6079,7 +9299,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄐㄧ",
+      "ㄑㄧㄣˊ",
+      "ㄖㄨㄢˇ",
+      "ㄒㄧㄠˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "遙條",
+    "tagsTrad": [
+      "生活雅趣"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 231,
@@ -6105,7 +9339,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄊㄧㄢˊ",
+      "ㄅㄧˇ",
+      "ㄌㄨㄣˊ",
+      "ㄓˇ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "治學惜時"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 232,
@@ -6131,7 +9379,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄐㄩㄣ",
+      "ㄑㄧㄠˇ",
+      "ㄖㄣˋ",
+      "ㄉㄧㄠˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "遙條",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 233,
@@ -6157,7 +9419,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄕˋ",
+      "ㄈㄣ",
+      "ㄌㄧˋ",
+      "ㄙㄨˊ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 234,
@@ -6191,7 +9467,21 @@
         "partnerVerseId": 154,
         "partnerTrad": "并"
       }
-    ]
+    ],
+    "zhuyin": [
+      "ㄅㄧㄥˋ",
+      "ㄐㄧㄝ",
+      "ㄐㄧㄚ",
+      "ㄇㄧㄠˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "遙條",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 235,
@@ -6217,7 +9507,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄇㄠˊ",
+      "ㄕ",
+      "ㄕㄨ",
+      "ㄗ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "衣期",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 236,
@@ -6243,7 +9547,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄍㄨㄥ",
+      "ㄆㄧㄣˊ",
+      "ㄧㄢˊ",
+      "ㄒㄧㄠˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "遙條",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 237,
@@ -6269,7 +9587,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄋㄧㄢˊ",
+      "ㄕˇ",
+      "ㄇㄟˇ",
+      "ㄘㄨㄟ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "灰堆",
+    "tagsTrad": [
+      "治學惜時"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 238,
@@ -6295,7 +9627,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄒㄧ",
+      "ㄏㄨㄟ",
+      "ㄌㄤˇ",
+      "ㄧㄠˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "遙條",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 239,
@@ -6319,10 +9665,25 @@
       "惜时"
     ],
     "difficulty": 2,
-    "polyphoneNote": null,
+    "polyphoneNote": "斡：读 wò（运转）",
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄒㄩㄢˊ",
+      "ㄐㄧ",
+      "ㄒㄩㄢˊ",
+      "ㄨㄛˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "梭波",
+    "tagsTrad": [
+      "天文曆法",
+      "惜時"
+    ],
+    "polyphoneNoteTrad": "斡：讀 wò（運轉）",
+    "variantTrad": null
   },
   {
     "id": 240,
@@ -6348,17 +9709,31 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄏㄨㄟˋ",
+      "ㄆㄛˋ",
+      "ㄏㄨㄢˊ",
+      "ㄓㄠˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "遙條",
+    "tagsTrad": [
+      "天文曆法"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 241,
     "text": "指薪修祜",
     "trad": "指薪修祜",
     "pinyin": [
-      "xuán",
-      "jī",
-      "xuán",
-      "wò"
+      "zhǐ",
+      "xīn",
+      "xiū",
+      "hù"
     ],
     "chapterId": 4,
     "chapter": "隐逸人生篇",
@@ -6371,10 +9746,24 @@
       "隐逸人生"
     ],
     "difficulty": 2,
-    "polyphoneNote": "斡：读 wò（运转）",
+    "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄓˇ",
+      "ㄒㄧㄣ",
+      "ㄒㄧㄡ",
+      "ㄏㄨˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "梭波",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 242,
@@ -6400,7 +9789,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄩㄥˇ",
+      "ㄙㄨㄟˊ",
+      "ㄐㄧˊ",
+      "ㄕㄠˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "遙條",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 243,
@@ -6426,7 +9829,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄐㄩˇ",
+      "ㄅㄨˋ",
+      "ㄧㄣˇ",
+      "ㄌㄧㄥˇ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 244,
@@ -6452,17 +9869,31 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄈㄨˇ",
+      "ㄧㄤˇ",
+      "ㄌㄤˊ",
+      "ㄇㄧㄠˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "遙條",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 245,
     "text": "束带矜庄",
     "trad": "束帶矜莊",
     "pinyin": [
-      "jǔ",
-      "bù",
-      "yǐn",
-      "lǐng"
+      "shù",
+      "dài",
+      "jīn",
+      "zhuāng"
     ],
     "chapterId": 4,
     "chapter": "隐逸人生篇",
@@ -6478,7 +9909,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄕㄨˋ",
+      "ㄉㄞˋ",
+      "ㄐㄧㄣ",
+      "ㄓㄨㄤ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "中東",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 246,
@@ -6504,17 +9949,31 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄆㄞˊ",
+      "ㄏㄨㄞˊ",
+      "ㄓㄢ",
+      "ㄊㄧㄠˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "遙條",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 247,
     "text": "孤陋寡闻",
     "trad": "孤陋寡聞",
     "pinyin": [
-      "shù",
-      "dài",
-      "jīn",
-      "zhuāng"
+      "gū",
+      "lòu",
+      "guǎ",
+      "wén"
     ],
     "chapterId": 4,
     "chapter": "隐逸人生篇",
@@ -6530,7 +9989,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄍㄨ",
+      "ㄌㄡˋ",
+      "ㄍㄨㄚˇ",
+      "ㄨㄣˊ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "江陽",
+    "tagsTrad": [
+      "治學惜時"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 248,
@@ -6556,7 +10029,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄩˊ",
+      "ㄇㄥˊ",
+      "ㄉㄥˇ",
+      "ㄑㄧㄠˋ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "遙條",
+    "tagsTrad": [
+      "治學惜時"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 249,
@@ -6582,7 +10069,21 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": true,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄨㄟˋ",
+      "ㄩˇ",
+      "ㄓㄨˋ",
+      "ㄓㄜˇ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "乜斜",
+    "tagsTrad": [
+      "治學"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   },
   {
     "id": 250,
@@ -6608,6 +10109,20 @@
     "polyphoneNote": null,
     "variant": null,
     "hasAllusion": false,
-    "mergedNotes": []
+    "mergedNotes": [],
+    "zhuyin": [
+      "ㄧㄢ",
+      "ㄗㄞ",
+      "ㄏㄨ",
+      "ㄧㄝˇ"
+    ],
+    "chapterTrad": "隱逸人生篇",
+    "sectionTrad": "八 · 日常哲思",
+    "rhymeGroupTrad": "乜斜",
+    "tagsTrad": [
+      "隱逸人生"
+    ],
+    "polyphoneNoteTrad": null,
+    "variantTrad": null
   }
 ]

@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   Compass,
   BookOpen,
@@ -13,8 +13,11 @@ import versesCoreRaw from './data/verses.core.json';
 import type {
   AppState,
   CalligraphyFontKey,
+  FocusLayout,
+  PhoneticMode,
   RecitationAutoPref,
   RecitationManifest,
+  SleepTimerMode,
   TabKey,
   VerseCore,
   VerseRich,
@@ -28,23 +31,18 @@ import {
   todayStr,
   touchStreak,
 } from './lib/storage';
-import { findCueByTime, loadRecitationManifest } from './lib/recitation';
+import { findCueByTime, formatTimeMs, loadRecitationManifest } from './lib/recitation';
+import { UI } from './lib/i18n';
 import { StarMapView } from './components/StarMapView';
 import { StudyView } from './components/StudyView';
 import { BrushBoard } from './components/BrushBoard';
 import { PracticeView, type PracticeMode } from './components/PracticeView';
 import { ApplyView } from './components/ApplyView';
 import { BackupModal } from './components/BackupModal';
+import { FocusOverlay } from './components/FocusOverlay';
+import { SleepTimerPopover } from './components/SleepTimerPopover';
 
 const VERSES = versesCoreRaw as VerseCore[];
-
-const NAV_ITEMS: { key: TabKey; label: string; icon: typeof Compass }[] = [
-  { key: 'map', label: '星图', icon: Compass },
-  { key: 'study', label: '精读', icon: BookOpen },
-  { key: 'ink', label: '临摹', icon: PenTool },
-  { key: 'practice', label: '训练', icon: Layers },
-  { key: 'apply', label: '化用', icon: Stamp },
-];
 
 function getInitialVerseId(fallback: number): number {
   if (typeof window === 'undefined') return fallback;
@@ -56,6 +54,8 @@ function getInitialVerseId(fallback: number): number {
   return fallback;
 }
 
+const FADE_OUT_MS = 8000;
+
 export function App() {
   const [state, setState] = useState<AppState>(() => touchStreak(loadState()));
   const [tab, setTab] = useState<TabKey>('map');
@@ -63,23 +63,36 @@ export function App() {
   const [charPos, setCharPos] = useState(0);
   const [practiceMode, setPracticeMode] = useState<PracticeMode>('flash');
   const [showBackup, setShowBackup] = useState(false);
-  const [richMap, setRichMap] = useState<Record<string, VerseRich>>({});
+  const [focusOpen, setFocusOpen] = useState(false);
+  const [showSleepModal, setShowSleepModal] = useState(false);
+  const [sleepTimer, setSleepTimer] = useState<SleepTimerMode>({ kind: 'off' });
+  const [sleepRemainingLabel, setSleepRemainingLabel] = useState<string | null>(null);
+  const [sleepToast, setSleepToast] = useState<string | null>(null);
+  const [richMapSimp, setRichMapSimp] = useState<Record<string, VerseRich>>({});
+  const [richMapTrad, setRichMapTrad] = useState<Record<string, VerseRich>>({});
 
   // Shared full-text recitation player state
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const followPauseTimerRef = useRef<number | null>(null);
-  const lastCueVerseRef = useRef<number>(1);
+  const lastCueVerseRef = useRef<number>(state.lastRecitationVerseId || 1);
+  const lastPersistRef = useRef<number>(0);
   const followReadRef = useRef<boolean>(state.followReadPause);
   const tabRef = useRef<TabKey>(tab);
+  const sleepTimerRef = useRef<SleepTimerMode>(sleepTimer);
+  const scriptModeRef = useRef(state.scriptMode);
   const attemptedAutoPlayRef = useRef(false);
 
   const [manifest, setManifest] = useState<RecitationManifest | null>(null);
   const [recPlaying, setRecPlaying] = useState(false);
   const [recPausedForRepeat, setRecPausedForRepeat] = useState(false);
   const [autoplayBlocked, setAutoplayBlocked] = useState(false);
-  const [recTimeMs, setRecTimeMs] = useState(0);
-  const [recVerseId, setRecVerseId] = useState<number>(() => loadState().lastVerseId || 1);
+  const [recTimeMs, setRecTimeMs] = useState<number>(() => loadState().lastRecitationTimeMs || 0);
+  const [recVerseId, setRecVerseId] = useState<number>(() => loadState().lastRecitationVerseId || 1);
   const [recCharPos, setRecCharPos] = useState(-1);
+
+  const t = UI[state.scriptMode];
+  const isTrad = state.scriptMode === 'trad';
+  const richMap = isTrad && Object.keys(richMapTrad).length > 0 ? richMapTrad : richMapSimp;
 
   useEffect(() => {
     followReadRef.current = state.followReadPause;
@@ -89,10 +102,36 @@ export function App() {
     tabRef.current = tab;
   }, [tab]);
 
-  // Lazy-load rich annotations & recitation cue manifest
+  useEffect(() => {
+    sleepTimerRef.current = sleepTimer;
+  }, [sleepTimer]);
+
+  useEffect(() => {
+    scriptModeRef.current = state.scriptMode;
+  }, [state.scriptMode]);
+
+  const showToast = useCallback((msg: string) => {
+    setSleepToast(msg);
+    window.setTimeout(() => setSleepToast((cur) => (cur === msg ? null : cur)), 3800);
+  }, []);
+
+  const persistResumeNow = useCallback((vId: number, ms: number) => {
+    lastPersistRef.current = Date.now();
+    setState((prev) => ({
+      ...prev,
+      lastRecitationVerseId: vId,
+      lastRecitationTimeMs: Math.max(0, Math.round(ms)),
+      lastRecitationUpdatedAt: Date.now(),
+    }));
+  }, []);
+
+  // Lazy-load Simplified + Traditional annotations & recitation cues
   useEffect(() => {
     import('./data/verses.rich.json').then((mod) => {
-      setRichMap((mod.default || mod) as Record<string, VerseRich>);
+      setRichMapSimp((mod.default || mod) as Record<string, VerseRich>);
+    });
+    import('./data/verses.rich.trad.json').then((mod) => {
+      setRichMapTrad((mod.default || mod) as Record<string, VerseRich>);
     });
     loadRecitationManifest().then((m) => {
       if (m) setManifest(m);
@@ -106,13 +145,72 @@ export function App() {
     }
   }, [state.recitationRate]);
 
-  // Initialize hidden <audio> element once manifest loads
+  // Helper: trigger gentle sleep stop
+  const stopForSleepTimer = useCallback(
+    (vId: number, ms: number) => {
+      const audio = audioRef.current;
+      if (audio) {
+        audio.pause();
+        audio.volume = 1;
+      }
+      setSleepTimer({ kind: 'off' });
+      setSleepRemainingLabel(null);
+      persistResumeNow(vId, ms);
+      showToast(
+        scriptModeRef.current === 'trad'
+          ? `定時已到，已儲存至第 ${vId} 句，祝好夢`
+          : `定时已到，已保存至第 ${vId} 句，祝好梦`
+      );
+    },
+    [persistResumeNow, showToast]
+  );
+
+  // Absolute-timestamp sleep timer checker + 8-second fade-out
+  useEffect(() => {
+    if (sleepTimer.kind === 'off' || sleepTimer.kind === 'verse' || sleepTimer.kind === 'chapter') {
+      return;
+    }
+    const id = window.setInterval(() => {
+      const rem = sleepTimer.endAt - Date.now();
+      const audio = audioRef.current;
+      if (rem <= 0) {
+        const curMs = audio ? audio.currentTime * 1000 : recTimeMs;
+        stopForSleepTimer(lastCueVerseRef.current, curMs);
+        return;
+      }
+      if (audio && !audio.paused && rem <= FADE_OUT_MS) {
+        audio.volume = Math.max(0.02, rem / FADE_OUT_MS);
+      } else if (audio) {
+        audio.volume = 1;
+      }
+      setSleepRemainingLabel(formatTimeMs(rem));
+    }, 500);
+    return () => {
+      window.clearInterval(id);
+      if (audioRef.current) audioRef.current.volume = 1;
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [sleepTimer, stopForSleepTimer]);
+
+  // Initialize shared <audio> element once manifest loads & restore exact cross-day breakpoint
   useEffect(() => {
     if (!manifest) return;
     const audio = new Audio(manifest.audioUrl);
     audio.preload = 'metadata';
     audio.playbackRate = state.recitationRate;
     audioRef.current = audio;
+
+    const initialResumeMs = state.lastRecitationTimeMs || 0;
+    const seekToSaved = () => {
+      if (initialResumeMs > 0 && initialResumeMs < (audio.duration * 1000 - 1000 || manifest.totalDurationMs)) {
+        try {
+          audio.currentTime = initialResumeMs / 1000;
+        } catch {
+          // ignore if media not yet seekable
+        }
+      }
+    };
+    audio.addEventListener('loadedmetadata', seekToSaved, { once: true });
 
     let rafId = 0;
     const syncFrame = () => {
@@ -121,17 +219,29 @@ export function App() {
         setRecTimeMs(ms);
         const hit = findCueByTime(manifest.cues, ms);
         if (hit) {
+          const prevV = lastCueVerseRef.current;
+
+          // Check end-of-verse / end-of-chapter sleep triggers
+          const curTimer = sleepTimerRef.current;
+          if (curTimer.kind === 'verse' && hit.verseId > curTimer.targetVerseId) {
+            stopForSleepTimer(hit.verseId, hit.cue.startMs);
+            return;
+          }
+          if (curTimer.kind === 'chapter') {
+            const curChapter = VERSES[hit.verseId - 1]?.chapterId;
+            if (curChapter && curChapter > curTimer.targetChapterId) {
+              stopForSleepTimer(hit.verseId, hit.cue.startMs);
+              return;
+            }
+          }
+
           // Optional follow-read pause when advancing to a new verse
-          if (
-            followReadRef.current &&
-            hit.verseId !== lastCueVerseRef.current &&
-            hit.verseId > lastCueVerseRef.current &&
-            !audio.paused
-          ) {
+          if (followReadRef.current && hit.verseId !== prevV && hit.verseId > prevV) {
             const targetStart = hit.cue.startMs;
             lastCueVerseRef.current = hit.verseId;
             audio.pause();
             setRecPausedForRepeat(true);
+            persistResumeNow(hit.verseId, targetStart);
             followPauseTimerRef.current = window.setTimeout(() => {
               setRecPausedForRepeat(false);
               audio.currentTime = targetStart / 1000;
@@ -141,9 +251,12 @@ export function App() {
             lastCueVerseRef.current = hit.verseId;
             setRecVerseId(hit.verseId);
             setRecCharPos(hit.charPos);
-            // Auto-flip active verse in Study view during full recitation
             if (tabRef.current === 'study') {
               setVerseId(hit.verseId);
+            }
+            // Throttled cross-day resume persistence every 2s
+            if (Date.now() - lastPersistRef.current > 2000) {
+              persistResumeNow(hit.verseId, ms);
             }
           }
         }
@@ -159,25 +272,52 @@ export function App() {
     const onPause = () => {
       setRecPlaying(false);
       cancelAnimationFrame(rafId);
+      persistResumeNow(lastCueVerseRef.current, audio.currentTime * 1000);
     };
     const onEnded = () => {
       setRecPlaying(false);
       setRecCharPos(-1);
       cancelAnimationFrame(rafId);
+      lastCueVerseRef.current = 1;
+      setRecVerseId(1);
+      setRecTimeMs(0);
+      setState((prev) => ({
+        ...prev,
+        completedCycleCount: (prev.completedCycleCount || 0) + 1,
+        lastRecitationVerseId: 1,
+        lastRecitationTimeMs: 0,
+        lastRecitationUpdatedAt: Date.now(),
+      }));
+      showToast(
+        scriptModeRef.current === 'trad'
+          ? '恭賀！已完成一遍全篇通讀'
+          : '恭喜！已完成一遍全篇通读'
+      );
+    };
+
+    const flushOnHide = () => {
+      if (!audio) return;
+      persistResumeNow(lastCueVerseRef.current, audio.currentTime * 1000);
+    };
+    const onVisChange = () => {
+      if (document.visibilityState === 'hidden') flushOnHide();
     };
 
     audio.addEventListener('play', onPlay);
     audio.addEventListener('pause', onPause);
     audio.addEventListener('ended', onEnded);
+    document.addEventListener('visibilitychange', onVisChange);
+    window.addEventListener('pagehide', flushOnHide);
 
     // Attempt autoplay if user previously opted in ("always")
     if (state.recitationPref === 'always' && !attemptedAutoPlayRef.current) {
       attemptedAutoPlayRef.current = true;
-      const startVerse = state.lastVerseId || 1;
-      const cue = manifest.cues[startVerse - 1];
-      if (cue) {
-        audio.currentTime = cue.startMs / 1000;
-        lastCueVerseRef.current = startVerse;
+      if (initialResumeMs > 0) {
+        try {
+          audio.currentTime = initialResumeMs / 1000;
+        } catch {
+          // handled by loadedmetadata
+        }
       }
       audio
         .play()
@@ -192,14 +332,18 @@ export function App() {
       audio.removeEventListener('play', onPlay);
       audio.removeEventListener('pause', onPause);
       audio.removeEventListener('ended', onEnded);
+      document.removeEventListener('visibilitychange', onVisChange);
+      window.removeEventListener('pagehide', flushOnHide);
       audioRef.current = null;
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [manifest]);
 
-  // Apply theme attribute & persist state
+  // Apply theme, HTML lang, document title & persist state
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', state.theme);
+    document.documentElement.setAttribute('lang', state.scriptMode === 'trad' ? 'zh-Hant' : 'zh-CN');
+    document.title = state.scriptMode === 'trad' ? '千字文·千機星圖 — 沉浸式互動學習' : '千字文·千机星图 — 沉浸式交互学习';
     const metaTheme = document.querySelector('meta[name="theme-color"]');
     if (metaTheme) {
       metaTheme.setAttribute('content', state.theme === 'night' ? '#0c1320' : '#f6f1e6');
@@ -214,13 +358,25 @@ export function App() {
     }
   }, [tab, verseId]);
 
+  // Global keyboard shortcut: F to enter Focus Mode
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement || e.target instanceof HTMLSelectElement) return;
+      if (e.key.toLowerCase() === 'f' && !focusOpen && !showBackup && !showSleepModal) {
+        setFocusOpen(true);
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [focusOpen, showBackup, showSleepModal]);
+
   const activeVerse = useMemo(() => VERSES[verseId - 1] || VERSES[0], [verseId]);
   const activeRich: VerseRich = richMap[String(activeVerse.id)] || {
-    translation: '正在加载详注…',
+    translation: isTrad ? '正在載入詳註…' : '正在加载详注…',
     allusion: null,
     idioms: [],
     modernUsage: '',
-    scene: '修身',
+    scene: isTrad ? '修身' : '修身',
   };
 
   const clearFollowPause = () => {
@@ -238,13 +394,20 @@ export function App() {
     lastCueVerseRef.current = id;
     setRecVerseId(id);
     setRecCharPos(0);
+    const nextMs = cue ? cue.startMs : 0;
     if (audio && cue) {
-      audio.currentTime = cue.startMs / 1000;
-      setRecTimeMs(cue.startMs);
+      audio.currentTime = nextMs / 1000;
+      setRecTimeMs(nextMs);
+      persistResumeNow(id, nextMs);
       if (autoPlay || recPlaying) {
         audio.play().catch(() => setAutoplayBlocked(true));
       }
     }
+  };
+
+  const handleResetRecitationToStart = () => {
+    jumpToRecitationVerse(1, false);
+    showToast(isTrad ? '已回到第 1 句' : '已回到第 1 句');
   };
 
   const handleRecitationPlayPause = () => {
@@ -254,6 +417,7 @@ export function App() {
     if (!audio.paused) {
       audio.pause();
     } else {
+      audio.volume = 1;
       audio
         .play()
         .then(() => setAutoplayBlocked(false))
@@ -280,6 +444,7 @@ export function App() {
       lastCueVerseRef.current = hit.verseId;
       setRecVerseId(hit.verseId);
       setRecCharPos(hit.charPos);
+      persistResumeNow(hit.verseId, ms);
     }
   };
 
@@ -316,12 +481,7 @@ export function App() {
         ...prev,
         progress: {
           ...prev.progress,
-          [id]: {
-            ...cur,
-            l1Done: true,
-            readCount: cur.readCount + 1,
-            updatedAt: Date.now(),
-          },
+          [id]: { ...cur, l1Done: true, readCount: cur.readCount + 1, updatedAt: Date.now() },
         },
       };
     });
@@ -334,12 +494,7 @@ export function App() {
         ...prev,
         progress: {
           ...prev.progress,
-          [id]: {
-            ...cur,
-            l1Done: true,
-            writtenCount: cur.writtenCount + 1,
-            updatedAt: Date.now(),
-          },
+          [id]: { ...cur, l1Done: true, writtenCount: cur.writtenCount + 1, updatedAt: Date.now() },
         },
       };
     });
@@ -351,10 +506,7 @@ export function App() {
       ...prev,
       todayReviewedDate: today,
       todayReviewedCount: prev.todayReviewedDate === today ? prev.todayReviewedCount + 1 : 1,
-      progress: {
-        ...prev.progress,
-        [id]: applySm2Review(prev.progress[id], grade),
-      },
+      progress: { ...prev.progress, [id]: applySm2Review(prev.progress[id], grade) },
     }));
   };
 
@@ -380,12 +532,7 @@ export function App() {
         userSentence: sentence,
         updatedAt: Date.now(),
       };
-      const entry = {
-        id: `${id}-${Date.now()}`,
-        verseId: id,
-        sentence,
-        createdAt: Date.now(),
-      };
+      const entry = { id: `${id}-${Date.now()}`, verseId: id, sentence, createdAt: Date.now() };
       return {
         ...prev,
         progress: { ...prev.progress, [id]: updated },
@@ -395,19 +542,41 @@ export function App() {
   };
 
   const handleDeleteNote = (noteId: string) => {
-    setState((prev) => ({
-      ...prev,
-      notebook: prev.notebook.filter((n) => n.id !== noteId),
-    }));
+    setState((prev) => ({ ...prev, notebook: prev.notebook.filter((n) => n.id !== noteId) }));
   };
 
   const handleChangeFont = (key: CalligraphyFontKey, customName?: string) => {
-    setState((prev) => ({
-      ...prev,
-      fontKey: key,
-      customFontName: customName ?? prev.customFontName,
-    }));
+    setState((prev) => ({ ...prev, fontKey: key, customFontName: customName ?? prev.customFontName }));
   };
+
+  const handleChangeRate = (r: number) => {
+    setState((prev) => ({ ...prev, recitationRate: r, recitationRateCustomized: true }));
+  };
+
+  const handleSetSleepTimer = (next: SleepTimerMode) => {
+    setSleepTimer(next);
+    if (next.kind === 'off') {
+      setSleepRemainingLabel(null);
+      if (audioRef.current) audioRef.current.volume = 1;
+    } else if (next.kind === 'countdown' || next.kind === 'time') {
+      setSleepRemainingLabel(formatTimeMs(next.endAt - Date.now()));
+    } else if (next.kind === 'verse') {
+      setSleepRemainingLabel(isTrad ? '本句末' : '本句末');
+    } else {
+      setSleepRemainingLabel(isTrad ? '本篇末' : '本篇末');
+    }
+  };
+
+  const navItems: { key: TabKey; label: string; icon: typeof Compass }[] = [
+    { key: 'map', label: t.nav.map, icon: Compass },
+    { key: 'study', label: t.nav.study, icon: BookOpen },
+    { key: 'ink', label: t.nav.ink, icon: PenTool },
+    { key: 'practice', label: t.nav.practice, icon: Layers },
+    { key: 'apply', label: t.nav.apply, icon: Stamp },
+  ];
+
+  const sleepActive = sleepTimer.kind !== 'off';
+  const curRecChapter = VERSES[recVerseId - 1]?.chapterId || 1;
 
   return (
     <div className="app-shell">
@@ -416,13 +585,13 @@ export function App() {
           <button type="button" className="brand" onClick={() => setTab('map')}>
             <span className="seal-mark" aria-hidden="true">千</span>
             <span>
-              <div className="brand-title">千字文·千机星图</div>
-              <div className="brand-sub">二百五十句 · 一千不重字</div>
+              <div className="brand-title">{t.brandTitle}</div>
+              <div className="brand-sub">{t.brandSub}</div>
             </span>
           </button>
 
-          <nav className="nav-tabs" aria-label="主导航">
-            {NAV_ITEMS.map(({ key, label, icon: Icon }) => (
+          <nav className="nav-tabs" aria-label={isTrad ? '主導覽' : '主导航'}>
+            {navItems.map(({ key, label, icon: Icon }) => (
               <button
                 key={key}
                 type="button"
@@ -445,9 +614,9 @@ export function App() {
                   scriptMode: prev.scriptMode === 'simp' ? 'trad' : 'simp',
                 }))
               }
-              title={state.scriptMode === 'simp' ? '当前简体为主，点击切换繁体原貌' : '当前繁体原貌，点击切换简体为主'}
+              title={isTrad ? '目前為繁體語境＋注音，點擊切換簡體' : '目前为简体语境＋拼音，点击切换繁体'}
             >
-              {state.scriptMode === 'simp' ? '简' : '繁'}
+              {isTrad ? '繁' : '简'}
             </button>
             <button
               type="button"
@@ -458,8 +627,7 @@ export function App() {
                   theme: prev.theme === 'paper' ? 'night' : 'paper',
                 }))
               }
-              aria-label="切换宣纸/星夜主题"
-              title={state.theme === 'paper' ? '切换到星夜模式' : '切换到宣纸模式'}
+              aria-label={isTrad ? '切換宣紙/星夜主題' : '切换宣纸/星夜主题'}
             >
               {state.theme === 'paper' ? <Moon size={15} /> : <Sun size={15} />}
             </button>
@@ -467,11 +635,10 @@ export function App() {
               type="button"
               className="icon-btn nav-label-btn"
               onClick={() => setShowBackup(true)}
-              aria-label="数据备份与关于"
-              title="数据备份、朗读偏好与关于"
+              aria-label={isTrad ? '數據備份與關於' : '数据备份与关于'}
             >
               <Database size={14} />
-              <span>数据</span>
+              <span>{t.dataBtn}</span>
             </button>
           </div>
         </div>
@@ -486,6 +653,7 @@ export function App() {
             recentVerseIds={state.recentVerseIds}
             lastVerseId={state.lastVerseId}
             scriptMode={state.scriptMode}
+            phoneticMode={state.phoneticMode}
             streakDays={state.streakDays}
             recitationPlaying={recPlaying}
             recitationPausedForRepeat={recPausedForRepeat}
@@ -493,17 +661,23 @@ export function App() {
             recitationVerseId={recVerseId}
             recitationCharPos={recCharPos}
             recitationTimeMs={recTimeMs}
-            recitationTotalMs={manifest?.totalDurationMs || 351600}
+            recitationTotalMs={manifest?.totalDurationMs || 351500}
             recitationRate={state.recitationRate}
             followReadPause={state.followReadPause}
             recitationPref={state.recitationPref}
             voiceLabel={manifest?.voiceLabel || '云扬（Neural TTS）'}
+            completedCycleCount={state.completedCycleCount}
+            sleepActive={sleepActive}
+            sleepRemainingLabel={sleepRemainingLabel}
             onRecitationPlayPause={handleRecitationPlayPause}
             onRecitationJumpVerse={(id) => jumpToRecitationVerse(id)}
+            onRecitationResetToStart={handleResetRecitationToStart}
             onRecitationSeekMs={handleSeekMs}
-            onRecitationChangeRate={(r) => setState((prev) => ({ ...prev, recitationRate: r }))}
+            onRecitationChangeRate={handleChangeRate}
             onRecitationToggleFollow={() => setState((prev) => ({ ...prev, followReadPause: !prev.followReadPause }))}
             onRecitationSetPref={(pref: RecitationAutoPref) => setState((prev) => ({ ...prev, recitationPref: pref }))}
+            onEnterFocus={() => setFocusOpen(true)}
+            onOpenSleepTimer={() => setShowSleepModal(true)}
             onSelectVerse={handleSelectVerse}
             onGoPractice={(mode = 'flash') => {
               setPracticeMode(mode);
@@ -519,6 +693,7 @@ export function App() {
             rich={activeRich}
             progress={state.progress[activeVerse.id]}
             scriptMode={state.scriptMode}
+            phoneticMode={state.phoneticMode}
             theme={state.theme}
             totalVerses={VERSES.length}
             isBookmarked={state.bookmarks.includes(activeVerse.id)}
@@ -527,9 +702,16 @@ export function App() {
             recitationCharPos={recCharPos}
             recitationRate={state.recitationRate}
             followReadPause={state.followReadPause}
+            sleepActive={sleepActive}
+            sleepRemainingLabel={sleepRemainingLabel}
             onToggleRecitationForVerse={handleToggleRecitationForVerse}
-            onChangeRecitationRate={(r) => setState((prev) => ({ ...prev, recitationRate: r }))}
+            onChangeRecitationRate={handleChangeRate}
             onToggleFollowPause={() => setState((prev) => ({ ...prev, followReadPause: !prev.followReadPause }))}
+            onOpenSleepTimer={() => setShowSleepModal(true)}
+            onEnterFocus={() => {
+              jumpToRecitationVerse(activeVerse.id, false);
+              setFocusOpen(true);
+            }}
             onChangeVerse={(id) => {
               setVerseId(id);
               setCharPos(0);
@@ -553,6 +735,7 @@ export function App() {
             verse={activeVerse}
             charPos={charPos}
             scriptMode={state.scriptMode}
+            phoneticMode={state.phoneticMode}
             theme={state.theme}
             fontKey={state.fontKey}
             customFontName={state.customFontName}
@@ -600,26 +783,78 @@ export function App() {
 
       <footer className="site-footer">
         <div className="site-footer-inner">
-          <span>《千字文·千机星图》 · 沉浸式交互学习</span>
+          <span>{t.footerTitle}</span>
           <button
             type="button"
             className="btn btn-sm btn-ghost"
             style={{ padding: '0.18rem 0.6rem', fontSize: '0.78rem' }}
             onClick={() => setShowBackup(true)}
           >
-            备份与关于
+            {t.footerAbout}
           </button>
         </div>
       </footer>
+
+      {focusOpen && (
+        <FocusOverlay
+          verses={VERSES}
+          richMap={richMap}
+          scriptMode={state.scriptMode}
+          phoneticMode={state.phoneticMode}
+          fontKey={state.fontKey}
+          hasCustomFont={Boolean(state.customFontName)}
+          layout={state.focusLayout}
+          activeVerseId={recVerseId}
+          activeCharPos={recCharPos}
+          isPlaying={recPlaying}
+          isPausedForRepeat={recPausedForRepeat}
+          currentTimeMs={recTimeMs}
+          totalDurationMs={manifest?.totalDurationMs || 351500}
+          rate={state.recitationRate}
+          sleepRemainingLabel={sleepRemainingLabel}
+          sleepActive={sleepActive}
+          onToggleLayout={(next: FocusLayout) => setState((prev) => ({ ...prev, focusLayout: next }))}
+          onPlayPause={handleRecitationPlayPause}
+          onJumpVerse={(id) => jumpToRecitationVerse(id)}
+          onChangeRate={handleChangeRate}
+          onOpenSleepTimer={() => setShowSleepModal(true)}
+          onToggleScript={() =>
+            setState((prev) => ({
+              ...prev,
+              scriptMode: prev.scriptMode === 'simp' ? 'trad' : 'simp',
+            }))
+          }
+          onClose={() => setFocusOpen(false)}
+        />
+      )}
+
+      {showSleepModal && (
+        <SleepTimerPopover
+          scriptMode={state.scriptMode}
+          timer={sleepTimer}
+          activeVerseId={recVerseId}
+          activeChapterId={curRecChapter}
+          remainingLabel={sleepRemainingLabel}
+          onSetTimer={handleSetSleepTimer}
+          onClose={() => setShowSleepModal(false)}
+        />
+      )}
 
       {showBackup && (
         <BackupModal
           state={state}
           onImport={(incoming) => setState((prev) => mergeImportedState(prev, incoming))}
           onChangeRecitationPref={(pref) => setState((prev) => ({ ...prev, recitationPref: pref }))}
+          onChangePhoneticMode={(mode: PhoneticMode) => setState((prev) => ({ ...prev, phoneticMode: mode }))}
           onReset={() => setState(defaultState())}
           onClose={() => setShowBackup(false)}
         />
+      )}
+
+      {sleepToast && (
+        <div className="sleep-toast" role="status">
+          {sleepToast}
+        </div>
       )}
     </div>
   );

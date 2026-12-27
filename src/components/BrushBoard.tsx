@@ -1,7 +1,8 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { RotateCcw, Undo2, CheckCircle2, Grid, Volume2, Upload, Eye, EyeOff } from 'lucide-react';
-import type { CalligraphyFontKey, ScriptMode, ThemeMode, VerseCore } from '../types';
+import type { CalligraphyFontKey, PhoneticMode, ScriptMode, ThemeMode, VerseCore } from '../types';
 import { FONT_PRESETS, loadCustomFontFile, resolveFontFamily } from '../lib/fonts';
+import { getVersePhonetics, resolvePhoneticKind } from '../lib/i18n';
 import { speakText } from '../lib/audio';
 
 export type BrushMode = 'trace' | 'copy' | 'recall';
@@ -10,6 +11,7 @@ interface BrushBoardProps {
   verse: VerseCore;
   charPos: number;
   scriptMode: ScriptMode;
+  phoneticMode?: PhoneticMode;
   theme: ThemeMode;
   fontKey: CalligraphyFontKey;
   customFontName?: string;
@@ -30,6 +32,7 @@ export const BrushBoard: React.FC<BrushBoardProps> = ({
   verse,
   charPos,
   scriptMode,
+  phoneticMode = 'auto',
   theme,
   fontKey,
   customFontName,
@@ -54,7 +57,9 @@ export const BrushBoard: React.FC<BrushBoardProps> = ({
 
   const activeText = scriptMode === 'trad' ? verse.trad : verse.text;
   const activeChar = [...activeText][charPos] || [...activeText][0];
-  const activePinyin = verse.pinyin[charPos] || verse.pinyin[0];
+  const phonArr = getVersePhonetics(verse, scriptMode, phoneticMode);
+  const activePinyin = phonArr ? phonArr[charPos] || phonArr[0] : '';
+  const isZhuyin = resolvePhoneticKind(scriptMode, phoneticMode) === 'zhuyin';
   const otherGlyph = scriptMode === 'trad' ? [...verse.text][charPos] : [...verse.trad][charPos];
   const fontFamily = resolveFontFamily(fontKey, hasCustomLoaded);
   const activePreset = FONT_PRESETS.find((f) => f.key === fontKey);
@@ -324,7 +329,7 @@ export const BrushBoard: React.FC<BrushBoardProps> = ({
             >
               {showRefGlyph ? activeChar : '？'}
             </div>
-            <div className="muted" style={{ fontSize: '0.92rem' }}>{activePinyin}</div>
+            <div className={`muted ${isZhuyin ? 'zhuyin' : ''}`} style={{ fontSize: '0.92rem' }}>{activePinyin}</div>
           </div>
           <button
             type="button"

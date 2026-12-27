@@ -1,4 +1,4 @@
-const CACHE = 'qzw-star-v2';
+const CACHE = 'qzw-star-v3';
 const SHELL = [
   '/',
   '/index.html',

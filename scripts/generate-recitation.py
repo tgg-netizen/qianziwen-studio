@@ -1,6 +1,5 @@
 import asyncio
 import json
-import os
 from pathlib import Path
 import edge_tts
 
@@ -13,36 +12,35 @@ OUT_CUES = OUT_DIR / "recitation.cues.json"
 VOICE = "zh-CN-YunyangNeural"
 RATE = "-14%"
 
-# Classical polyphone homophone overrides for TTS pronunciation ONLY
-# Display subtitles always use canonical text from verses.core.json!
-TTS_OVERRIDES = {
-    4: "辰秀列张",
-    16: "菜仲芥姜",
-    27: "坐巢问道",
-    32: "帅宾归王",
-    37: "盖此身珐",
-    48: "器欲难粮",
-    51: "景形维贤",
-    66: "夙兴温庆",
-    81: "月殊贵贱",
-    91: "交友投份",
-    103: "督邑华夏",
-    126: "家己千兵",
-    134: "佐时啊衡",
-    140: "月感武丁",
-    143: "晋楚耕霸",
-    149: "起翦坡牧",
-    156: "善主云亭",
-    167: "俶宰南亩",
-    173: "庶鸡中庸",
-    179: "醒躬讥诫",
-    185: "索居闲楚",
-    189: "欣奏垒遣",
-    191: "渠荷地历",
-    197: "游昆独运",
-    202: "主耳垣墙",
-    221: "启颡再拜",
-    241: "璇玑悬卧",
+# Keyed by exact simplified verse text (immune to index drift!)
+TTS_BY_TEXT = {
+    "辰宿列张": "辰秀列张",
+    "菜重芥姜": "菜仲芥姜",
+    "坐朝问道": "坐巢问道",
+    "率宾归王": "帅宾归王",
+    "盖此身发": "盖此身珐",
+    "器欲难量": "器欲难粮",
+    "景行维贤": "景形维贤",
+    "夙兴温凊": "夙兴温庆",
+    "乐殊贵贱": "月殊贵贱",
+    "交友投分": "交友投份",
+    "都邑华夏": "督邑华夏",
+    "家给千兵": "家己千兵",
+    "佐时阿衡": "佐时啊衡",
+    "说感武丁": "月感武丁",
+    "晋楚更霸": "晋楚耕霸",
+    "起翦颇牧": "起翦坡牧",
+    "禅主云亭": "善主云亭",
+    "俶载南亩": "俶宰南亩",
+    "庶几中庸": "庶鸡中庸",
+    "省躬讥诫": "醒躬讥诫",
+    "索居闲处": "索居闲楚",
+    "欣奏累遣": "欣奏垒遣",
+    "渠荷的历": "渠荷地历",
+    "游鹍独运": "游昆独运",
+    "属耳垣墙": "主耳垣墙",
+    "稽颡再拜": "启颡再拜",
+    "璇玑悬斡": "璇玑悬卧",
 }
 
 def build_speak_text(verses):
@@ -50,9 +48,9 @@ def build_speak_text(verses):
     for i in range(0, len(verses), 2):
         v1 = verses[i]
         v2 = verses[i + 1] if i + 1 < len(verses) else None
-        t1 = TTS_OVERRIDES.get(v1["id"], v1["text"])
+        t1 = TTS_BY_TEXT.get(v1["text"], v1["text"])
         if v2:
-            t2 = TTS_OVERRIDES.get(v2["id"], v2["text"])
+            t2 = TTS_BY_TEXT.get(v2["text"], v2["text"])
             parts.append(f"{t1}，{t2}。")
         else:
             parts.append(f"{t1}。")
@@ -64,35 +62,20 @@ async def main():
     speak_text = build_speak_text(verses)
     print(f"Synthesizing {len(verses)} verses ({len(speak_text)} chars) with {VOICE} @ {RATE}...")
 
-    # Use WordBoundary to get exact sub-word timestamps
-    communicate = edge_tts.Communicate(
-        speak_text,
-        VOICE,
-        rate=RATE,
-        boundary="WordBoundary",
-    )
-
+    communicate = edge_tts.Communicate(speak_text, VOICE, rate=RATE, boundary="WordBoundary")
     audio_bytes = bytearray()
     word_events = []
 
     async for chunk in communicate.stream():
-        ctype = chunk["type"]
-        if ctype == "audio":
+        if chunk["type"] == "audio":
             audio_bytes.extend(chunk["data"])
-        elif ctype == "WordBoundary":
-            # offset & duration are in 100-nanosecond ticks -> convert to ms
+        elif chunk["type"] == "WordBoundary":
             start_ms = round(chunk["offset"] / 10000)
             dur_ms = round(chunk["duration"] / 10000)
-            word_events.append({
-                "text": chunk["text"],
-                "startMs": start_ms,
-                "endMs": start_ms + dur_ms,
-            })
+            word_events.append({"text": chunk["text"], "startMs": start_ms, "endMs": start_ms + dur_ms})
 
     OUT_MP3.write_bytes(audio_bytes)
-    print(f"Wrote MP3: {OUT_MP3} ({len(audio_bytes) / 1024:.1f} KB), word events: {len(word_events)}")
 
-    # Expand word_events into a flat list of 1,000 char timings (proportional within each word token)
     char_timings = []
     for ev in word_events:
         tok = "".join(ch for ch in ev["text"] if ch.strip() and ch not in "，。、；：！？「」『』（）")
@@ -101,30 +84,23 @@ async def main():
         n = len(tok)
         span = max(1, ev["endMs"] - ev["startMs"])
         for j, ch in enumerate(tok):
-            cs = round(ev["startMs"] + (span * j) / n)
-            ce = round(ev["startMs"] + (span * (j + 1)) / n)
-            char_timings.append({"ch": ch, "startMs": cs, "endMs": ce})
+            char_timings.append({
+                "ch": ch,
+                "startMs": round(ev["startMs"] + (span * j) / n),
+                "endMs": round(ev["startMs"] + (span * (j + 1)) / n),
+            })
 
-    print(f"Expanded char timings: {len(char_timings)} (expected {len(verses) * 4})")
     if len(char_timings) != len(verses) * 4:
         raise RuntimeError(f"Timing char count mismatch: {len(char_timings)} vs {len(verses) * 4}")
 
     cues = []
     for idx, v in enumerate(verses):
-        slice_4 = char_timings[idx * 4 : idx * 4 + 4]
-        chars = [
-            {
-                "pos": j,
-                "startMs": slice_4[j]["startMs"],
-                "endMs": slice_4[j]["endMs"],
-            }
-            for j in range(4)
-        ]
+        s4 = char_timings[idx * 4 : idx * 4 + 4]
         cues.append({
             "id": v["id"],
-            "startMs": slice_4[0]["startMs"],
-            "endMs": slice_4[3]["endMs"],
-            "chars": chars,
+            "startMs": s4[0]["startMs"],
+            "endMs": s4[3]["endMs"],
+            "chars": [{"pos": j, "startMs": s4[j]["startMs"], "endMs": s4[j]["endMs"]} for j in range(4)],
         })
 
     payload = {
@@ -133,11 +109,11 @@ async def main():
         "rate": RATE,
         "audioUrl": "/audio/qianziwen-full.mp3",
         "totalDurationMs": cues[-1]["endMs"] + 600,
-        "polyphoneOverridesCount": len(TTS_OVERRIDES),
+        "polyphoneOverridesCount": len(TTS_BY_TEXT),
         "cues": cues,
     }
     OUT_CUES.write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
-    print(f"Wrote cues: {OUT_CUES} ({OUT_CUES.stat().st_size / 1024:.1f} KB), total duration: {payload['totalDurationMs']/1000:.1f}s")
+    print(f"Wrote MP3 ({len(audio_bytes)/1024:.1f} KB) and cues ({OUT_CUES.stat().st_size/1024:.1f} KB), duration={payload['totalDurationMs']/1000:.1f}s")
 
 if __name__ == "__main__":
     asyncio.run(main())

@@ -14,22 +14,29 @@ export function todayStr(): string {
 export function defaultState(): AppState {
   const today = todayStr();
   return {
-    version: 2,
+    version: 3,
     theme: 'paper',
     scriptMode: 'simp',
+    phoneticMode: 'auto',
     fontKey: 'kai',
+    focusLayout: 'scroll', // Default per user choice: 卷轴连读
     progress: {},
     notebook: [],
     bookmarks: [],
     recentVerseIds: [],
     lastVerseId: 1,
+    lastRecitationVerseId: 1,
+    lastRecitationTimeMs: 0,
+    lastRecitationUpdatedAt: 0,
+    completedCycleCount: 0,
     streakDays: 1,
     lastStudyDate: today,
     todayReviewedDate: today,
     todayReviewedCount: 0,
     placementDone: false,
     recitationPref: 'ask',
-    recitationRate: 1.0,
+    recitationRate: 0.9, // Default speed 0.9x per user request
+    recitationRateCustomized: false,
     followReadPause: false,
   };
 }
@@ -41,23 +48,50 @@ export function loadState(): AppState {
     const parsed = JSON.parse(raw) as Partial<AppState>;
     const def = defaultState();
     const today = todayStr();
+    const prevVersion = parsed.version || 1;
+    // Upgrade legacy 1.0 default to new 0.9x default unless user explicitly customized
+    const rate =
+      prevVersion < 3 && !parsed.recitationRateCustomized && (parsed.recitationRate === 1 || parsed.recitationRate === undefined)
+        ? 0.9
+        : typeof parsed.recitationRate === 'number'
+          ? parsed.recitationRate
+          : 0.9;
+
+    const lastV =
+      typeof parsed.lastVerseId === 'number' && parsed.lastVerseId >= 1 && parsed.lastVerseId <= 250
+        ? parsed.lastVerseId
+        : 1;
+    const lastRecV =
+      typeof parsed.lastRecitationVerseId === 'number' &&
+      parsed.lastRecitationVerseId >= 1 &&
+      parsed.lastRecitationVerseId <= 250
+        ? parsed.lastRecitationVerseId
+        : lastV;
+
     return {
       ...def,
       ...parsed,
-      // Force safe default font if custom font isn't loaded yet in this session
+      version: 3,
       fontKey: parsed.fontKey === 'custom' ? 'kai' : parsed.fontKey || 'kai',
+      phoneticMode: parsed.phoneticMode || 'auto',
+      focusLayout: parsed.focusLayout === 'single' ? 'single' : 'scroll',
       progress: parsed.progress && typeof parsed.progress === 'object' ? parsed.progress : {},
       notebook: Array.isArray(parsed.notebook) ? parsed.notebook : [],
       bookmarks: Array.isArray(parsed.bookmarks) ? parsed.bookmarks : [],
       recentVerseIds: Array.isArray(parsed.recentVerseIds) ? parsed.recentVerseIds : [],
-      lastVerseId:
-        typeof parsed.lastVerseId === 'number' && parsed.lastVerseId >= 1 && parsed.lastVerseId <= 250
-          ? parsed.lastVerseId
-          : 1,
-      todayReviewedDate: parsed.todayReviewedDate === today ? today : today,
+      lastVerseId: lastV,
+      lastRecitationVerseId: lastRecV,
+      lastRecitationTimeMs:
+        typeof parsed.lastRecitationTimeMs === 'number' && parsed.lastRecitationTimeMs >= 0
+          ? parsed.lastRecitationTimeMs
+          : 0,
+      lastRecitationUpdatedAt: parsed.lastRecitationUpdatedAt || 0,
+      completedCycleCount: parsed.completedCycleCount || 0,
+      todayReviewedDate: today,
       todayReviewedCount: parsed.todayReviewedDate === today ? parsed.todayReviewedCount || 0 : 0,
       recitationPref: parsed.recitationPref || 'ask',
-      recitationRate: typeof parsed.recitationRate === 'number' ? parsed.recitationRate : 1.0,
+      recitationRate: rate,
+      recitationRateCustomized: Boolean(parsed.recitationRateCustomized),
       followReadPause: Boolean(parsed.followReadPause),
     };
   } catch {
@@ -112,11 +146,17 @@ export function mergeImportedState(current: AppState, incoming: Partial<AppState
     new Set([...(current.bookmarks || []), ...(Array.isArray(incoming.bookmarks) ? incoming.bookmarks : [])])
   ).filter((n) => Number.isInteger(n) && n >= 1 && n <= 250);
 
+  const keepIncomingRec = (incoming.lastRecitationUpdatedAt || 0) > (current.lastRecitationUpdatedAt || 0);
+
   return {
     ...current,
     progress: mergedProgress,
     notebook: mergedNotebook,
     bookmarks,
+    lastRecitationVerseId: keepIncomingRec ? incoming.lastRecitationVerseId || current.lastRecitationVerseId : current.lastRecitationVerseId,
+    lastRecitationTimeMs: keepIncomingRec ? incoming.lastRecitationTimeMs || 0 : current.lastRecitationTimeMs,
+    lastRecitationUpdatedAt: Math.max(current.lastRecitationUpdatedAt, incoming.lastRecitationUpdatedAt || 0),
+    completedCycleCount: Math.max(current.completedCycleCount, incoming.completedCycleCount || 0),
     streakDays: Math.max(current.streakDays, incoming.streakDays || 1),
     placementDone: current.placementDone || Boolean(incoming.placementDone),
   };

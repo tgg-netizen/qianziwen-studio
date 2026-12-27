@@ -4,10 +4,12 @@ import path from 'node:path';
 const dataDir = path.resolve('src/data');
 const corePath = path.join(dataDir, 'verses.core.json');
 const richPath = path.join(dataDir, 'verses.rich.json');
+const richTradPath = path.join(dataDir, 'verses.rich.trad.json');
 const metaPath = path.join(dataDir, 'characters.meta.json');
 
 const core = JSON.parse(fs.readFileSync(corePath, 'utf8'));
 const rich = JSON.parse(fs.readFileSync(richPath, 'utf8'));
+const richTrad = JSON.parse(fs.readFileSync(richTradPath, 'utf8'));
 const meta = JSON.parse(fs.readFileSync(metaPath, 'utf8'));
 
 const errors = [];
@@ -19,12 +21,19 @@ if (meta.length !== 1000) errors.push(`Expected 1000 char entries, got ${meta.le
 // 2. Canonical Traditional 1000-character uniqueness (ZERO duplicates allowed!)
 const tradSeen = new Map();
 const simpSeen = new Map();
+const ZHUYIN_RE = /^[˙ㄅ-ㄩ]+[ˊˇˋ]?$/;
 
 for (const v of core) {
   if ([...v.text].length !== 4) errors.push(`Verse ${v.id} simplified != 4 chars: ${v.text}`);
   if ([...v.trad].length !== 4) errors.push(`Verse ${v.id} traditional != 4 chars: ${v.trad}`);
   if (!Array.isArray(v.pinyin) || v.pinyin.length !== 4 || v.pinyin.some((s) => !s || !/[a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/i.test(s))) {
     errors.push(`Verse ${v.id} has invalid pinyin: ${JSON.stringify(v.pinyin)}`);
+  }
+  if (!Array.isArray(v.zhuyin) || v.zhuyin.length !== 4 || v.zhuyin.some((s) => !ZHUYIN_RE.test(s))) {
+    errors.push(`Verse ${v.id} has invalid zhuyin: ${JSON.stringify(v.zhuyin)}`);
+  }
+  if (!v.chapterTrad || !v.sectionTrad || !v.rhymeGroupTrad) {
+    errors.push(`Verse ${v.id} missing Traditional chapter/section/rhyme metadata`);
   }
   [...v.trad].forEach((c, i) => {
     if (tradSeen.has(c)) {
@@ -38,10 +47,14 @@ for (const v of core) {
     simpSeen.get(c).push({ verseId: v.id, trad: [...v.trad][i] });
   });
 
-  // 3. Rich data schema check
+  // 3. Rich data schema check (both Simplified and Traditional)
   const r = rich[String(v.id)];
+  const rt = richTrad[String(v.id)];
   if (!r || typeof r.translation !== 'string' || r.translation.length < 4) {
     errors.push(`Verse ${v.id} missing rich translation`);
+  }
+  if (!rt || typeof rt.translation !== 'string' || rt.translation.length < 4) {
+    errors.push(`Verse ${v.id} missing Traditional rich translation`);
   }
 }
 
@@ -65,8 +78,9 @@ for (const key of Object.keys(rich)) {
 
 // 6. Verify file size budgets
 const budgets = [
-  ['verses.core.json', corePath, 220 * 1024],
+  ['verses.core.json', corePath, 300 * 1024],
   ['verses.rich.json', richPath, 250 * 1024],
+  ['verses.rich.trad.json', richTradPath, 250 * 1024],
   ['characters.meta.json', metaPath, 180 * 1024],
 ];
 for (const [name, p, maxBytes] of budgets) {
@@ -84,7 +98,8 @@ if (errors.length > 0) {
 console.log('✅ Qianziwen text verification PASSED');
 console.log(`   - Verses: ${core.length}`);
 console.log(`   - Unique Traditional characters: ${tradSeen.size} / 1000 (0 duplicates)`);
+console.log(`   - Zhuyin bopomofo: ${core.length * 4} syllables verified`);
 console.log(`   - Simplified-merged characters (${simpDups.length}): ${simpDups.join('、')}`);
 console.log(
-  `   - Sizes: core=${(fs.statSync(corePath).size / 1024).toFixed(1)}KB, rich=${(fs.statSync(richPath).size / 1024).toFixed(1)}KB, meta=${(fs.statSync(metaPath).size / 1024).toFixed(1)}KB`
+  `   - Sizes: core=${(fs.statSync(corePath).size / 1024).toFixed(1)}KB, rich=${(fs.statSync(richPath).size / 1024).toFixed(1)}KB, richTrad=${(fs.statSync(richTradPath).size / 1024).toFixed(1)}KB`
 );
