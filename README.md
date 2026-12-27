@@ -40,3 +40,11 @@ npm run build      # 校验 + TypeScript 检查 + Vite 生产构建
 - `devs.li`（DigitalOcean DNS）：将 `8848` 的 `CNAME` 记录由占位符 `username.github.io` 修改为 `tgg-netizen.github.io`
 
 > 若希望每次推送 `main` 时自动同步推送 `qianziwen-mirror` 仓库，可在 `qianziwen-studio` 仓库 Secrets 中添加具备 `qianziwen-mirror` 写入权限的 Fine-grained PAT：`MIRROR_DEPLOY_TOKEN`。
+
+## 通用复用与软件需求说明书
+
+本项目已完成架构抽象，可复用为任意中国古典经典的交互学习引擎（《三字经》《诗经》《论语》《警世通言》／《醒世恒言》等）：
+
+- 完整软件需求说明书：[docs/SRS.md](docs/SRS.md)
+- 《千字文》参考配置包：[classics/qianziwen.manifest.json](classics/qianziwen.manifest.json)
+- 新增经典 5 步手册：[classics/README.md](classics/README.md)
