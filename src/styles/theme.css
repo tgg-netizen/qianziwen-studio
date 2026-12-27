@@ -1,7 +1,29 @@
+@font-face {
+  font-family: 'LXGWWenKaiQZW';
+  src: url('/fonts/lxgw-wenkai-qzw.woff2') format('woff2');
+  font-display: swap;
+  font-weight: 400 700;
+}
+
+@font-face {
+  font-family: 'MaShanZhengQZW';
+  src: url('/fonts/mashanzheng-qzw.woff2') format('woff2');
+  font-display: swap;
+  font-weight: 400 700;
+}
+
+@font-face {
+  font-family: 'ZCOOLXiaoWeiQZW';
+  src: url('/fonts/zcool-xiaowei-qzw.woff2') format('woff2');
+  font-display: swap;
+  font-weight: 400 700;
+}
+
 :root {
   --font-serif: 'Noto Serif SC', 'Songti SC', 'STSong', 'Source Han Serif SC', Georgia, serif;
   --font-sans: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
-  --font-brush: 'Ma Shan Zheng', 'KaiTi', 'STKaiti', 'Noto Serif SC', serif;
+  --font-kai: 'LXGWWenKaiQZW', 'KaiTi', 'STKaiti', 'Kaiti SC', serif;
+  --font-brush: 'MaShanZhengQZW', 'LXGWWenKaiQZW', 'KaiTi', serif;
 
   /* Xuan Paper (Light - default) */
   --bg: #f6f1e6;
@@ -949,4 +971,363 @@ a {
   .quiz-options {
     grid-template-columns: 1fr;
   }
+}
+
+/* === V2 Enhancements: Companion Recitation, Compact Player Bar, Accordions, Font Switcher === */
+
+.font-kai {
+  font-family: var(--font-kai);
+}
+
+/* Home companion recitation card */
+.companion-card {
+  position: relative;
+  background: var(--surface-elev);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.4rem;
+  margin-bottom: 1.25rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.companion-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.7rem;
+}
+
+.companion-stage {
+  text-align: center;
+  padding: 0.65rem 0.5rem 0.75rem;
+}
+
+.companion-pinyin {
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+  letter-spacing: 0.16em;
+  margin-bottom: 0.25rem;
+}
+
+.companion-verse {
+  font-family: var(--font-kai);
+  font-size: clamp(1.9rem, 4.6vw, 2.75rem);
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  line-height: 1.28;
+  display: inline-flex;
+  justify-content: center;
+  gap: 0.12em;
+}
+
+.companion-char {
+  display: inline-block;
+  padding: 0 0.08em;
+  border-radius: 8px;
+  transition: color 0.14s ease, background-color 0.14s ease, transform 0.14s ease;
+}
+
+.companion-char.lit {
+  color: var(--seal);
+  background: var(--seal-soft);
+  transform: translateY(-2px);
+}
+
+.companion-next {
+  font-family: var(--font-kai);
+  font-size: 1.02rem;
+  color: var(--ink-muted);
+  opacity: 0.72;
+  letter-spacing: 0.18em;
+  margin-top: 0.45rem;
+}
+
+.companion-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.85rem;
+}
+
+.companion-progress {
+  width: 100%;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--star-dim);
+  overflow: hidden;
+  cursor: pointer;
+  margin-top: 0.7rem;
+}
+
+.companion-progress-fill {
+  height: 100%;
+  background: var(--seal);
+  transition: width 0.15s linear;
+}
+
+.companion-prompt-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-md);
+  background: var(--seal-soft);
+  border: 1px solid color-mix(in srgb, var(--seal) 28%, transparent);
+  margin-top: 0.75rem;
+  font-size: 0.88rem;
+}
+
+/* Quick Access Strip (Continue Last / Recent / Bookmarks) */
+.quick-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.quick-box {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 0.85rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.quick-box-title {
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.quick-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+/* Collapsible Chapter Accordion */
+.chapter-toggle {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--line);
+  padding: 0.65rem 0.2rem;
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  text-align: left;
+  color: var(--ink);
+}
+
+.chapter-toggle:hover {
+  color: var(--seal);
+}
+
+.chapter-toggle h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.18rem;
+  letter-spacing: 0.1em;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+/* Compact Single-row Player Bar (Study View) */
+.player-dock {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.55rem 0.75rem;
+  border-radius: 12px;
+  border: 1px solid var(--line-strong);
+  background: var(--bg);
+  overflow-x: auto;
+  scrollbar-width: none;
+  margin-top: 0.9rem;
+}
+
+.player-dock::-webkit-scrollbar {
+  display: none;
+}
+
+.player-more-panel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.65rem 0.85rem;
+  margin-top: 0.55rem;
+  border-radius: 10px;
+  border: 1px dashed var(--line-strong);
+  background: var(--surface);
+  font-size: 0.82rem;
+}
+
+/* Brush Board Non-wrapping Header & Font Switcher */
+.brush-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin-bottom: 0.85rem;
+  text-align: left;
+}
+
+.brush-title-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.brush-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  align-items: center;
+}
+
+.font-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.35rem;
+  margin-bottom: 0.65rem;
+}
+
+.font-btn {
+  padding: 0.42rem 0.2rem;
+  border-radius: 8px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  font-size: 0.88rem;
+  text-align: center;
+  white-space: nowrap;
+  transition: all 0.16s ease;
+}
+
+.font-btn.active {
+  background: var(--seal);
+  border-color: var(--seal);
+  color: #fbf5ea;
+  font-weight: 600;
+}
+
+/* Improved disabled button legibility in Night Mode */
+.btn:disabled {
+  opacity: 0.6;
+  background: var(--bg-deep);
+  border-color: var(--line);
+  color: var(--ink-muted);
+}
+
+.btn-primary:disabled,
+.btn-jade:disabled {
+  background: var(--bg-deep);
+  border-color: var(--line);
+  color: var(--ink-muted);
+}
+
+/* Karaoke char highlight inside StudyView */
+.char-cell.karaoke-lit {
+  border-color: var(--seal);
+  background: var(--seal-soft);
+  transform: translateY(-2px);
+}
+
+/* Floating Back-to-top Button */
+.back-to-top {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.35rem;
+  z-index: 35;
+  height: 40px;
+  padding: 0 0.85rem;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  background: color-mix(in srgb, var(--surface-elev) 92%, transparent);
+  backdrop-filter: blur(8px);
+  color: var(--ink);
+  box-shadow: var(--shadow-md);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.82rem;
+}
+
+.back-to-top:hover {
+  border-color: var(--seal);
+  color: var(--seal);
+}
+
+/* Hide desktop keyboard hints on small/touch screens */
+@media (max-width: 720px), (hover: none) and (pointer: coarse) {
+  .desktop-hint {
+    display: none !important;
+  }
+}
+
+@media (max-width: 520px) {
+  .font-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.modal-tabs {
+  display: flex;
+  gap: 0.4rem;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 0.65rem;
+  margin-bottom: 1rem;
+}
+
+.nav-label-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0 0.65rem;
+  font-size: 0.82rem;
+  white-space: nowrap;
+}
+
+.recitation-status-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.85rem;
+  font-size: 0.84rem;
+}
+
+/* Ensure BrushBoard canvas uses selected font cleanly */
+.brush-ref-char {
+  font-size: 3.1rem;
+  line-height: 1.05;
+  text-align: center;
+  padding: 0.5rem 0;
+}
+
+.ink-canvas-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.65rem;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
 }

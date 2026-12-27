@@ -11,6 +11,7 @@ interface PracticeViewProps {
   richMap: Record<string, VerseRich>;
   progress: Record<number, VerseProgress>;
   scriptMode: ScriptMode;
+  todayReviewedCount: number;
   initialMode?: PracticeMode;
   onGrade: (verseId: number, grade: ReviewGrade) => void;
   onPlacementDone: (knownIds: number[]) => void;
@@ -24,6 +25,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
   richMap,
   progress,
   scriptMode,
+  todayReviewedCount,
   initialMode = 'flash',
   onGrade,
   onPlacementDone,
@@ -36,12 +38,16 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
   const [cursor, setCursor] = useState(0);
   const [feihuaKey, setFeihuaKey] = useState('天');
 
-  // Quiz state (listen & placement)
   const [quizSeed, setQuizSeed] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
   const [placementIdx, setPlacementIdx] = useState(0);
   const [placementKnown, setPlacementKnown] = useState<number[]>([]);
   const [placementFinished, setPlacementFinished] = useState(false);
+
+  const dueCount = useMemo(
+    () => verses.filter((v) => isDueForReview(progress[v.id])).length,
+    [verses, progress]
+  );
 
   const queue = useMemo(() => {
     const due = verses.filter((v) => isDueForReview(progress[v.id]));
@@ -54,13 +60,11 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
   const activeText = scriptMode === 'trad' ? activeVerse.trad : activeVerse.text;
   const activeRich = richMap[String(activeVerse.id)];
 
-  // Placement sample: 10 evenly spaced verses
   const placementSample = useMemo(
     () => [1, 15, 37, 59, 81, 105, 139, 165, 197, 239].map((id) => verses[id - 1]).filter(Boolean),
     [verses]
   );
 
-  // Listen quiz options
   const listenQuiz = useMemo(() => {
     const targetIdx = (quizSeed * 17 + 7) % Math.min(80, verses.length);
     const target = verses[targetIdx];
@@ -69,7 +73,6 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
     return { target, options };
   }, [verses, quizSeed]);
 
-  // Feihua matching verses
   const feihuaMatches = useMemo(
     () => verses.filter((v) => v.text.includes(feihuaKey) || v.trad.includes(feihuaKey)),
     [verses, feihuaKey]
@@ -81,7 +84,6 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
     setCursor((c) => (c + 1) % queue.length);
   };
 
-  // Keyboard shortcuts for flashcards
   useEffect(() => {
     if (mode !== 'flash') return;
     const onKey = (e: KeyboardEvent) => {
@@ -134,11 +136,12 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
       {/* 1. SM-2 Flashcard */}
       {mode === 'flash' && (
         <div>
-          <div style={{ textAlign: 'center', marginBottom: '0.85rem' }}>
-            <span className="chip">
-              第 {activeVerse.id} 句 · {activeVerse.chapter} · 快捷键：Space 翻面，1–4 评分
-            </span>
+          <div className="recitation-status-bar">
+            <span className="chip chip-gold">今日待复习 {dueCount} 句</span>
+            <span className="chip chip-jade">今日已完成 {todayReviewedCount} 句</span>
+            <span className="chip desktop-hint">快捷键：Space 翻面，1–4 评分</span>
           </div>
+
           <div
             className="flashcard"
             role="button"
@@ -147,16 +150,16 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
             onKeyDown={(e) => e.key === 'Enter' && setFlipped((f) => !f)}
           >
             <div className="muted" style={{ fontSize: '0.85rem' }}>
-              {flipped ? activeVerse.pinyin.join('  ') : '先默想释义与下一句，点击或按 Space 翻面'}
+              {flipped ? activeVerse.pinyin.join('  ') : `第 ${activeVerse.id} 句 · ${activeVerse.chapter}`}
             </div>
-            <div className="flashcard-verse">{activeText}</div>
+            <div className="flashcard-verse font-kai">{activeText}</div>
             {flipped ? (
               <div>
                 <p className="serif" style={{ fontSize: '1.08rem', margin: '0.2rem auto 0.5rem', maxWidth: 460 }}>
                   {activeRich?.translation}
                 </p>
                 <p className="muted" style={{ fontSize: '0.84rem', margin: 0 }}>
-                  {activeVerse.rhymeGroup}辙 · 下句提示：{verses[activeVerse.id]?.text || '（终句）'}
+                  {activeVerse.rhymeGroup}辙 · 下句：{verses[activeVerse.id]?.text || '（终句）'}
                 </p>
               </div>
             ) : (
@@ -176,20 +179,34 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
             )}
           </div>
 
-          <div className="grade-row">
-            <button type="button" className="btn" disabled={!flipped} onClick={() => handleDoGrade(1)}>
-              1 · 重来
-            </button>
-            <button type="button" className="btn" disabled={!flipped} onClick={() => handleDoGrade(2)}>
-              2 · 吃力
-            </button>
-            <button type="button" className="btn btn-jade" disabled={!flipped} onClick={() => handleDoGrade(3)}>
-              3 · 熟悉
-            </button>
-            <button type="button" className="btn btn-primary" disabled={!flipped} onClick={() => handleDoGrade(4)}>
-              4 · 掌握
-            </button>
-          </div>
+          {/* Hide 4 rating buttons BEFORE flipping so they never mislead! */}
+          {!flipped ? (
+            <div style={{ maxWidth: 580, margin: '1rem auto 0', textAlign: 'center' }}>
+              <button
+                type="button"
+                className="btn btn-primary"
+                style={{ minWidth: 200 }}
+                onClick={() => setFlipped(true)}
+              >
+                翻面查看释义并评分
+              </button>
+            </div>
+          ) : (
+            <div className="grade-row">
+              <button type="button" className="btn" onClick={() => handleDoGrade(1)}>
+                1 · 重来
+              </button>
+              <button type="button" className="btn" onClick={() => handleDoGrade(2)}>
+                2 · 吃力
+              </button>
+              <button type="button" className="btn btn-jade" onClick={() => handleDoGrade(3)}>
+                3 · 熟悉
+              </button>
+              <button type="button" className="btn btn-primary" onClick={() => handleDoGrade(4)}>
+                4 · 掌握
+              </button>
+            </div>
+          )}
         </div>
       )}
 
@@ -210,7 +227,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
           <div className="muted" style={{ fontSize: '0.84rem' }}>
             上句参考：{activeVerse.id > 1 ? verses[activeVerse.id - 2].text : '（开篇首句）'} · {activeVerse.rhymeGroup}辙
           </div>
-          <div className="serif" style={{ fontSize: 'clamp(2rem, 5vw, 3.1rem)', fontWeight: 700, letterSpacing: '0.18em', margin: '1.2rem 0' }}>
+          <div className="font-kai" style={{ fontSize: 'clamp(2rem, 5vw, 3.1rem)', fontWeight: 700, letterSpacing: '0.18em', margin: '1.2rem 0' }}>
             {renderMasked(activeText)}
           </div>
           <p className="muted" style={{ maxWidth: 460, margin: '0 auto 1.25rem', fontSize: '0.94rem' }}>
@@ -275,7 +292,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                     if (isTarget) onGrade(opt.id, 3);
                   }}
                 >
-                  <div className="serif" style={{ fontSize: '1.28rem', fontWeight: 700, letterSpacing: '0.12em' }}>
+                  <div className="font-kai" style={{ fontSize: '1.35rem', fontWeight: 700, letterSpacing: '0.12em' }}>
                     {scriptMode === 'trad' ? opt.trad : opt.text}
                   </div>
                   {picked !== null && (
@@ -291,7 +308,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
           {picked !== null && (
             <div style={{ marginTop: '1.1rem' }}>
               <p className="muted" style={{ fontSize: '0.9rem' }}>
-                {picked === listenQuiz.target.id ? '✅ 答对了！已自动记录为熟悉复习。' : `本题正解：${listenQuiz.target.text}（${richMap[String(listenQuiz.target.id)]?.translation}）`}
+                {picked === listenQuiz.target.id ? '答对了！已自动记录为熟悉复习。' : `本题正解：${listenQuiz.target.text}（${richMap[String(listenQuiz.target.id)]?.translation}）`}
               </p>
               <button
                 type="button"
@@ -332,9 +349,9 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
               <button
                 key={k}
                 type="button"
-                className={`btn btn-sm serif ${feihuaKey === k ? 'btn-primary' : 'btn-ghost'}`}
+                className={`btn btn-sm font-kai ${feihuaKey === k ? 'btn-primary' : 'btn-ghost'}`}
                 onClick={() => setFeihuaKey(k)}
-                style={{ fontSize: '1rem' }}
+                style={{ fontSize: '1.05rem' }}
               >
                 {k}
               </button>
@@ -363,7 +380,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
               <CheckCircle2 size={36} color="var(--jade)" />
               <h3 className="serif">自测完成！</h3>
               <p className="muted">
-                你已熟悉 {placementKnown.length} / 10 组代表句，系统已为对应诗句点亮青玉/泥金起点。
+                你已熟悉 {placementKnown.length} / 10 组代表句，系统已为对应诗句点亮青玉·初识 / 泥金·熟悉起点。
               </p>
               <button
                 type="button"
@@ -383,7 +400,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
               <div className="muted" style={{ fontSize: '0.84rem' }}>
                 冷启动快速自测 · {placementIdx + 1} / {placementSample.length}
               </div>
-              <div className="serif" style={{ fontSize: '2.5rem', fontWeight: 700, letterSpacing: '0.18em', margin: '1.2rem 0' }}>
+              <div className="font-kai" style={{ fontSize: '2.6rem', fontWeight: 700, letterSpacing: '0.18em', margin: '1.2rem 0' }}>
                 {scriptMode === 'trad' ? placementSample[placementIdx].trad : placementSample[placementIdx].text}
               </div>
               <p className="muted" style={{ fontSize: '0.92rem' }}>看到这句，你能立即说出它的含义吗？</p>

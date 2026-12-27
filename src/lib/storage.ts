@@ -12,15 +12,25 @@ export function todayStr(): string {
 }
 
 export function defaultState(): AppState {
+  const today = todayStr();
   return {
-    version: 1,
+    version: 2,
     theme: 'paper',
     scriptMode: 'simp',
+    fontKey: 'kai',
     progress: {},
     notebook: [],
+    bookmarks: [],
+    recentVerseIds: [],
+    lastVerseId: 1,
     streakDays: 1,
-    lastStudyDate: todayStr(),
+    lastStudyDate: today,
+    todayReviewedDate: today,
+    todayReviewedCount: 0,
     placementDone: false,
+    recitationPref: 'ask',
+    recitationRate: 1.0,
+    followReadPause: false,
   };
 }
 
@@ -29,11 +39,26 @@ export function loadState(): AppState {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) return defaultState();
     const parsed = JSON.parse(raw) as Partial<AppState>;
+    const def = defaultState();
+    const today = todayStr();
     return {
-      ...defaultState(),
+      ...def,
       ...parsed,
+      // Force safe default font if custom font isn't loaded yet in this session
+      fontKey: parsed.fontKey === 'custom' ? 'kai' : parsed.fontKey || 'kai',
       progress: parsed.progress && typeof parsed.progress === 'object' ? parsed.progress : {},
       notebook: Array.isArray(parsed.notebook) ? parsed.notebook : [],
+      bookmarks: Array.isArray(parsed.bookmarks) ? parsed.bookmarks : [],
+      recentVerseIds: Array.isArray(parsed.recentVerseIds) ? parsed.recentVerseIds : [],
+      lastVerseId:
+        typeof parsed.lastVerseId === 'number' && parsed.lastVerseId >= 1 && parsed.lastVerseId <= 250
+          ? parsed.lastVerseId
+          : 1,
+      todayReviewedDate: parsed.todayReviewedDate === today ? today : today,
+      todayReviewedCount: parsed.todayReviewedDate === today ? parsed.todayReviewedCount || 0 : 0,
+      recitationPref: parsed.recitationPref || 'ask',
+      recitationRate: typeof parsed.recitationRate === 'number' ? parsed.recitationRate : 1.0,
+      followReadPause: Boolean(parsed.followReadPause),
     };
   } catch {
     return defaultState();
@@ -58,6 +83,8 @@ export function touchStreak(state: AppState): AppState {
     ...state,
     lastStudyDate: today,
     streakDays: diffDays === 1 ? state.streakDays + 1 : 1,
+    todayReviewedDate: today,
+    todayReviewedCount: 0,
   };
 }
 
@@ -81,10 +108,15 @@ export function mergeImportedState(current: AppState, incoming: Partial<AppState
       : []),
   ].sort((a, b) => b.createdAt - a.createdAt);
 
+  const bookmarks = Array.from(
+    new Set([...(current.bookmarks || []), ...(Array.isArray(incoming.bookmarks) ? incoming.bookmarks : [])])
+  ).filter((n) => Number.isInteger(n) && n >= 1 && n <= 250);
+
   return {
     ...current,
     progress: mergedProgress,
     notebook: mergedNotebook,
+    bookmarks,
     streakDays: Math.max(current.streakDays, incoming.streakDays || 1),
     placementDone: current.placementDone || Boolean(incoming.placementDone),
   };

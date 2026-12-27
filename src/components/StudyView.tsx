@@ -2,23 +2,21 @@ import React, { useEffect, useRef, useState } from 'react';
 import {
   ChevronLeft,
   ChevronRight,
+  Play,
+  Pause,
   Volume2,
-  Square,
-  Repeat,
+  Bookmark,
   PenTool,
   CheckCircle2,
   Download,
   Sparkles,
+  SlidersHorizontal,
+  ChevronDown,
+  ChevronUp,
 } from 'lucide-react';
 import type { ScriptMode, ThemeMode, VerseCore, VerseProgress, VerseRich } from '../types';
 import { calcTier, TIER_DESC, TIER_LABEL } from '../lib/sm2';
-import {
-  hasSpeechSupport,
-  playPercussion,
-  speakText,
-  stopSpeaking,
-  type Instrument,
-} from '../lib/audio';
+import { playPercussion, speakText, stopSpeaking, type Instrument } from '../lib/audio';
 import { exportSealPoster } from '../lib/poster';
 import { InkCanvas } from './InkCanvas';
 
@@ -29,7 +27,19 @@ interface StudyViewProps {
   scriptMode: ScriptMode;
   theme: ThemeMode;
   totalVerses: number;
+  isBookmarked: boolean;
+  // Shared recitation state
+  recitationPlaying: boolean;
+  recitationVerseId: number;
+  recitationCharPos: number;
+  recitationRate: number;
+  followReadPause: boolean;
+  onToggleRecitationForVerse: (id: number) => void;
+  onChangeRecitationRate: (r: number) => void;
+  onToggleFollowPause: () => void;
+  // Navigation & actions
   onChangeVerse: (id: number) => void;
+  onToggleBookmark: (id: number) => void;
   onMarkL1Done: (id: number) => void;
   onOpenBrush: (charPos: number) => void;
   onGoApply: (id: number) => void;
@@ -42,66 +52,41 @@ export const StudyView: React.FC<StudyViewProps> = ({
   scriptMode,
   theme,
   totalVerses,
+  isBookmarked,
+  recitationPlaying,
+  recitationVerseId,
+  recitationCharPos,
+  recitationRate,
+  followReadPause,
+  onToggleRecitationForVerse,
+  onChangeRecitationRate,
+  onToggleFollowPause,
   onChangeVerse,
+  onToggleBookmark,
   onMarkL1Done,
   onOpenBrush,
   onGoApply,
 }) => {
-  const [rate, setRate] = useState(0.85);
-  const [speaking, setSpeaking] = useState(false);
-  const [loopMode, setLoopMode] = useState(false);
-  const [speechNotice, setSpeechNotice] = useState<string | null>(null);
+  const [showArt, setShowArt] = useState(false); // Collapsed by default per review
+  const [showMoreAudio, setShowMoreAudio] = useState(false);
   const [instrument, setInstrument] = useState<Instrument>('muyu');
   const [bpm, setBpm] = useState(68);
   const [beatOn, setBeatOn] = useState(false);
-  const [activeBeat, setActiveBeat] = useState(-1); // 0,1,2,3 (二二拍)
+  const [activeBeat, setActiveBeat] = useState(-1);
   const [allusionStep, setAllusionStep] = useState(0);
-  const loopTimerRef = useRef<number | null>(null);
   const beatTimerRef = useRef<number | null>(null);
 
   const tier = calcTier(progress);
   const displayChars = [...(scriptMode === 'trad' ? verse.trad : verse.text)];
+  const isThisPlaying = recitationPlaying && recitationVerseId === verse.id;
 
-  const handleSpeak = () => {
-    if (!hasSpeechSupport()) {
-      setSpeechNotice('当前浏览器暂不支持语音合成，建议使用木鱼节拍吟诵或切换 Chrome/Safari。');
-      return;
-    }
-    setSpeechNotice(null);
-    setSpeaking(true);
-    const ok = speakText(verse.text, rate, () => {
-      setSpeaking(false);
-      if (loopMode) {
-        loopTimerRef.current = window.setTimeout(() => {
-          handleSpeak();
-        }, 650);
-      }
-    });
-    if (!ok) {
-      setSpeaking(false);
-      setSpeechNotice('语音合成启动失败，请检查系统中文语音包。');
-    }
-  };
-
-  const handleStopSpeak = () => {
-    stopSpeaking();
-    setSpeaking(false);
-    setLoopMode(false);
-    if (loopTimerRef.current) window.clearTimeout(loopTimerRef.current);
-  };
-
-  // Stop audio & clear timer on unmount or verse change
   useEffect(() => {
     return () => {
       stopSpeaking();
-      if (loopTimerRef.current) {
-        window.clearTimeout(loopTimerRef.current);
-        loopTimerRef.current = null;
-      }
     };
   }, [verse.id]);
 
-  // Metronome loop (二二拍: beat 0 strong, beat 1 light, beat 2 medium, beat 3 light)
+  // Metronome loop (二二拍)
   useEffect(() => {
     if (!beatOn) {
       if (beatTimerRef.current) window.clearInterval(beatTimerRef.current);
@@ -127,7 +112,7 @@ export const StudyView: React.FC<StudyViewProps> = ({
       if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return;
       if (e.key === 'ArrowLeft' && verse.id > 1) onChangeVerse(verse.id - 1);
       if (e.key === 'ArrowRight' && verse.id < totalVerses) onChangeVerse(verse.id + 1);
-      if (e.key.toLowerCase() === 'r') handleSpeak();
+      if (e.key.toLowerCase() === 'r') onToggleRecitationForVerse(verse.id);
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
@@ -151,39 +136,70 @@ export const StudyView: React.FC<StudyViewProps> = ({
     },
   ];
 
+  const samplePrompts = [
+    `「${verse.text}」这四个字在古代典籍里的最早出处是什么？`,
+    `传统注疏和现代科学/生活视角对「${verse.text}」有何异同？`,
+  ];
+
   return (
     <section aria-label="逐句精读赏析">
-      <InkCanvas chapterId={verse.chapterId} theme={theme} />
+      {/* Collapsible Ink Art Header (off by default to bring main verse above the fold) */}
+      <div style={{ marginBottom: '0.85rem' }}>
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: showArt ? '0.45rem' : 0 }}>
+          <button
+            type="button"
+            className="btn btn-sm btn-ghost"
+            onClick={() => setShowArt((s) => !s)}
+          >
+            {showArt ? <ChevronUp size={14} /> : <ChevronDown size={14} />}
+            {showArt ? '收起意境画卷' : `展开${verse.chapter}意境画卷`}
+          </button>
+          <span className="muted" style={{ fontSize: '0.78rem' }}>
+            第 {verse.id} / {totalVerses} 句 · {verse.section}
+          </span>
+        </div>
+        {showArt && <InkCanvas chapterId={verse.chapterId} verseId={verse.id} theme={theme} />}
+      </div>
 
       <div className="study-grid">
         {/* Main Stage */}
         <div className="panel-elev verse-stage">
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.5rem' }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem' }}>
-              <span className="chip">第 {verse.id} / {totalVerses} 句</span>
-              <span className="chip">{verse.section}</span>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap' }}>
               <span className="chip">{verse.rhymeGroup}辙</span>
+              <span className={`chip ${tierChipClass}`} title={TIER_DESC[tier]}>
+                {TIER_LABEL[tier]} · {tier === 0 ? '未识' : tier === 1 ? '初识' : tier === 2 ? '熟悉' : '化用'}
+              </span>
             </div>
-            <span className={`chip ${tierChipClass}`} title={TIER_DESC[tier]}>
-              {TIER_LABEL[tier]}
-            </span>
+            <button
+              type="button"
+              className={`btn btn-sm ${isBookmarked ? 'btn-primary' : 'btn-ghost'}`}
+              onClick={() => onToggleBookmark(verse.id)}
+            >
+              <Bookmark size={13} fill={isBookmarked ? 'currentColor' : 'none'} />
+              {isBookmarked ? '已收藏' : '收藏'}
+            </button>
           </div>
 
-          {/* 4-character display */}
+          {/* 4-character display in Kai script (clicking opens BrushBoard) */}
           <div className="verse-chars-row">
             {displayChars.map((ch, idx) => {
               const merged = verse.mergedNotes.find((m) => m.pos === idx);
               const altGlyph = scriptMode === 'trad' ? [...verse.text][idx] : [...verse.trad][idx];
+              const litByAudio = isThisPlaying && recitationCharPos === idx;
+              const litByBeat = activeBeat === idx;
               return (
                 <button
                   key={idx}
                   type="button"
-                  className="char-cell"
+                  className={`char-cell ${litByAudio ? 'karaoke-lit' : ''}`}
                   onClick={() => onOpenBrush(idx)}
-                  title={`点击临摹「${ch}」`}
+                  title={`点击用楷书临摹「${ch}」`}
                 >
                   <span className="char-pinyin">{verse.pinyin[idx]}</span>
-                  <span className={`char-glyph ${activeBeat === idx ? 'brush-active' : ''}`}>
+                  <span
+                    className={`char-glyph font-kai ${litByBeat || litByAudio ? 'brush-active' : ''}`}
+                  >
                     {ch}
                   </span>
                   {merged ? (
@@ -203,12 +219,12 @@ export const StudyView: React.FC<StudyViewProps> = ({
           </div>
 
           {/* Translation */}
-          <p className="serif" style={{ fontSize: '1.14rem', maxWidth: 580, margin: '0 auto 0.85rem' }}>
+          <p className="serif" style={{ fontSize: '1.14rem', maxWidth: 580, margin: '0 auto 0.75rem' }}>
             {rich.translation}
           </p>
 
           {/* Scholarly notices */}
-          <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0.45rem', marginBottom: '0.9rem' }}>
+          <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0.45rem', marginBottom: '0.6rem' }}>
             {verse.polyphoneNote && <span className="chip chip-seal">{verse.polyphoneNote}</span>}
             {verse.mergedNotes.map((m, i) => (
               <button
@@ -225,156 +241,172 @@ export const StudyView: React.FC<StudyViewProps> = ({
           </div>
 
           {verse.variant && (
-            <p className="muted" style={{ fontSize: '0.8rem', margin: '0 auto 0.7rem', maxWidth: 560 }}>
+            <p className="muted" style={{ fontSize: '0.8rem', margin: '0 auto 0.5rem', maxWidth: 560 }}>
               版本异文：{verse.variant}
             </p>
           )}
 
-          {/* Audio & Beat Bar */}
-          <div className="audio-controls">
-            {speaking ? (
-              <button type="button" className="btn btn-sm btn-primary" onClick={handleStopSpeak}>
-                <Square size={13} />
-                停止朗读
-              </button>
-            ) : (
-              <button type="button" className="btn btn-sm" onClick={handleSpeak}>
-                <Volume2 size={14} />
-                朗读（R）
-              </button>
-            )}
-            <select
-              className="select-input"
-              style={{ padding: '0.32rem 0.55rem', fontSize: '0.8rem' }}
-              value={rate}
-              onChange={(e) => setRate(Number(e.target.value))}
-              aria-label="朗读语速"
-            >
-              <option value={0.7}>0.7x 慢读</option>
-              <option value={0.85}>0.85x 吟诵</option>
-              <option value={1.0}>1.0x 常速</option>
-              <option value={1.25}>1.25x 快读</option>
-              <option value={1.5}>1.5x 复习</option>
-            </select>
+          {/* Compact Single-row Player Dock */}
+          <div className="player-dock" role="region" aria-label="朗诵与节拍播放栏">
             <button
               type="button"
-              className={`btn btn-sm ${loopMode ? 'btn-jade' : 'btn-ghost'}`}
-              onClick={() => setLoopMode((l) => !l)}
+              className="btn btn-sm"
+              disabled={verse.id <= 1}
+              onClick={() => onChangeVerse(verse.id - 1)}
+              aria-label="上一句"
             >
-              <Repeat size={13} />
-              循环
+              <ChevronLeft size={15} />
             </button>
 
-            <span className="beat-dots" aria-label="二二拍节奏指示">
-              <span className={`beat-dot ${activeBeat === 0 ? 'on' : ''}`} />
-              <span className={`beat-dot ${activeBeat === 1 ? 'on' : ''}`} />
-              <span className="beat-dot gap" />
-              <span className={`beat-dot ${activeBeat === 2 ? 'on' : ''}`} />
-              <span className={`beat-dot ${activeBeat === 3 ? 'on' : ''}`} />
-            </span>
+            <button
+              type="button"
+              className="btn btn-sm btn-primary"
+              onClick={() => onToggleRecitationForVerse(verse.id)}
+              style={{ flexShrink: 0 }}
+            >
+              {isThisPlaying ? <Pause size={14} /> : <Play size={14} />}
+              {isThisPlaying ? '暂停通篇' : '通篇朗诵'}
+            </button>
 
             <button
               type="button"
-              className={`btn btn-sm ${beatOn ? 'btn-primary' : 'btn-ghost'}`}
-              onClick={() =>
-                setBeatOn((b) => {
-                  if (b) setActiveBeat(-1);
-                  return !b;
-                })
-              }
+              className="btn btn-sm"
+              disabled={verse.id >= totalVerses}
+              onClick={() => onChangeVerse(verse.id + 1)}
+              aria-label="下一句"
             >
-              {beatOn ? '停拍' : '起拍'}
+              <ChevronRight size={15} />
             </button>
 
             <select
               className="select-input"
-              style={{ padding: '0.32rem 0.55rem', fontSize: '0.8rem' }}
-              value={instrument}
-              onChange={(e) => setInstrument(e.target.value as Instrument)}
-              aria-label="节拍乐器"
+              style={{ padding: '0.32rem 0.45rem', fontSize: '0.8rem', flexShrink: 0 }}
+              value={recitationRate}
+              onChange={(e) => onChangeRecitationRate(Number(e.target.value))}
+              aria-label="朗诵倍速"
             >
-              <option value="muyu">木鱼</option>
-              <option value="guqin">古琴泛音</option>
-              <option value="qing">磬音</option>
+              <option value={0.75}>0.75x</option>
+              <option value={0.9}>0.9x</option>
+              <option value={1.0}>1.0x</option>
+              <option value={1.15}>1.15x</option>
+              <option value={1.3}>1.3x</option>
             </select>
 
-            <select
-              className="select-input"
-              style={{ padding: '0.32rem 0.55rem', fontSize: '0.8rem' }}
-              value={bpm}
-              onChange={(e) => setBpm(Number(e.target.value))}
-              aria-label="节拍速度"
+            <button
+              type="button"
+              className={`btn btn-sm ${followReadPause ? 'btn-jade' : 'btn-ghost'}`}
+              onClick={onToggleFollowPause}
+              style={{ flexShrink: 0 }}
             >
-              <option value={56}>56 BPM</option>
-              <option value={68}>68 BPM</option>
-              <option value={84}>84 BPM</option>
-              <option value={100}>100 BPM</option>
-            </select>
+              跟读{followReadPause ? '·开' : ''}
+            </button>
+
+            <button
+              type="button"
+              className="btn btn-sm btn-ghost"
+              onClick={() => speakText(verse.text, 0.85)}
+              title="使用浏览器语音单句试听"
+              style={{ flexShrink: 0 }}
+            >
+              <Volume2 size={14} />
+              单句
+            </button>
+
+            <button
+              type="button"
+              className={`btn btn-sm ${showMoreAudio || beatOn ? 'btn-primary' : 'btn-ghost'}`}
+              onClick={() => setShowMoreAudio((m) => !m)}
+              style={{ marginLeft: 'auto', flexShrink: 0 }}
+            >
+              <SlidersHorizontal size={13} />
+              节拍
+            </button>
           </div>
 
-          {speechNotice && (
-            <p style={{ color: 'var(--seal)', fontSize: '0.82rem', marginTop: '0.6rem' }}>{speechNotice}</p>
+          {/* Expandable Beat / Metronome Drawer */}
+          {showMoreAudio && (
+            <div className="player-more-panel">
+              <span className="beat-dots" aria-label="二二拍节奏指示">
+                <span className={`beat-dot ${activeBeat === 0 ? 'on' : ''}`} />
+                <span className={`beat-dot ${activeBeat === 1 ? 'on' : ''}`} />
+                <span className="beat-dot gap" />
+                <span className={`beat-dot ${activeBeat === 2 ? 'on' : ''}`} />
+                <span className={`beat-dot ${activeBeat === 3 ? 'on' : ''}`} />
+              </span>
+              <button
+                type="button"
+                className={`btn btn-sm ${beatOn ? 'btn-primary' : ''}`}
+                onClick={() =>
+                  setBeatOn((b) => {
+                    if (b) setActiveBeat(-1);
+                    return !b;
+                  })
+                }
+              >
+                {beatOn ? '停拍' : '起拍'}
+              </button>
+              <select
+                className="select-input"
+                style={{ padding: '0.28rem 0.5rem', fontSize: '0.8rem' }}
+                value={instrument}
+                onChange={(e) => setInstrument(e.target.value as Instrument)}
+                aria-label="节拍乐器"
+              >
+                <option value="muyu">木鱼</option>
+                <option value="guqin">古琴泛音</option>
+                <option value="qing">磬音</option>
+              </select>
+              <select
+                className="select-input"
+                style={{ padding: '0.28rem 0.5rem', fontSize: '0.8rem' }}
+                value={bpm}
+                onChange={(e) => setBpm(Number(e.target.value))}
+                aria-label="节拍速度"
+              >
+                <option value={56}>56 BPM</option>
+                <option value={68}>68 BPM</option>
+                <option value={84}>84 BPM</option>
+                <option value={100}>100 BPM</option>
+              </select>
+            </div>
           )}
 
           <hr className="divider" />
 
-          {/* Navigation & L1 Completion */}
-          <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: '0.6rem' }}>
-            <div style={{ display: 'flex', gap: '0.45rem' }}>
-              <button
-                type="button"
-                className="btn btn-sm"
-                disabled={verse.id <= 1}
-                onClick={() => onChangeVerse(verse.id - 1)}
-              >
-                <ChevronLeft size={15} />
-                上一句
-              </button>
-              <button
-                type="button"
-                className="btn btn-sm"
-                disabled={verse.id >= totalVerses}
-                onClick={() => onChangeVerse(verse.id + 1)}
-              >
-                下一句
-                <ChevronRight size={15} />
-              </button>
-            </div>
-
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.45rem' }}>
-              <button type="button" className="btn btn-sm" onClick={() => onOpenBrush(0)}>
-                <PenTool size={14} />
-                田字格临摹
-              </button>
-              <button
-                type="button"
-                className="btn btn-sm"
-                onClick={() =>
-                  exportSealPoster({
-                    verse,
-                    rich,
-                    scriptMode,
-                    theme,
-                    userSentence: progress?.userSentence,
-                  })
-                }
-              >
-                <Download size={14} />
-                导出朱印卡片
-              </button>
-              <button
-                type="button"
-                className="btn btn-sm btn-jade"
-                onClick={() => onMarkL1Done(verse.id)}
-              >
-                <CheckCircle2 size={14} />
-                {progress?.l1Done ? '已点亮青玉' : '点亮青玉 (L1)'}
-              </button>
-            </div>
+          {/* Secondary Actions */}
+          <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0.5rem' }}>
+            <button type="button" className="btn btn-sm" onClick={() => onOpenBrush(0)}>
+              <PenTool size={14} />
+              楷书临摹
+            </button>
+            <button
+              type="button"
+              className="btn btn-sm"
+              onClick={() =>
+                exportSealPoster({
+                  verse,
+                  rich,
+                  scriptMode,
+                  theme,
+                  userSentence: progress?.userSentence,
+                })
+              }
+            >
+              <Download size={14} />
+              印卡片
+            </button>
+            <button
+              type="button"
+              className="btn btn-sm btn-jade"
+              onClick={() => onMarkL1Done(verse.id)}
+            >
+              <CheckCircle2 size={14} />
+              {progress?.l1Done ? '已点亮青玉·初识' : '点亮青玉·初识'}
+            </button>
           </div>
         </div>
 
-        {/* Right Side: Allusion Theater & Tags */}
+        {/* Right Side: Allusion Theater, Prompts & Stats */}
         <aside style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
           <div className="panel">
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.65rem' }}>
@@ -397,7 +429,7 @@ export const StudyView: React.FC<StudyViewProps> = ({
             <p style={{ fontSize: '0.9rem', color: 'var(--ink-soft)', margin: '0.4rem 0 0', lineHeight: 1.7 }}>
               {theaterSteps[allusionStep].body}
             </p>
-            <div style={{ marginTop: '0.9rem' }}>
+            <div style={{ marginTop: '0.85rem' }}>
               <button
                 type="button"
                 className="btn btn-sm"
@@ -411,8 +443,20 @@ export const StudyView: React.FC<StudyViewProps> = ({
           </div>
 
           <div className="panel">
-            <strong className="serif" style={{ fontSize: '0.98rem' }}>词条标签与成语</strong>
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem', marginTop: '0.6rem' }}>
+            <strong className="serif" style={{ fontSize: '0.96rem' }}>延伸思辨（V2.3 AI 追问预留）</strong>
+            <ul style={{ margin: '0.5rem 0 0', paddingLeft: '1.1rem', fontSize: '0.82rem', color: 'var(--ink-soft)', lineHeight: 1.65 }}>
+              {samplePrompts.map((p, i) => (
+                <li key={i} style={{ marginBottom: '0.25rem' }}>{p}</li>
+              ))}
+            </ul>
+            <p className="muted" style={{ fontSize: '0.74rem', margin: '0.4rem 0 0' }}>
+              区分古籍原文、传统注疏与现代视角，避免混淆。
+            </p>
+          </div>
+
+          <div className="panel">
+            <strong className="serif" style={{ fontSize: '0.96rem' }}>词条标签与记录</strong>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem', marginTop: '0.55rem' }}>
               {verse.tags.map((t) => (
                 <span key={t} className="chip">{t}</span>
               ))}
@@ -421,10 +465,9 @@ export const StudyView: React.FC<StudyViewProps> = ({
               ))}
             </div>
             <hr className="divider" />
-            <div className="muted" style={{ fontSize: '0.8rem', lineHeight: 1.6 }}>
-              <div>阅读次数：{progress?.readCount || 0} 次</div>
-              <div>临摹次数：{progress?.writtenCount || 0} 次</div>
-              <div>间隔复习：{progress?.reps ? `已连对 ${progress.reps} 轮 · ${progress.interval} 天周期` : '尚未进入复习队列'}</div>
+            <div className="muted" style={{ fontSize: '0.8rem', lineHeight: 1.65 }}>
+              <div>阅读：{progress?.readCount || 0} 次 · 临摹：{progress?.writtenCount || 0} 次</div>
+              <div>复习：{progress?.reps ? `已连对 ${progress.reps} 轮 · ${progress.interval} 天周期` : '尚未进入队列'}</div>
             </div>
           </div>
         </aside>
