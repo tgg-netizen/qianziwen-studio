@@ -75,7 +75,9 @@ export const FocusOverlay: React.FC<FocusOverlayProps> = ({
 }) => {
   const t = UI[scriptMode];
   const [showTrans, setShowTrans] = useState(false);
+  const scrollStageRef = useRef<HTMLDivElement | null>(null);
   const activeLineRef = useRef<HTMLButtonElement | null>(null);
+  const hasMountedScrollRef = useRef(false);
   const fontFamily = resolveFontFamily(fontKey, hasCustomFont);
 
   // Attempt native fullscreen (gracefully falls back to CSS 100dvh fixed overlay on iOS Safari/WeChat)
@@ -131,11 +133,24 @@ export const FocusOverlay: React.FC<FocusOverlayProps> = ({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  // Auto-scroll active verse into center in scroll mode
+  // Center active verse inside scroll stage (instant on open, smooth when advancing)
   useEffect(() => {
-    if (layout === 'scroll' && activeLineRef.current) {
-      activeLineRef.current.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    if (layout !== 'scroll') {
+      hasMountedScrollRef.current = false;
+      return;
     }
+    const raf = requestAnimationFrame(() => {
+      const container = scrollStageRef.current;
+      const el = activeLineRef.current;
+      if (!container || !el) return;
+      const targetTop = el.offsetTop - container.clientHeight / 2 + el.offsetHeight / 2;
+      container.scrollTo({
+        top: Math.max(0, targetTop),
+        behavior: hasMountedScrollRef.current ? 'smooth' : 'auto',
+      });
+      hasMountedScrollRef.current = true;
+    });
+    return () => cancelAnimationFrame(raf);
   }, [activeVerseId, layout]);
 
   const curVerse = verses[activeVerseId - 1] || verses[0];
@@ -195,7 +210,7 @@ export const FocusOverlay: React.FC<FocusOverlayProps> = ({
 
       {/* Main Content Stage */}
       {layout === 'scroll' ? (
-        <div className="focus-scroll-stage">
+        <div className="focus-scroll-stage" ref={scrollStageRef}>
           <div className="focus-scroll-inner">
             {verses.map((v) => {
               const isAct = v.id === activeVerseId;
