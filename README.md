@@ -1,6 +1,42 @@
 **公益声明**：本项目（《千字文·千机星图》）为完全免费、无广告的开源文化公益项目，旨在为学习者提供传统经典的多媒体交互学习体验。
 **Planned Domain**: `qianziwen.ngo.us` (or `1000w.ngo.us`)
 
+# Qianziwen Studio | 《千字文·千机星图》
+
+**Qianziwen Studio** is a free, open-source, non-commercial educational web application dedicated to helping global learners master the classical Chinese text *Thousand Character Classic* (*Qianziwen*, 1,000 unique characters).
+
+## Public Welfare & Non-Commercial Statement（公益与非商业声明）
+
+- **100% Free & Ad-Free**: Permanently free to use with no advertisements, subscriptions, or commercial monetization.
+- **Open Knowledge**: Dedicated to public cultural education and classical Chinese heritage preservation.
+- **Intended / Planned Domain**: `qianziwen.ngo.us`
+- **Live Demo Mirror**: https://1000w.ccwu.cc
+- **Contact Email**: `info@yi.fj.kg`
+
+## Core Features（核心功能）
+
+1. **Three-Stage Learning Path (L1 → L2 → L3)**: From initial recognition and pronunciation to SM-2 spaced-repetition memorization and modern writing application.
+2. **Interactive Star Map**: Visualizes all 250 four-character verses (1,000 characters) as an interactive progress matrix.
+3. **Native Web Multimedia**:
+   - **Web Audio API**: Built-in rhythm chanting metronome (wooden fish, guqin harmonics, singing bowl).
+   - **Web Speech API**: Adjustable-speed pronunciation (`0.7x–1.5x`) and loop reading.
+   - **Canvas Calligraphy Board**: Stroke tracing on traditional rice-paper grid (*tianzige*).
+4. **Modern Usage & Allusions**: Interactive allusion cards and scene-based expression converter.
+
+## Ongoing Activities（持续运营与维护）
+
+- Proofreading and structuring the 250 verses, pinyin, polyphonic characters, translations, and historical allusions.
+- Developing lightweight, zero-heavy-dependency interactive web modules (Vite + React + TypeScript + Tailwind CSS).
+- Maintaining public documentation and gathering learner feedback via GitHub Issues.
+
+## License & Contact
+
+This project is open for public educational use. For inquiries, feedback, or domain verification:
+
+- **Email**: `info@yi.fj.kg`
+- **Repository**: https://github.com/tgg-netizen/qianziwen-studio
+- 
+
 # 《千字文·千机星图》 v1.0.0 定版
 
 一款从 **不熟悉 → 熟悉 → 熟练化用** 的全链路《千字文》多媒体交互学习应用，采用 **宣纸墨韵 × 千机星图** 双主题设计，纯前端零后端部署在 GitHub Pages。
